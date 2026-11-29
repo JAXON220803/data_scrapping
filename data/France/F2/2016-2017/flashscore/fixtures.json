@@ -502,8 +502,58 @@
     "home": "Red Star",
     "home_goals": 1,
     "id": "0bLxvt6B",
+    "shots": {
+      "AS": 17,
+      "AST": 6,
+      "HS": 8,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "29.11.2016",
+    "statistics": [
+      {
+        "away": "58%",
+        "home": "42%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "17",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "17",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "11",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/orleans-AqswAEFD/red-star-2kM6ufaS/summary/stats/?mid=0bLxvt6B",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/orleans-AqswAEFD/red-star-2kM6ufaS/?mid=0bLxvt6B"
   },
@@ -1120,8 +1170,58 @@
     "home": "Auxerre",
     "home_goals": 2,
     "id": "2qPHr4it",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 7,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "29.11.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/nimes-pOtlc1qr/summary/stats/?mid=2qPHr4it",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/nimes-pOtlc1qr/?mid=2qPHr4it"
   },
@@ -2948,8 +3048,58 @@
     "home": "Clermont",
     "home_goals": 0,
     "id": "A9SPtrMh",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 15,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "29.11.2016",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/tours-lrpZ4Lr7/summary/stats/?mid=A9SPtrMh",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/tours-lrpZ4Lr7/?mid=A9SPtrMh"
   },
@@ -6542,8 +6692,58 @@
     "home": "Sochaux",
     "home_goals": 1,
     "id": "MD9oxKzO",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 18,
+      "HST": 12
+    },
     "source": "flashscore",
     "source_status": "29.11.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "12",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "11",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/sochaux-jPojkLXK/summary/stats/?mid=MD9oxKzO",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/sochaux-jPojkLXK/?mid=MD9oxKzO"
   },
@@ -16476,8 +16676,58 @@
     "home": "Reims",
     "home_goals": 1,
     "id": "vkKtw0LH",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 14,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "28.11.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "15",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/niort-SW30dLbl/reims-tItR6sEf/summary/stats/?mid=vkKtw0LH",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/niort-SW30dLbl/reims-tItR6sEf/?mid=vkKtw0LH"
   },
