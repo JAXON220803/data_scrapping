@@ -1618,8 +1618,58 @@
     "home": "Strasbourg",
     "home_goals": 0,
     "id": "2wATMwxj",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 9,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "24.02.2017",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "43",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/strasbourg-nP6UzIU1/summary/stats/?mid=2wATMwxj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/strasbourg-nP6UzIU1/?mid=2wATMwxj"
   },
@@ -10392,8 +10442,58 @@
     "home": "Strasbourg",
     "home_goals": 4,
     "id": "OYoCvlo2",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 13,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "21.02.2017",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/strasbourg-nP6UzIU1/tours-lrpZ4Lr7/summary/stats/?mid=OYoCvlo2",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/strasbourg-nP6UzIU1/tours-lrpZ4Lr7/?mid=OYoCvlo2"
   },
@@ -11458,8 +11558,58 @@
     "home": "Orleans",
     "home_goals": 2,
     "id": "S20BG2FG",
+    "shots": {
+      "AS": 13,
+      "AST": 5,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "20.02.2017",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "17",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lens-IBmris38/orleans-AqswAEFD/summary/stats/?mid=S20BG2FG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lens-IBmris38/orleans-AqswAEFD/?mid=S20BG2FG"
   },
@@ -17272,8 +17422,58 @@
     "home": "Sochaux",
     "home_goals": 1,
     "id": "lIlKEtpT",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "17.02.2017",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "28",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/laval-E1wDrLsJ/sochaux-jPojkLXK/summary/stats/?mid=lIlKEtpT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/laval-E1wDrLsJ/sochaux-jPojkLXK/?mid=lIlKEtpT"
   },
@@ -20246,8 +20446,58 @@
     "home": "Troyes",
     "home_goals": 0,
     "id": "tAtnA0hp",
+    "shots": {
+      "AS": 16,
+      "AST": 10,
+      "HS": 9,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "17.02.2017",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/nimes-pOtlc1qr/troyes-fsfAHubD/summary/stats/?mid=tAtnA0hp",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/nimes-pOtlc1qr/troyes-fsfAHubD/?mid=tAtnA0hp"
   },
@@ -20642,8 +20892,58 @@
     "home": "Brest",
     "home_goals": 2,
     "id": "tnbaJ4Vc",
+    "shots": {
+      "AS": 10,
+      "AST": 4,
+      "HS": 3,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "18.02.2017",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "3",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "3",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "31",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/le-havre-CIEe04GT/summary/stats/?mid=tnbaJ4Vc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/le-havre-CIEe04GT/?mid=tnbaJ4Vc"
   },

@@ -11640,6 +11640,86 @@
     "value": 7
   },
   {
+    "away": "Laval",
+    "date": "17/02/17",
+    "field": "AS",
+    "fixture_id": "lIlKEtpT",
+    "home": "Sochaux",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 6
+  },
+  {
+    "away": "Laval",
+    "date": "17/02/17",
+    "field": "AST",
+    "fixture_id": "lIlKEtpT",
+    "home": "Sochaux",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Laval",
+    "date": "17/02/17",
+    "field": "HS",
+    "fixture_id": "lIlKEtpT",
+    "home": "Sochaux",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 9
+  },
+  {
+    "away": "Laval",
+    "date": "17/02/17",
+    "field": "HST",
+    "fixture_id": "lIlKEtpT",
+    "home": "Sochaux",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Nimes",
+    "date": "17/02/17",
+    "field": "AS",
+    "fixture_id": "tAtnA0hp",
+    "home": "Troyes",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 16
+  },
+  {
+    "away": "Nimes",
+    "date": "17/02/17",
+    "field": "AST",
+    "fixture_id": "tAtnA0hp",
+    "home": "Troyes",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 10
+  },
+  {
+    "away": "Nimes",
+    "date": "17/02/17",
+    "field": "HS",
+    "fixture_id": "tAtnA0hp",
+    "home": "Troyes",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 9
+  },
+  {
+    "away": "Nimes",
+    "date": "17/02/17",
+    "field": "HST",
+    "fixture_id": "tAtnA0hp",
+    "home": "Troyes",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 1
+  },
+  {
     "away": "Amiens",
     "date": "17/02/17",
     "field": "AS",
@@ -11678,6 +11758,166 @@
     "source": "flashscore",
     "target": "France/F2/2016-2017",
     "value": 6
+  },
+  {
+    "away": "Le Havre",
+    "date": "18/02/17",
+    "field": "AS",
+    "fixture_id": "tnbaJ4Vc",
+    "home": "Brest",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 10
+  },
+  {
+    "away": "Le Havre",
+    "date": "18/02/17",
+    "field": "AST",
+    "fixture_id": "tnbaJ4Vc",
+    "home": "Brest",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Le Havre",
+    "date": "18/02/17",
+    "field": "HS",
+    "fixture_id": "tnbaJ4Vc",
+    "home": "Brest",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Le Havre",
+    "date": "18/02/17",
+    "field": "HST",
+    "fixture_id": "tnbaJ4Vc",
+    "home": "Brest",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Lens",
+    "date": "20/02/17",
+    "field": "AS",
+    "fixture_id": "S20BG2FG",
+    "home": "Orleans",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 13
+  },
+  {
+    "away": "Lens",
+    "date": "20/02/17",
+    "field": "AST",
+    "fixture_id": "S20BG2FG",
+    "home": "Orleans",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Lens",
+    "date": "20/02/17",
+    "field": "HS",
+    "fixture_id": "S20BG2FG",
+    "home": "Orleans",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 11
+  },
+  {
+    "away": "Lens",
+    "date": "20/02/17",
+    "field": "HST",
+    "fixture_id": "S20BG2FG",
+    "home": "Orleans",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Tours",
+    "date": "21/02/17",
+    "field": "AS",
+    "fixture_id": "OYoCvlo2",
+    "home": "Strasbourg",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Tours",
+    "date": "21/02/17",
+    "field": "AST",
+    "fixture_id": "OYoCvlo2",
+    "home": "Strasbourg",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Tours",
+    "date": "21/02/17",
+    "field": "HS",
+    "fixture_id": "OYoCvlo2",
+    "home": "Strasbourg",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 13
+  },
+  {
+    "away": "Tours",
+    "date": "21/02/17",
+    "field": "HST",
+    "fixture_id": "OYoCvlo2",
+    "home": "Strasbourg",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 9
+  },
+  {
+    "away": "Clermont",
+    "date": "24/02/17",
+    "field": "AS",
+    "fixture_id": "2wATMwxj",
+    "home": "Strasbourg",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Clermont",
+    "date": "24/02/17",
+    "field": "AST",
+    "fixture_id": "2wATMwxj",
+    "home": "Strasbourg",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Clermont",
+    "date": "24/02/17",
+    "field": "HS",
+    "fixture_id": "2wATMwxj",
+    "home": "Strasbourg",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 9
+  },
+  {
+    "away": "Clermont",
+    "date": "24/02/17",
+    "field": "HST",
+    "fixture_id": "2wATMwxj",
+    "home": "Strasbourg",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 1
   },
   {
     "away": "Niort",
