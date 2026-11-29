@@ -8720,6 +8720,46 @@
     "value": 3
   },
   {
+    "away": "Amiens",
+    "date": "29/11/16",
+    "field": "AS",
+    "fixture_id": "QJ1l0WMD",
+    "home": "Ajaccio",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 6
+  },
+  {
+    "away": "Amiens",
+    "date": "29/11/16",
+    "field": "AST",
+    "fixture_id": "QJ1l0WMD",
+    "home": "Ajaccio",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Amiens",
+    "date": "29/11/16",
+    "field": "HS",
+    "fixture_id": "QJ1l0WMD",
+    "home": "Ajaccio",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 8
+  },
+  {
+    "away": "Amiens",
+    "date": "29/11/16",
+    "field": "HST",
+    "fixture_id": "QJ1l0WMD",
+    "home": "Ajaccio",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 4
+  },
+  {
     "away": "Nimes",
     "date": "29/11/16",
     "field": "AS",
@@ -8755,6 +8795,46 @@
     "field": "HST",
     "fixture_id": "2qPHr4it",
     "home": "Auxerre",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Troyes",
+    "date": "29/11/16",
+    "field": "AS",
+    "fixture_id": "d6OLsO6n",
+    "home": "Brest",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 8
+  },
+  {
+    "away": "Troyes",
+    "date": "29/11/16",
+    "field": "AST",
+    "fixture_id": "d6OLsO6n",
+    "home": "Brest",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Troyes",
+    "date": "29/11/16",
+    "field": "HS",
+    "fixture_id": "d6OLsO6n",
+    "home": "Brest",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 8
+  },
+  {
+    "away": "Troyes",
+    "date": "29/11/16",
+    "field": "HST",
+    "fixture_id": "d6OLsO6n",
+    "home": "Brest",
     "source": "flashscore",
     "target": "France/F2/2016-2017",
     "value": 5
@@ -8798,6 +8878,86 @@
     "source": "flashscore",
     "target": "France/F2/2016-2017",
     "value": 7
+  },
+  {
+    "away": "Lens",
+    "date": "29/11/16",
+    "field": "AS",
+    "fixture_id": "hYHUu2ya",
+    "home": "Laval",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 9
+  },
+  {
+    "away": "Lens",
+    "date": "29/11/16",
+    "field": "AST",
+    "fixture_id": "hYHUu2ya",
+    "home": "Laval",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Lens",
+    "date": "29/11/16",
+    "field": "HS",
+    "fixture_id": "hYHUu2ya",
+    "home": "Laval",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 9
+  },
+  {
+    "away": "Lens",
+    "date": "29/11/16",
+    "field": "HST",
+    "fixture_id": "hYHUu2ya",
+    "home": "Laval",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Strasbourg",
+    "date": "29/11/16",
+    "field": "AS",
+    "fixture_id": "WOGYvMj5",
+    "home": "Le Havre",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 11
+  },
+  {
+    "away": "Strasbourg",
+    "date": "29/11/16",
+    "field": "AST",
+    "fixture_id": "WOGYvMj5",
+    "home": "Le Havre",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Strasbourg",
+    "date": "29/11/16",
+    "field": "HS",
+    "fixture_id": "WOGYvMj5",
+    "home": "Le Havre",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Strasbourg",
+    "date": "29/11/16",
+    "field": "HST",
+    "fixture_id": "WOGYvMj5",
+    "home": "Le Havre",
+    "source": "flashscore",
+    "target": "France/F2/2016-2017",
+    "value": 2
   },
   {
     "away": "Orleans",
