@@ -6536,8 +6536,58 @@
     "home": "Brest",
     "home_goals": 0,
     "id": "KMGp7vzb",
+    "shots": {
+      "AS": 12,
+      "AST": 7,
+      "HS": 16,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "16.12.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "10",
+        "name": "Free kicks"
+      },
+      {
+        "away": "17",
+        "home": "35",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/brest-Cr4VGaUl/summary/stats/?mid=KMGp7vzb",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/brest-Cr4VGaUl/?mid=KMGp7vzb"
   },
@@ -9310,8 +9360,58 @@
     "home": "Auxerre",
     "home_goals": 1,
     "id": "QaHt8KKi",
+    "shots": {
+      "AS": 11,
+      "AST": 2,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "16.12.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "9",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "37",
+        "home": "37",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/valenciennes-O8dsB372/summary/stats/?mid=QaHt8KKi",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/valenciennes-O8dsB372/?mid=QaHt8KKi"
   },
@@ -11700,8 +11800,58 @@
     "home": "Clermont",
     "home_goals": 3,
     "id": "bDFl6bk4",
+    "shots": {
+      "AS": 4,
+      "AST": 2,
+      "HS": 17,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "16.12.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/orleans-AqswAEFD/summary/stats/?mid=bDFl6bk4",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/orleans-AqswAEFD/?mid=bDFl6bk4"
   },
@@ -12850,8 +13000,58 @@
     "home": "Le Havre",
     "home_goals": 0,
     "id": "fu9c4xKG",
+    "shots": {
+      "AS": 8,
+      "AST": 5,
+      "HS": 10,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "16.12.2016",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "20",
+        "home": "39",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/le-havre-CIEe04GT/tours-lrpZ4Lr7/summary/stats/?mid=fu9c4xKG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/le-havre-CIEe04GT/tours-lrpZ4Lr7/?mid=fu9c4xKG"
   },
@@ -14236,8 +14436,58 @@
     "home": "Lens",
     "home_goals": 2,
     "id": "l2813dZM",
+    "shots": {
+      "AS": 5,
+      "AST": 4,
+      "HS": 14,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "17.12.2016",
+    "statistics": [
+      {
+        "away": "37%",
+        "home": "63%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "13",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gfc-ajaccio-QZuxDxup/lens-IBmris38/summary/stats/?mid=l2813dZM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gfc-ajaccio-QZuxDxup/lens-IBmris38/?mid=l2813dZM"
   },
@@ -15274,8 +15524,58 @@
     "home": "Strasbourg",
     "home_goals": 3,
     "id": "pAmxcfCj",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 10,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "16.12.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "35",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/niort-SW30dLbl/strasbourg-nP6UzIU1/summary/stats/?mid=pAmxcfCj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/niort-SW30dLbl/strasbourg-nP6UzIU1/?mid=pAmxcfCj"
   },
