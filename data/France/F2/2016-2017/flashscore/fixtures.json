@@ -812,8 +812,58 @@
     "home": "Bourg en Bresse",
     "home_goals": 3,
     "id": "0zs2KpGi",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 6,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "17.02.2017",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/tours-lrpZ4Lr7/summary/stats/?mid=0zs2KpGi",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/tours-lrpZ4Lr7/?mid=0zs2KpGi"
   },
@@ -4134,8 +4184,58 @@
     "home": "Red Star",
     "home_goals": 1,
     "id": "ARkGFMUM",
+    "shots": {
+      "AS": 14,
+      "AST": 6,
+      "HS": 11,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "17.02.2017",
+    "statistics": [
+      {
+        "away": "62%",
+        "home": "38%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "10",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "36",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/red-star-2kM6ufaS/strasbourg-nP6UzIU1/summary/stats/?mid=ARkGFMUM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/red-star-2kM6ufaS/strasbourg-nP6UzIU1/?mid=ARkGFMUM"
   },
@@ -5968,8 +6068,58 @@
     "home": "GFC Ajaccio",
     "home_goals": 1,
     "id": "Ead7Hr0A",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "17.02.2017",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "34",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gfc-ajaccio-QZuxDxup/niort-SW30dLbl/summary/stats/?mid=Ead7Hr0A",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gfc-ajaccio-QZuxDxup/niort-SW30dLbl/?mid=Ead7Hr0A"
   },
@@ -7664,8 +7814,58 @@
     "home": "Valenciennes",
     "home_goals": 1,
     "id": "K0uj9K7j",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "17.02.2017",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "31",
+        "home": "37",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/amiens-sc-lKkBAsxF/valenciennes-O8dsB372/summary/stats/?mid=K0uj9K7j",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/amiens-sc-lKkBAsxF/valenciennes-O8dsB372/?mid=K0uj9K7j"
   },
@@ -8382,8 +8582,58 @@
     "home": "Clermont",
     "home_goals": 0,
     "id": "Kxc3IOp4",
+    "shots": {
+      "AS": 9,
+      "AST": 6,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "17.02.2017",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "32",
+        "home": "35",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/reims-tItR6sEf/summary/stats/?mid=Kxc3IOp4",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/reims-tItR6sEf/?mid=Kxc3IOp4"
   },
@@ -9522,8 +9772,58 @@
     "home": "Auxerre",
     "home_goals": 1,
     "id": "MqrbLQ0o",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 11,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "17.02.2017",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "33",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/auxerre-MTLr36WA/summary/stats/?mid=MqrbLQ0o",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/auxerre-MTLr36WA/?mid=MqrbLQ0o"
   },
