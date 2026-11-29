@@ -2048,8 +2048,58 @@
     "home": "Sochaux",
     "home_goals": 2,
     "id": "6JlYczcp",
+    "shots": {
+      "AS": 9,
+      "AST": 1,
+      "HS": 14,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "16.12.2016",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "7",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/red-star-2kM6ufaS/sochaux-jPojkLXK/summary/stats/?mid=6JlYczcp",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/red-star-2kM6ufaS/sochaux-jPojkLXK/?mid=6JlYczcp"
   },
@@ -3828,8 +3878,58 @@
     "home": "AC Ajaccio",
     "home_goals": 1,
     "id": "CdDx905o",
+    "shots": {
+      "AS": 10,
+      "AST": 8,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "16.12.2016",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "28",
+        "home": "37",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/nimes-pOtlc1qr/summary/stats/?mid=CdDx905o",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/nimes-pOtlc1qr/?mid=CdDx905o"
   },
@@ -4062,8 +4162,58 @@
     "home": "Strasbourg",
     "home_goals": 3,
     "id": "E7YOkw5N",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "10.12.2016",
+    "statistics": [
+      {
+        "away": "63%",
+        "home": "37%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "41",
+        "home": "20",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lens-IBmris38/strasbourg-nP6UzIU1/summary/stats/?mid=E7YOkw5N",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lens-IBmris38/strasbourg-nP6UzIU1/?mid=E7YOkw5N"
   },
@@ -5548,8 +5698,58 @@
     "home": "Laval",
     "home_goals": 2,
     "id": "GlAg5I4A",
+    "shots": {
+      "AS": 10,
+      "AST": 3,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "16.12.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "31",
+        "home": "50",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/amiens-sc-lKkBAsxF/laval-E1wDrLsJ/summary/stats/?mid=GlAg5I4A",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/amiens-sc-lKkBAsxF/laval-E1wDrLsJ/?mid=GlAg5I4A"
   },
@@ -13120,8 +13320,58 @@
     "home": "Orleans",
     "home_goals": 2,
     "id": "hhpGiazB",
+    "shots": {
+      "AS": 5,
+      "AST": 4,
+      "HS": 10,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "12.12.2016",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "20",
+        "home": "37",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/orleans-AqswAEFD/reims-tItR6sEf/summary/stats/?mid=hhpGiazB",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/orleans-AqswAEFD/reims-tItR6sEf/?mid=hhpGiazB"
   },
@@ -17920,8 +18170,58 @@
     "home": "Red Star",
     "home_goals": 2,
     "id": "zHZKjJkH",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 6,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "09.12.2016",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "10",
+        "name": "Free kicks"
+      },
+      {
+        "away": "42",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/red-star-2kM6ufaS/valenciennes-O8dsB372/summary/stats/?mid=zHZKjJkH",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/red-star-2kM6ufaS/valenciennes-O8dsB372/?mid=zHZKjJkH"
   },
