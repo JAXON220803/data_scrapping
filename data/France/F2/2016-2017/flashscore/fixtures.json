@@ -7944,8 +7944,58 @@
     "home": "Auxerre",
     "home_goals": 0,
     "id": "KzKxElxL",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 18,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "04.02.2017",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "20",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/orleans-AqswAEFD/summary/stats/?mid=KzKxElxL",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/orleans-AqswAEFD/?mid=KzKxElxL"
   },
@@ -11612,8 +11662,58 @@
     "home": "Red Star",
     "home_goals": 2,
     "id": "UTXgKPbf",
+    "shots": {
+      "AS": 9,
+      "AST": 1,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "06.02.2017",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "33",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/red-star-2kM6ufaS/summary/stats/?mid=UTXgKPbf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/red-star-2kM6ufaS/?mid=UTXgKPbf"
   },
@@ -12888,8 +12988,58 @@
     "home": "Valenciennes",
     "home_goals": 0,
     "id": "b9PAGsbJ",
+    "shots": {
+      "AS": 15,
+      "AST": 7,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "06.02.2017",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "10",
+        "home": "26",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/le-havre-CIEe04GT/valenciennes-O8dsB372/summary/stats/?mid=b9PAGsbJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/le-havre-CIEe04GT/valenciennes-O8dsB372/?mid=b9PAGsbJ"
   },
@@ -13086,8 +13236,58 @@
     "home": "Brest",
     "home_goals": 2,
     "id": "bRItD8iR",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "04.02.2017",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "28",
+        "home": "35",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/sochaux-jPojkLXK/summary/stats/?mid=bRItD8iR",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/sochaux-jPojkLXK/?mid=bRItD8iR"
   },
@@ -16120,8 +16320,58 @@
     "home": "Niort",
     "home_goals": 3,
     "id": "ldcL5Qq1",
+    "shots": {
+      "AS": 6,
+      "AST": 5,
+      "HS": 9,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "03.02.2017",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/niort-SW30dLbl/summary/stats/?mid=ldcL5Qq1",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/niort-SW30dLbl/?mid=ldcL5Qq1"
   },
@@ -17260,8 +17510,58 @@
     "home": "Strasbourg",
     "home_goals": 2,
     "id": "pOjU34ED",
+    "shots": {
+      "AS": 5,
+      "AST": 4,
+      "HS": 16,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "03.02.2017",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "35",
+        "home": "17",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gfc-ajaccio-QZuxDxup/strasbourg-nP6UzIU1/summary/stats/?mid=pOjU34ED",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gfc-ajaccio-QZuxDxup/strasbourg-nP6UzIU1/?mid=pOjU34ED"
   },
