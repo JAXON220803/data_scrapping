@@ -12,11 +12,10 @@
       "target": "France/F2/2015-2016"
     },
     "sofascore": {
-      "previous_status": "Blocked",
       "reason": "HTTP 403: source denied access",
-      "requests": 0,
-      "retry_at": 1795947680.3904967,
-      "status": "waiting_after_error",
+      "requests": 1,
+      "retry_at": 1796060848.1748285,
+      "status": "Blocked",
       "target": "Netherlands/N1/2016-2017"
     }
   },
@@ -3828,5 +3827,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-11-29T08:43:30.248489+00:00"
+  "updated_utc": "2026-11-29T17:47:41.710355+00:00"
 }
