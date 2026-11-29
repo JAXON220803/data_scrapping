@@ -750,8 +750,58 @@
     "home": "Reims",
     "home_goals": 2,
     "id": "0xC52GlT",
+    "shots": {
+      "AS": 4,
+      "AST": 1,
+      "HS": 9,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "19.12.2016",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "9",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/reims-tItR6sEf/troyes-fsfAHubD/summary/stats/?mid=0xC52GlT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/reims-tItR6sEf/troyes-fsfAHubD/?mid=0xC52GlT"
   },
@@ -3520,8 +3570,58 @@
     "home": "GFC Ajaccio",
     "home_goals": 2,
     "id": "Aq5xks3h",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 5,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "13.01.2017",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "33",
+        "home": "41",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/gfc-ajaccio-QZuxDxup/summary/stats/?mid=Aq5xks3h",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/gfc-ajaccio-QZuxDxup/?mid=Aq5xks3h"
   },
@@ -5760,8 +5860,58 @@
     "home": "Tours",
     "home_goals": 2,
     "id": "GlKMTWWq",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "13.01.2017",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "10",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "17",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lens-IBmris38/tours-lrpZ4Lr7/summary/stats/?mid=GlKMTWWq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lens-IBmris38/tours-lrpZ4Lr7/?mid=GlKMTWWq"
   },
@@ -8456,8 +8606,58 @@
     "home": "Troyes",
     "home_goals": 1,
     "id": "OEJQSjnj",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 4,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "13.01.2017",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "23",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/troyes-fsfAHubD/summary/stats/?mid=OEJQSjnj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/troyes-fsfAHubD/?mid=OEJQSjnj"
   },
@@ -12134,8 +12334,58 @@
     "home": "Orleans",
     "home_goals": 0,
     "id": "d07lnumB",
+    "shots": {
+      "AS": 2,
+      "AST": 1,
+      "HS": 7,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "13.01.2017",
+    "statistics": [
+      {
+        "away": "59%",
+        "home": "41%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "17",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/orleans-AqswAEFD/summary/stats/?mid=d07lnumB",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/orleans-AqswAEFD/?mid=d07lnumB"
   },
@@ -13136,8 +13386,58 @@
     "home": "Bourg en Bresse",
     "home_goals": 1,
     "id": "h8AXkNmn",
+    "shots": {
+      "AS": 9,
+      "AST": 3,
+      "HS": 5,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "13.01.2017",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "28",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/reims-tItR6sEf/summary/stats/?mid=h8AXkNmn",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/reims-tItR6sEf/?mid=h8AXkNmn"
   },
