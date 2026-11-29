@@ -3502,8 +3502,58 @@
     "home": "Strasbourg",
     "home_goals": 3,
     "id": "8tfGdsOp",
+    "shots": {
+      "AS": 9,
+      "AST": 8,
+      "HS": 14,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "13.02.2017",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/orleans-AqswAEFD/strasbourg-nP6UzIU1/summary/stats/?mid=8tfGdsOp",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/orleans-AqswAEFD/strasbourg-nP6UzIU1/?mid=8tfGdsOp"
   },
@@ -7762,8 +7812,58 @@
     "home": "Laval",
     "home_goals": 1,
     "id": "KGLS5o1b",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 16,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "10.02.2017",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "9",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/laval-E1wDrLsJ/red-star-2kM6ufaS/summary/stats/?mid=KGLS5o1b",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/laval-E1wDrLsJ/red-star-2kM6ufaS/?mid=KGLS5o1b"
   },
@@ -12632,8 +12732,58 @@
     "home": "Reims",
     "home_goals": 0,
     "id": "WK2l1NFT",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 8,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "11.02.2017",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "34",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/reims-tItR6sEf/sochaux-jPojkLXK/summary/stats/?mid=WK2l1NFT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/reims-tItR6sEf/sochaux-jPojkLXK/?mid=WK2l1NFT"
   },
@@ -16908,8 +17058,58 @@
     "home": "Niort",
     "home_goals": 3,
     "id": "ldDq230N",
+    "shots": {
+      "AS": 6,
+      "AST": 6,
+      "HS": 13,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "10.02.2017",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "13",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/niort-SW30dLbl/troyes-fsfAHubD/summary/stats/?mid=ldDq230N",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/niort-SW30dLbl/troyes-fsfAHubD/?mid=ldDq230N"
   },
@@ -19832,8 +20032,58 @@
     "home": "Lens",
     "home_goals": 3,
     "id": "tW9y4PVA",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "13.02.2017",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "7",
+        "name": "Free kicks"
+      },
+      {
+        "away": "16",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/lens-IBmris38/summary/stats/?mid=tW9y4PVA",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/lens-IBmris38/?mid=tW9y4PVA"
   },
@@ -21356,8 +21606,58 @@
     "home": "AC Ajaccio",
     "home_goals": 3,
     "id": "zTJG8mHu",
+    "shots": {
+      "AS": 9,
+      "AST": 6,
+      "HS": 17,
+      "HST": 11
+    },
     "source": "flashscore",
     "source_status": "10.02.2017",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "35",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/valenciennes-O8dsB372/summary/stats/?mid=zTJG8mHu",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/valenciennes-O8dsB372/?mid=zTJG8mHu"
   },
