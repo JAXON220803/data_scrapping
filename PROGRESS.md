@@ -1,17 +1,17 @@
 # Collection progress: in_progress
 
-**Missing matches filled: 6.91% — 2,078 / 30,073**
+**Missing matches filled: 6.93% — 2,084 / 30,073**
 
 A match counts as filled only when all four shot values are present. The denominator is the originally incomplete reference matches, without counting provider duplicates.
 
-Updated: 2026-11-30T01:36:57.055543+00:00
+Updated: 2026-11-30T01:42:33.093066+00:00
 
 - Whole league-seasons selected: 115
 - Provider season tasks completed: 14/230
 - Provider match records downloaded: 4898
-- Provider records with all four shot values: 2620
-- Previously empty reference cells recovered: 8316
-- Reference matches still missing shot values: 27995
+- Provider records with all four shot values: 2626
+- Previously empty reference cells recovered: 8340
+- Reference matches still missing shot values: 27989
 
 | Season | Sofa fixtures / checked / with shots | Flash fixtures / checked / with shots | Remaining gaps | Filled % |
 |---|---:|---:|---:|---:|
@@ -41,7 +41,7 @@ Updated: 2026-11-30T01:36:57.055543+00:00
 | France/F2/2012-2013 | 0 / 0 / 0 | 110 / 110 / 0 | 380 | 0.00% |
 | France/F2/2013-2014 | 0 / 0 / 0 | 103 / 103 / 0 | 380 | 0.00% |
 | France/F2/2014-2015 | 0 / 0 / 0 | 110 / 110 / 0 | 380 | 0.00% |
-| France/F2/2015-2016 | 0 / 0 / 0 | 380 / 317 / 167 | 247 | 35.00% |
+| France/F2/2015-2016 | 0 / 0 / 0 | 380 / 323 / 173 | 241 | 36.58% |
 | France/F1/2016-2017 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
 | France/F2/2016-2017 | 0 / 0 / 0 | 382 / 382 / 382 | 74 | 80.53% |
 | France/F2/2020-2021 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
