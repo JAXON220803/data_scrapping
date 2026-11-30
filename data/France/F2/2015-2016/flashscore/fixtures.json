@@ -98,8 +98,58 @@
     "home": "Nancy",
     "home_goals": 3,
     "id": "0jRvvvcN",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 13,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "29.01.2016",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "21",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/nancy-dnIrsS0A/summary/stats/?mid=0jRvvvcN",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/nancy-dnIrsS0A/?mid=0jRvvvcN"
   },
@@ -2897,8 +2947,58 @@
     "home": "Nimes",
     "home_goals": 2,
     "id": "Cp9mtUwi",
+    "shots": {
+      "AS": 4,
+      "AST": 1,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "29.01.2016",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "39",
+        "home": "44",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/nimes-pOtlc1qr/summary/stats/?mid=Cp9mtUwi",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/nimes-pOtlc1qr/?mid=Cp9mtUwi"
   },
@@ -3234,8 +3334,58 @@
     "home": "Thonon-Evian",
     "home_goals": 0,
     "id": "EgVrwbCT",
+    "shots": {
+      "AS": 5,
+      "AST": 4,
+      "HS": 11,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "29.01.2016",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "26",
+        "name": "Free kicks"
+      },
+      {
+        "away": "35",
+        "home": "36",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/metz-4v0yqlWc/thonon-evian-ObTOBzBp/summary/stats/?mid=EgVrwbCT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/metz-4v0yqlWc/thonon-evian-ObTOBzBp/?mid=EgVrwbCT"
   },
@@ -4625,8 +4775,58 @@
     "home": "Valenciennes",
     "home_goals": 0,
     "id": "KGa8y6hM",
+    "shots": {
+      "AS": 9,
+      "AST": 3,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "29.01.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "21",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/red-star-2kM6ufaS/valenciennes-O8dsB372/summary/stats/?mid=KGa8y6hM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/red-star-2kM6ufaS/valenciennes-O8dsB372/?mid=KGa8y6hM"
   },
@@ -7802,8 +8002,58 @@
     "home": "Sochaux",
     "home_goals": 1,
     "id": "WYHAYHKp",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "29.01.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/sochaux-jPojkLXK/summary/stats/?mid=WYHAYHKp",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/sochaux-jPojkLXK/?mid=WYHAYHKp"
   },
@@ -12972,8 +13222,58 @@
     "home": "Clermont",
     "home_goals": 2,
     "id": "xCtFqrTo",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 15,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "25.01.2016",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "28",
+        "name": "Free kicks"
+      },
+      {
+        "away": "37",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/le-havre-CIEe04GT/summary/stats/?mid=xCtFqrTo",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/le-havre-CIEe04GT/?mid=xCtFqrTo"
   },
