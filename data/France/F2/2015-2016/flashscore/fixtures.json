@@ -392,8 +392,58 @@
     "home": "Niort",
     "home_goals": 2,
     "id": "2JyqCU7D",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "08.01.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/dijon-dIvQQaE7/niort-SW30dLbl/summary/stats/?mid=2JyqCU7D",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/dijon-dIvQQaE7/niort-SW30dLbl/?mid=2JyqCU7D"
   },
@@ -5034,8 +5084,58 @@
     "home": "Lens",
     "home_goals": 2,
     "id": "O6140X81",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 15,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "19.12.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "10",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "37",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/lens-IBmris38/summary/stats/?mid=O6140X81",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/lens-IBmris38/?mid=O6140X81"
   },
@@ -5147,8 +5247,58 @@
     "home": "Nancy",
     "home_goals": 1,
     "id": "OSxuDAh7",
+    "shots": {
+      "AS": 1,
+      "AST": 1,
+      "HS": 14,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "08.01.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "1",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "0",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "10",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "35",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/laval-E1wDrLsJ/nancy-dnIrsS0A/summary/stats/?mid=OSxuDAh7",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/laval-E1wDrLsJ/nancy-dnIrsS0A/?mid=OSxuDAh7"
   },
@@ -5690,8 +5840,58 @@
     "home": "AC Ajaccio",
     "home_goals": 1,
     "id": "S0qWEWNf",
+    "shots": {
+      "AS": 11,
+      "AST": 5,
+      "HS": 12,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "08.01.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "24",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "40",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/le-havre-CIEe04GT/summary/stats/?mid=S0qWEWNf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/le-havre-CIEe04GT/?mid=S0qWEWNf"
   },
@@ -6307,8 +6507,58 @@
     "home": "Bourg en Bresse",
     "home_goals": 5,
     "id": "UPTUZXaK",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 13,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "08.01.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "21",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/creteil-tCo0oNc0/summary/stats/?mid=UPTUZXaK",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/creteil-tCo0oNc0/?mid=UPTUZXaK"
   },
@@ -9100,8 +9350,58 @@
     "home": "Clermont",
     "home_goals": 4,
     "id": "jZUQzEpE",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 11,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "08.01.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/thonon-evian-ObTOBzBp/summary/stats/?mid=jZUQzEpE",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/thonon-evian-ObTOBzBp/?mid=jZUQzEpE"
   },
