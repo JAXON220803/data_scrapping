@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 2084,
-  "filled_cells_percent": 6.9331,
-  "filled_percent": 6.9298,
+  "completed_missing_matches": 2088,
+  "filled_cells_percent": 6.9464,
+  "filled_percent": 6.9431,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 4898,
-  "provider_records_with_all_shots": 2626,
-  "provider_records_with_statistics": 2630,
-  "recovered_cells": 8340,
+  "provider_records_with_all_shots": 2632,
+  "provider_records_with_statistics": 2636,
+  "recovered_cells": 8356,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 27989,
+  "reference_matches_still_missing_shots": 27985,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -879,24 +879,24 @@
       }
     },
     {
-      "cells_recovered": 556,
-      "completed_missing_matches": 139,
-      "filled_percent": 36.5789,
+      "cells_recovered": 572,
+      "completed_missing_matches": 143,
+      "filled_percent": 37.6316,
       "id": "France/F2/2015-2016",
       "initial_missing_matches": 380,
       "reference_matches": 380,
-      "remaining_missing_shots": 241,
+      "remaining_missing_shots": 237,
       "sources": {
         "flashscore": {
-          "all_shot_values": 173,
+          "all_shot_values": 179,
           "fixtures": 380,
           "inventory_complete": true,
           "inventory_shortfall": 0,
           "last_error": "Flashscore Show more returned HTTP 200 with empty archive payload (0)",
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 173,
-          "statistics_checked": 323
+          "statistics_available": 179,
+          "statistics_checked": 329
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-11-30T01:42:33.093066+00:00"
+  "updated_utc": "2026-11-30T01:48:38.400262+00:00"
 }
