@@ -2914,8 +2914,58 @@
     "home": "Auxerre",
     "home_goals": 3,
     "id": "GQiUsSd5",
+    "shots": {
+      "AS": 13,
+      "AST": 8,
+      "HS": 11,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "27.11.2015",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "31",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/creteil-tCo0oNc0/summary/stats/?mid=GQiUsSd5",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/creteil-tCo0oNc0/?mid=GQiUsSd5"
   },
@@ -5258,8 +5308,58 @@
     "home": "Paris FC",
     "home_goals": 0,
     "id": "Svjic7dh",
+    "shots": {
+      "AS": 15,
+      "AST": 9,
+      "HS": 5,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "27.11.2015",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/dijon-dIvQQaE7/paris-fc-0OEHEprs/summary/stats/?mid=Svjic7dh",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/dijon-dIvQQaE7/paris-fc-0OEHEprs/?mid=Svjic7dh"
   },
@@ -5648,8 +5748,58 @@
     "home": "Metz",
     "home_goals": 5,
     "id": "WCdraTRu",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 16,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "27.11.2015",
+    "statistics": [
+      {
+        "away": "38%",
+        "home": "62%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/metz-4v0yqlWc/summary/stats/?mid=WCdraTRu",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/metz-4v0yqlWc/?mid=WCdraTRu"
   },
@@ -7163,8 +7313,58 @@
     "home": "Thonon-Evian",
     "home_goals": 0,
     "id": "fiLxvpdU",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 6,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "27.11.2015",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "37",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/laval-E1wDrLsJ/thonon-evian-ObTOBzBp/summary/stats/?mid=fiLxvpdU",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/laval-E1wDrLsJ/thonon-evian-ObTOBzBp/?mid=fiLxvpdU"
   },
@@ -8216,8 +8416,58 @@
     "home": "Niort",
     "home_goals": 0,
     "id": "lvjxt6RH",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 11,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "27.11.2015",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "9",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "35",
+        "home": "39",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/niort-SW30dLbl/red-star-2kM6ufaS/summary/stats/?mid=lvjxt6RH",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/niort-SW30dLbl/red-star-2kM6ufaS/?mid=lvjxt6RH"
   },
@@ -8527,8 +8777,58 @@
     "home": "Nimes",
     "home_goals": 2,
     "id": "pG0nbmsn",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 14,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "27.11.2015",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "11",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "19",
+        "home": "37",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/nimes-pOtlc1qr/tours-lrpZ4Lr7/summary/stats/?mid=pG0nbmsn",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/nimes-pOtlc1qr/tours-lrpZ4Lr7/?mid=pG0nbmsn"
   },
