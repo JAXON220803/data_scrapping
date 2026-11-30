@@ -1000,6 +1000,86 @@
     "value": 4
   },
   {
+    "away": "Niort",
+    "date": "18/12/15",
+    "field": "AS",
+    "fixture_id": "CSsaMEVK",
+    "home": "Creteil",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 9
+  },
+  {
+    "away": "Niort",
+    "date": "18/12/15",
+    "field": "AST",
+    "fixture_id": "CSsaMEVK",
+    "home": "Creteil",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 6
+  },
+  {
+    "away": "Niort",
+    "date": "18/12/15",
+    "field": "HS",
+    "fixture_id": "CSsaMEVK",
+    "home": "Creteil",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 8
+  },
+  {
+    "away": "Niort",
+    "date": "18/12/15",
+    "field": "HST",
+    "fixture_id": "CSsaMEVK",
+    "home": "Creteil",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 5
+  },
+  {
+    "away": "Red Star",
+    "date": "18/12/15",
+    "field": "AS",
+    "fixture_id": "CE2Q7FGR",
+    "home": "Dijon",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 4
+  },
+  {
+    "away": "Red Star",
+    "date": "18/12/15",
+    "field": "AST",
+    "fixture_id": "CE2Q7FGR",
+    "home": "Dijon",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 0
+  },
+  {
+    "away": "Red Star",
+    "date": "18/12/15",
+    "field": "HS",
+    "fixture_id": "CE2Q7FGR",
+    "home": "Dijon",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 10
+  },
+  {
+    "away": "Red Star",
+    "date": "18/12/15",
+    "field": "HST",
+    "fixture_id": "CE2Q7FGR",
+    "home": "Dijon",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 0
+  },
+  {
     "away": "Nimes",
     "date": "18/12/15",
     "field": "AS",
@@ -1038,6 +1118,166 @@
     "source": "flashscore",
     "target": "France/F2/2015-2016",
     "value": 4
+  },
+  {
+    "away": "Auxerre",
+    "date": "18/12/15",
+    "field": "AS",
+    "fixture_id": "fXd01Dge",
+    "home": "Le Havre",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 9
+  },
+  {
+    "away": "Auxerre",
+    "date": "18/12/15",
+    "field": "AST",
+    "fixture_id": "fXd01Dge",
+    "home": "Le Havre",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 3
+  },
+  {
+    "away": "Auxerre",
+    "date": "18/12/15",
+    "field": "HS",
+    "fixture_id": "fXd01Dge",
+    "home": "Le Havre",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 5
+  },
+  {
+    "away": "Auxerre",
+    "date": "18/12/15",
+    "field": "HST",
+    "fixture_id": "fXd01Dge",
+    "home": "Le Havre",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 3
+  },
+  {
+    "away": "Ajaccio",
+    "date": "18/12/15",
+    "field": "AS",
+    "fixture_id": "Gtbd2gvk",
+    "home": "Sochaux",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 5
+  },
+  {
+    "away": "Ajaccio",
+    "date": "18/12/15",
+    "field": "AST",
+    "fixture_id": "Gtbd2gvk",
+    "home": "Sochaux",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 3
+  },
+  {
+    "away": "Ajaccio",
+    "date": "18/12/15",
+    "field": "HS",
+    "fixture_id": "Gtbd2gvk",
+    "home": "Sochaux",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 10
+  },
+  {
+    "away": "Ajaccio",
+    "date": "18/12/15",
+    "field": "HST",
+    "fixture_id": "Gtbd2gvk",
+    "home": "Sochaux",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 9
+  },
+  {
+    "away": "Paris FC",
+    "date": "18/12/15",
+    "field": "AS",
+    "fixture_id": "jJt3LYpR",
+    "home": "Valenciennes",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 9
+  },
+  {
+    "away": "Paris FC",
+    "date": "18/12/15",
+    "field": "AST",
+    "fixture_id": "jJt3LYpR",
+    "home": "Valenciennes",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 5
+  },
+  {
+    "away": "Paris FC",
+    "date": "18/12/15",
+    "field": "HS",
+    "fixture_id": "jJt3LYpR",
+    "home": "Valenciennes",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 9
+  },
+  {
+    "away": "Paris FC",
+    "date": "18/12/15",
+    "field": "HST",
+    "fixture_id": "jJt3LYpR",
+    "home": "Valenciennes",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 4
+  },
+  {
+    "away": "Metz",
+    "date": "19/12/15",
+    "field": "AS",
+    "fixture_id": "I5reNfGE",
+    "home": "Tours",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 3
+  },
+  {
+    "away": "Metz",
+    "date": "19/12/15",
+    "field": "AST",
+    "fixture_id": "I5reNfGE",
+    "home": "Tours",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 1
+  },
+  {
+    "away": "Metz",
+    "date": "19/12/15",
+    "field": "HS",
+    "fixture_id": "I5reNfGE",
+    "home": "Tours",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 10
+  },
+  {
+    "away": "Metz",
+    "date": "19/12/15",
+    "field": "HST",
+    "fixture_id": "I5reNfGE",
+    "home": "Tours",
+    "source": "flashscore",
+    "target": "France/F2/2015-2016",
+    "value": 7
   },
   {
     "away": "Nancy",

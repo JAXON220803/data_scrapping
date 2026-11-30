@@ -2389,8 +2389,58 @@
     "home": "Dijon",
     "home_goals": 0,
     "id": "CE2Q7FGR",
+    "shots": {
+      "AS": 4,
+      "AST": 0,
+      "HS": 10,
+      "HST": 0
+    },
     "source": "flashscore",
     "source_status": "18.12.2015",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/dijon-dIvQQaE7/red-star-2kM6ufaS/summary/stats/?mid=CE2Q7FGR",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/dijon-dIvQQaE7/red-star-2kM6ufaS/?mid=CE2Q7FGR"
   },
@@ -2443,8 +2493,58 @@
     "home": "Creteil",
     "home_goals": 2,
     "id": "CSsaMEVK",
+    "shots": {
+      "AS": 9,
+      "AST": 6,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "18.12.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "28",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "21",
+        "home": "18",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/creteil-tCo0oNc0/niort-SW30dLbl/summary/stats/?mid=CSsaMEVK",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/creteil-tCo0oNc0/niort-SW30dLbl/?mid=CSsaMEVK"
   },
@@ -3634,8 +3734,58 @@
     "home": "Sochaux",
     "home_goals": 3,
     "id": "Gtbd2gvk",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 10,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "18.12.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/sochaux-jPojkLXK/summary/stats/?mid=Gtbd2gvk",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/sochaux-jPojkLXK/?mid=Gtbd2gvk"
   },
@@ -3708,8 +3858,58 @@
     "home": "Tours",
     "home_goals": 2,
     "id": "I5reNfGE",
+    "shots": {
+      "AS": 3,
+      "AST": 1,
+      "HS": 10,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "19.12.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "31",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/metz-4v0yqlWc/tours-lrpZ4Lr7/summary/stats/?mid=I5reNfGE",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/metz-4v0yqlWc/tours-lrpZ4Lr7/?mid=I5reNfGE"
   },
@@ -8029,8 +8229,58 @@
     "home": "Le Havre",
     "home_goals": 1,
     "id": "fXd01Dge",
+    "shots": {
+      "AS": 9,
+      "AST": 3,
+      "HS": 5,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "18.12.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "31",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/le-havre-CIEe04GT/summary/stats/?mid=fXd01Dge",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/le-havre-CIEe04GT/?mid=fXd01Dge"
   },
@@ -8681,8 +8931,58 @@
     "home": "Valenciennes",
     "home_goals": 1,
     "id": "jJt3LYpR",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "18.12.2015",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "38",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/paris-fc-0OEHEprs/valenciennes-O8dsB372/summary/stats/?mid=jJt3LYpR",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/paris-fc-0OEHEprs/valenciennes-O8dsB372/?mid=jJt3LYpR"
   },
