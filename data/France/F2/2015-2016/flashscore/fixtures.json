@@ -319,8 +319,11 @@
     "home": "Sochaux",
     "home_goals": 0,
     "id": "2NRfTSsC",
+    "shots": {},
     "source": "flashscore",
     "source_status": "24.11.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/laval-E1wDrLsJ/sochaux-jPojkLXK/?mid=2NRfTSsC"
   },
@@ -331,8 +334,68 @@
     "home": "AC Ajaccio",
     "home_goals": 1,
     "id": "2NmQr8sa",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 8,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "27.11.2015",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "19",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "12",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/lens-IBmris38/summary/stats/?mid=2NmQr8sa",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/lens-IBmris38/?mid=2NmQr8sa"
   },
@@ -930,8 +993,58 @@
     "home": "Brest",
     "home_goals": 1,
     "id": "6VledRBb",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "27.11.2015",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "10",
+        "home": "0",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "21",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/sochaux-jPojkLXK/summary/stats/?mid=6VledRBb",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/sochaux-jPojkLXK/?mid=6VledRBb"
   },
@@ -957,8 +1070,11 @@
     "home": "Bourg en Bresse",
     "home_goals": 4,
     "id": "6eYoVlDa",
+    "shots": {},
     "source": "flashscore",
     "source_status": "24.11.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/paris-fc-0OEHEprs/?mid=6eYoVlDa"
   },
@@ -1301,8 +1417,11 @@
     "home": "Lens",
     "home_goals": 1,
     "id": "8KU2R6CO",
+    "shots": {},
     "source": "flashscore",
     "source_status": "24.11.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lens-IBmris38/niort-SW30dLbl/?mid=8KU2R6CO"
   },
@@ -1678,8 +1797,11 @@
     "home": "Red Star",
     "home_goals": 1,
     "id": "AP8ojjkP",
+    "shots": {},
     "source": "flashscore",
     "source_status": "24.11.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/red-star-2kM6ufaS/?mid=AP8ojjkP"
   },
@@ -2549,8 +2671,58 @@
     "home": "Clermont",
     "home_goals": 2,
     "id": "G0MYvQtO",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "27.11.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "8",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "23",
+        "home": "16",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/valenciennes-O8dsB372/summary/stats/?mid=G0MYvQtO",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/valenciennes-O8dsB372/?mid=G0MYvQtO"
   },
@@ -3354,8 +3526,11 @@
     "home": "Valenciennes",
     "home_goals": 2,
     "id": "KbbLqlSh",
+    "shots": {},
     "source": "flashscore",
     "source_status": "24.11.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/nimes-pOtlc1qr/valenciennes-O8dsB372/?mid=KbbLqlSh"
   },
@@ -4196,8 +4371,11 @@
     "home": "Metz",
     "home_goals": 0,
     "id": "OWSjU8S5",
+    "shots": {},
     "source": "flashscore",
     "source_status": "21.11.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/metz-4v0yqlWc/?mid=OWSjU8S5"
   },
@@ -4674,8 +4852,11 @@
     "home": "Dijon",
     "home_goals": 4,
     "id": "S4ZsWUcg",
+    "shots": {},
     "source": "flashscore",
     "source_status": "20.11.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/dijon-dIvQQaE7/?mid=S4ZsWUcg"
   },
@@ -6670,8 +6851,11 @@
     "home": "Le Havre",
     "home_goals": 0,
     "id": "dpRbSncI",
+    "shots": {},
     "source": "flashscore",
     "source_status": "23.11.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/le-havre-CIEe04GT/?mid=dpRbSncI"
   },
@@ -9123,8 +9307,11 @@
     "home": "Creteil",
     "home_goals": 0,
     "id": "t8aHpUCn",
+    "shots": {},
     "source": "flashscore",
     "source_status": "20.11.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/creteil-tCo0oNc0/nancy-dnIrsS0A/?mid=t8aHpUCn"
   },
