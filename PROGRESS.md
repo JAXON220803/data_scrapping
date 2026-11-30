@@ -4,7 +4,7 @@
 
 A match counts as filled only when all four shot values are present. The denominator is the originally incomplete reference matches, without counting provider duplicates.
 
-Updated: 2026-11-30T00:13:04.681041+00:00
+Updated: 2026-11-30T00:19:16.031526+00:00
 
 - Whole league-seasons selected: 115
 - Provider season tasks completed: 14/230
@@ -41,7 +41,7 @@ Updated: 2026-11-30T00:13:04.681041+00:00
 | France/F2/2012-2013 | 0 / 0 / 0 | 110 / 110 / 0 | 380 | 0.00% |
 | France/F2/2013-2014 | 0 / 0 / 0 | 103 / 103 / 0 | 380 | 0.00% |
 | France/F2/2014-2015 | 0 / 0 / 0 | 110 / 110 / 0 | 380 | 0.00% |
-| France/F2/2015-2016 | 0 / 0 / 0 | 380 / 172 / 110 | 292 | 23.16% |
+| France/F2/2015-2016 | 0 / 0 / 0 | 380 / 192 / 110 | 292 | 23.16% |
 | France/F1/2016-2017 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
 | France/F2/2016-2017 | 0 / 0 / 0 | 382 / 382 / 382 | 74 | 80.53% |
 | France/F2/2020-2021 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
