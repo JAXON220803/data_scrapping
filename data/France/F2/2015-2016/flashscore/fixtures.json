@@ -7568,8 +7568,58 @@
     "home": "Clermont",
     "home_goals": 2,
     "id": "Sd9rfB4I",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 16,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "19.02.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "23",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/niort-SW30dLbl/summary/stats/?mid=Sd9rfB4I",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/clermont-IRuMRua1/niort-SW30dLbl/?mid=Sd9rfB4I"
   },
@@ -9137,8 +9187,58 @@
     "home": "Nancy",
     "home_goals": 3,
     "id": "YZ9veikC",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 18,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "19.02.2016",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/nancy-dnIrsS0A/paris-fc-0OEHEprs/summary/stats/?mid=YZ9veikC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/nancy-dnIrsS0A/paris-fc-0OEHEprs/?mid=YZ9veikC"
   },
@@ -10937,8 +11037,58 @@
     "home": "Auxerre",
     "home_goals": 0,
     "id": "fqBzdXZ5",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 11,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "19.02.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/auxerre-MTLr36WA/summary/stats/?mid=fqBzdXZ5",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/auxerre-MTLr36WA/?mid=fqBzdXZ5"
   },
@@ -11180,8 +11330,58 @@
     "home": "Brest",
     "home_goals": 0,
     "id": "hvs5BCZh",
+    "shots": {
+      "AS": 18,
+      "AST": 11,
+      "HS": 6,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "19.02.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "18",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "18",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "37",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/red-star-2kM6ufaS/summary/stats/?mid=hvs5BCZh",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/red-star-2kM6ufaS/?mid=hvs5BCZh"
   },
@@ -12776,8 +12976,48 @@
     "home": "Tours",
     "home_goals": 1,
     "id": "nwzE9j45",
+    "shots": {
+      "AS": 3,
+      "AST": 1,
+      "HS": 10,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "19.02.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/tours-lrpZ4Lr7/valenciennes-O8dsB372/summary/stats/?mid=nwzE9j45",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/tours-lrpZ4Lr7/valenciennes-O8dsB372/?mid=nwzE9j45"
   },
@@ -13341,8 +13581,58 @@
     "home": "Sochaux",
     "home_goals": 0,
     "id": "r5iVHEdP",
+    "shots": {
+      "AS": 12,
+      "AST": 6,
+      "HS": 10,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "19.02.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "35",
+        "home": "35",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lens-IBmris38/sochaux-jPojkLXK/summary/stats/?mid=r5iVHEdP",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lens-IBmris38/sochaux-jPojkLXK/?mid=r5iVHEdP"
   },
