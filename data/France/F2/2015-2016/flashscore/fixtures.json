@@ -3882,8 +3882,58 @@
     "home": "Nimes",
     "home_goals": 2,
     "id": "Emr1ChKn",
+    "shots": {
+      "AS": 7,
+      "AST": 6,
+      "HS": 12,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "22.02.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "29",
+        "name": "Free kicks"
+      },
+      {
+        "away": "36",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/metz-4v0yqlWc/nimes-pOtlc1qr/summary/stats/?mid=Emr1ChKn",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/metz-4v0yqlWc/nimes-pOtlc1qr/?mid=Emr1ChKn"
   },
@@ -13105,8 +13155,58 @@
     "home": "Le Havre",
     "home_goals": 1,
     "id": "pEwcDY4t",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "20.02.2016",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "16",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/creteil-tCo0oNc0/le-havre-CIEe04GT/summary/stats/?mid=pEwcDY4t",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/creteil-tCo0oNc0/le-havre-CIEe04GT/?mid=pEwcDY4t"
   },
@@ -14013,8 +14113,58 @@
     "home": "Thonon-Evian",
     "home_goals": 1,
     "id": "t0DngVJO",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "19.02.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/thonon-evian-ObTOBzBp/summary/stats/?mid=t0DngVJO",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/thonon-evian-ObTOBzBp/?mid=t0DngVJO"
   },
@@ -15592,8 +15742,53 @@
     "home": "Laval",
     "home_goals": 2,
     "id": "z3W9AWla",
+    "shots": {
+      "AS": 12,
+      "AST": 5,
+      "HS": 4,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "19.02.2016",
+    "statistics": [
+      {
+        "away": "12",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/dijon-dIvQQaE7/laval-E1wDrLsJ/summary/stats/?mid=z3W9AWla",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/dijon-dIvQQaE7/laval-E1wDrLsJ/?mid=z3W9AWla"
   },
