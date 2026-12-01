@@ -2931,8 +2931,58 @@
     "home": "Clermont",
     "home_goals": 1,
     "id": "CSJLrNak",
+    "shots": {
+      "AS": 12,
+      "AST": 8,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "05.02.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "32",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/clermont-IRuMRua1/summary/stats/?mid=CSJLrNak",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/clermont-IRuMRua1/?mid=CSJLrNak"
   },
@@ -3546,8 +3596,58 @@
     "home": "Nimes",
     "home_goals": 1,
     "id": "Ei0G44M8",
+    "shots": {
+      "AS": 8,
+      "AST": 2,
+      "HS": 21,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "05.02.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "12",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "37",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/nimes-pOtlc1qr/niort-SW30dLbl/summary/stats/?mid=Ei0G44M8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/nimes-pOtlc1qr/niort-SW30dLbl/?mid=Ei0G44M8"
   },
@@ -5253,8 +5353,58 @@
     "home": "Thonon-Evian",
     "home_goals": 1,
     "id": "KhJPssFe",
+    "shots": {
+      "AS": 13,
+      "AST": 2,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "05.02.2016",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "11",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "33",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/paris-fc-0OEHEprs/thonon-evian-ObTOBzBp/summary/stats/?mid=KhJPssFe",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/paris-fc-0OEHEprs/thonon-evian-ObTOBzBp/?mid=KhJPssFe"
   },
@@ -9030,8 +9180,58 @@
     "home": "Nancy",
     "home_goals": 2,
     "id": "YyLHq3pq",
+    "shots": {
+      "AS": 7,
+      "AST": 2,
+      "HS": 12,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "05.02.2016",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/metz-4v0yqlWc/nancy-dnIrsS0A/summary/stats/?mid=YyLHq3pq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/metz-4v0yqlWc/nancy-dnIrsS0A/?mid=YyLHq3pq"
   },
@@ -9472,8 +9672,58 @@
     "home": "Sochaux",
     "home_goals": 1,
     "id": "bqITt1U1",
+    "shots": {
+      "AS": 7,
+      "AST": 2,
+      "HS": 7,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "05.02.2016",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/red-star-2kM6ufaS/sochaux-jPojkLXK/summary/stats/?mid=bqITt1U1",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/red-star-2kM6ufaS/sochaux-jPojkLXK/?mid=bqITt1U1"
   },
@@ -12567,8 +12817,58 @@
     "home": "Laval",
     "home_goals": 0,
     "id": "pvNmnd6s",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "05.02.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/laval-E1wDrLsJ/summary/stats/?mid=pvNmnd6s",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/laval-E1wDrLsJ/?mid=pvNmnd6s"
   },
