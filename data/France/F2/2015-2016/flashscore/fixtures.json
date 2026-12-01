@@ -160,8 +160,58 @@
     "home": "Le Havre",
     "home_goals": 0,
     "id": "0ldC5p72",
+    "shots": {
+      "AS": 10,
+      "AST": 4,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "08.02.2016",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "18",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/dijon-dIvQQaE7/le-havre-CIEe04GT/summary/stats/?mid=0ldC5p72",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/dijon-dIvQQaE7/le-havre-CIEe04GT/?mid=0ldC5p72"
   },
@@ -1955,8 +2005,58 @@
     "home": "Dijon",
     "home_goals": 2,
     "id": "8I7DthzJ",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 12,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "12.02.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "8",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/dijon-dIvQQaE7/sochaux-jPojkLXK/summary/stats/?mid=8I7DthzJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/dijon-dIvQQaE7/sochaux-jPojkLXK/?mid=8I7DthzJ"
   },
@@ -7344,8 +7444,58 @@
     "home": "Creteil",
     "home_goals": 2,
     "id": "SMvvcDKa",
+    "shots": {
+      "AS": 11,
+      "AST": 8,
+      "HS": 17,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "12.02.2016",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "8",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "21",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/creteil-tCo0oNc0/tours-lrpZ4Lr7/summary/stats/?mid=SMvvcDKa",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/creteil-tCo0oNc0/tours-lrpZ4Lr7/?mid=SMvvcDKa"
   },
@@ -7969,8 +8119,58 @@
     "home": "Niort",
     "home_goals": 1,
     "id": "UR89sYKC",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "12.02.2016",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "37",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/niort-SW30dLbl/summary/stats/?mid=UR89sYKC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/niort-SW30dLbl/?mid=UR89sYKC"
   },
@@ -9950,8 +10150,58 @@
     "home": "Bourg en Bresse",
     "home_goals": 0,
     "id": "dY0e5yDJ",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 11,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "12.02.2016",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/laval-E1wDrLsJ/summary/stats/?mid=dY0e5yDJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/laval-E1wDrLsJ/?mid=dY0e5yDJ"
   },
@@ -13583,8 +13833,58 @@
     "home": "Valenciennes",
     "home_goals": 2,
     "id": "t6Gdpzyf",
+    "shots": {
+      "AS": 20,
+      "AST": 12,
+      "HS": 6,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "05.02.2016",
+    "statistics": [
+      {
+        "away": "58%",
+        "home": "42%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "20",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "20",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "9",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "32",
+        "home": "17",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/creteil-tCo0oNc0/valenciennes-O8dsB372/summary/stats/?mid=t6Gdpzyf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/creteil-tCo0oNc0/valenciennes-O8dsB372/?mid=t6Gdpzyf"
   },
