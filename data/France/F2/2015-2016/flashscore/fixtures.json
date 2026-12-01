@@ -341,8 +341,58 @@
     "home": "Tours",
     "home_goals": 0,
     "id": "2FHhoGLm",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 4,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "05.02.2016",
+    "statistics": [
+      {
+        "away": "58%",
+        "home": "42%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lens-IBmris38/tours-lrpZ4Lr7/summary/stats/?mid=2FHhoGLm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lens-IBmris38/tours-lrpZ4Lr7/?mid=2FHhoGLm"
   },
@@ -1843,8 +1893,58 @@
     "home": "Brest",
     "home_goals": 2,
     "id": "8EaK3OyF",
+    "shots": {
+      "AS": 5,
+      "AST": 5,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "05.02.2016",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/brest-Cr4VGaUl/summary/stats/?mid=8EaK3OyF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/brest-Cr4VGaUl/?mid=8EaK3OyF"
   },
@@ -10912,8 +11012,58 @@
     "home": "Auxerre",
     "home_goals": 3,
     "id": "jajvWqGq",
+    "shots": {
+      "AS": 10,
+      "AST": 9,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "02.02.2016",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "24",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "32",
+        "home": "35",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/thonon-evian-ObTOBzBp/summary/stats/?mid=jajvWqGq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/thonon-evian-ObTOBzBp/?mid=jajvWqGq"
   },
@@ -11430,8 +11580,58 @@
     "home": "AC Ajaccio",
     "home_goals": 2,
     "id": "lj4CzQ7S",
+    "shots": {
+      "AS": 8,
+      "AST": 1,
+      "HS": 12,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "02.02.2016",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/nimes-pOtlc1qr/summary/stats/?mid=lj4CzQ7S",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ac-ajaccio-2aeoANM8/nimes-pOtlc1qr/?mid=lj4CzQ7S"
   },
@@ -11953,8 +12153,58 @@
     "home": "Bourg en Bresse",
     "home_goals": 0,
     "id": "pCnUh7Nd",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "02.02.2016",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "18",
+        "home": "37",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/tours-lrpZ4Lr7/summary/stats/?mid=pCnUh7Nd",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bourg-peronnas-Ict2iv2P/tours-lrpZ4Lr7/?mid=pCnUh7Nd"
   },
