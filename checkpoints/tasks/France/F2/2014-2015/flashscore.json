@@ -1,9 +1,9 @@
 {
   "inventory_complete": true,
   "inventory_retry_at": 1794796129.6371343,
-  "last_error": "Flashscore Show more returned HTTP 200 with empty archive payload (0)",
   "next_page": 0,
-  "phase": "statistics",
+  "phase": "done",
+  "reason": "all_source_fixtures_checked",
   "retry_at": 1794796129.6371343,
   "signature": "8fc8dd737f6a87a23bb03c4f26c5a634360fc1f7521b425adaf890a400a48811"
 }

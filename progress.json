@@ -9,11 +9,11 @@
       "reason": "Run request budget reached (20/20)",
       "requests": 20,
       "status": "paused_by_budget",
-      "target": "France/F2/2014-2015"
+      "target": "France/F2/2013-2014"
     }
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
-  "provider_fixture_records": 5168,
+  "provider_fixture_records": 5287,
   "provider_records_with_all_shots": 2683,
   "provider_records_with_statistics": 2687,
   "recovered_cells": 8524,
@@ -823,7 +823,7 @@
       "sources": {
         "flashscore": {
           "all_shot_values": 0,
-          "fixtures": 103,
+          "fixtures": 222,
           "inventory_complete": false,
           "inventory_shortfall": null,
           "last_error": "Flashscore Show more returned HTTP 200 with empty archive payload (0)",
@@ -859,11 +859,11 @@
           "fixtures": 380,
           "inventory_complete": true,
           "inventory_shortfall": 0,
-          "last_error": "Flashscore Show more returned HTTP 200 with empty archive payload (0)",
-          "phase": "statistics",
-          "reason": null,
+          "last_error": null,
+          "phase": "done",
+          "reason": "all_source_fixtures_checked",
           "statistics_available": 0,
-          "statistics_checked": 364
+          "statistics_checked": 380
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3816,9 +3816,9 @@
       }
     }
   ],
-  "source_tasks_done": 15,
+  "source_tasks_done": 16,
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-02T10:15:51.561576+00:00"
+  "updated_utc": "2026-12-02T10:21:56.144921+00:00"
 }
