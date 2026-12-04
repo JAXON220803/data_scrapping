@@ -4,11 +4,11 @@
 
 A match counts as filled only when all four shot values are present. The denominator is the originally incomplete reference matches, without counting provider duplicates.
 
-Updated: 2026-12-04T08:45:07.217938+00:00
+Updated: 2026-12-04T08:51:01.112060+00:00
 
 - Whole league-seasons selected: 115
 - Provider season tasks completed: 18/230
-- Provider match records downloaded: 5921
+- Provider match records downloaded: 6022
 - Provider records with all four shot values: 2683
 - Previously empty reference cells recovered: 8524
 - Reference matches still missing shot values: 27943
@@ -36,7 +36,7 @@ Updated: 2026-12-04T08:45:07.217938+00:00
 | England/EC/2023-2024 | 0 / 0 / 0 | 0 / 0 / 0 | 552 | 0.00% |
 | England/EC/2024-2025 | 0 / 0 / 0 | 0 / 0 / 0 | 552 | 0.00% |
 | England/EC/2025-2026 | 0 / 0 / 0 | 0 / 0 / 0 | 552 | 0.00% |
-| France/F2/2010-2011 | 0 / 0 / 0 | 221 / 110 / 0 | 380 | 0.00% |
+| France/F2/2010-2011 | 0 / 0 / 0 | 322 / 125 / 0 | 380 | 0.00% |
 | France/F2/2011-2012 | 0 / 0 / 0 | 322 / 322 / 0 | 380 | 0.00% |
 | France/F2/2012-2013 | 0 / 0 / 0 | 322 / 322 / 0 | 380 | 0.00% |
 | France/F2/2013-2014 | 0 / 0 / 0 | 322 / 317 / 0 | 380 | 0.00% |
