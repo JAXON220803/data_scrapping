@@ -6,8 +6,8 @@
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
-      "reason": "Run request budget reached (20/20)",
-      "requests": 20,
+      "reason": "Daily request budget reached (400/400); resumes next UTC day",
+      "requests": 1,
       "status": "paused_by_budget",
       "target": "Italy/I2/2016-2017"
     }
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-05T19:03:29.370051+00:00"
+  "updated_utc": "2026-12-05T19:05:02.250376+00:00"
 }
