@@ -56320,6 +56320,46 @@
     "value": 9
   },
   {
+    "away": "Pisa",
+    "date": "13/11/16",
+    "field": "AS",
+    "fixture_id": "zJ4BKAq5",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Pisa",
+    "date": "13/11/16",
+    "field": "AST",
+    "fixture_id": "zJ4BKAq5",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 1
+  },
+  {
+    "away": "Pisa",
+    "date": "13/11/16",
+    "field": "HS",
+    "fixture_id": "zJ4BKAq5",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 8
+  },
+  {
+    "away": "Pisa",
+    "date": "13/11/16",
+    "field": "HST",
+    "fixture_id": "zJ4BKAq5",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 5
+  },
+  {
     "away": "Ascoli",
     "date": "13/11/16",
     "field": "AS",
@@ -56475,6 +56515,126 @@
     "field": "HST",
     "fixture_id": "8W2JIlEH",
     "home": "Verona",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Verona",
+    "date": "18/11/16",
+    "field": "AS",
+    "fixture_id": "2o0QEuDq",
+    "home": "Cittadella",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 12
+  },
+  {
+    "away": "Verona",
+    "date": "18/11/16",
+    "field": "AST",
+    "fixture_id": "2o0QEuDq",
+    "home": "Cittadella",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 6
+  },
+  {
+    "away": "Verona",
+    "date": "18/11/16",
+    "field": "HS",
+    "fixture_id": "2o0QEuDq",
+    "home": "Cittadella",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 10
+  },
+  {
+    "away": "Verona",
+    "date": "18/11/16",
+    "field": "HST",
+    "fixture_id": "2o0QEuDq",
+    "home": "Cittadella",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 8
+  },
+  {
+    "away": "Pisa",
+    "date": "19/11/16",
+    "field": "AS",
+    "fixture_id": "ENrlYTD4",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 8
+  },
+  {
+    "away": "Pisa",
+    "date": "19/11/16",
+    "field": "AST",
+    "fixture_id": "ENrlYTD4",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 1
+  },
+  {
+    "away": "Pisa",
+    "date": "19/11/16",
+    "field": "HS",
+    "fixture_id": "ENrlYTD4",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Pisa",
+    "date": "19/11/16",
+    "field": "HST",
+    "fixture_id": "ENrlYTD4",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Carpi",
+    "date": "19/11/16",
+    "field": "AS",
+    "fixture_id": "8prhXmTA",
+    "home": "Bari",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Carpi",
+    "date": "19/11/16",
+    "field": "AST",
+    "fixture_id": "8prhXmTA",
+    "home": "Bari",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Carpi",
+    "date": "19/11/16",
+    "field": "HS",
+    "fixture_id": "8prhXmTA",
+    "home": "Bari",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 9
+  },
+  {
+    "away": "Carpi",
+    "date": "19/11/16",
+    "field": "HST",
+    "fixture_id": "8prhXmTA",
+    "home": "Bari",
     "source": "flashscore",
     "target": "Italy/I2/2016-2017",
     "value": 5
