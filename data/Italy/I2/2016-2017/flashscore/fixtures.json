@@ -1007,8 +1007,63 @@
     "home": "Salernitana",
     "home_goals": 4,
     "id": "4bdSGSrU",
+    "shots": {
+      "AS": 12,
+      "AST": 5,
+      "HS": 15,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "13.11.2016",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/ternana-zVUNUKkf/summary/stats/?mid=4bdSGSrU",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/ternana-zVUNUKkf/?mid=4bdSGSrU"
   },
@@ -1536,8 +1591,63 @@
     "home": "Spal",
     "home_goals": 3,
     "id": "67rfCnio",
+    "shots": {
+      "AS": 8,
+      "AST": 6,
+      "HS": 12,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "12.11.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/spal-SCurW5ZE/summary/stats/?mid=67rfCnio",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/spal-SCurW5ZE/?mid=67rfCnio"
   },
@@ -3097,8 +3207,63 @@
     "home": "Avellino",
     "home_goals": 0,
     "id": "COVNAZFt",
+    "shots": {
+      "AS": 12,
+      "AST": 7,
+      "HS": 12,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "06.11.2016",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/frosinone-pfo9H1Wp/summary/stats/?mid=COVNAZFt",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/frosinone-pfo9H1Wp/?mid=COVNAZFt"
   },
@@ -8934,8 +9099,63 @@
     "home": "L.R. Vicenza",
     "home_goals": 0,
     "id": "YDztzjqh",
+    "shots": {
+      "AS": 4,
+      "AST": 1,
+      "HS": 6,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "12.11.2016",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "13",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "25",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/vicenza-plvm35Pu/summary/stats/?mid=YDztzjqh",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/vicenza-plvm35Pu/?mid=YDztzjqh"
   },
@@ -13959,8 +14179,63 @@
     "home": "Ternana",
     "home_goals": 0,
     "id": "rTJe39EU",
+    "shots": {
+      "AS": 15,
+      "AST": 8,
+      "HS": 11,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "07.11.2016",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/benevento-rZhSxrse/ternana-zVUNUKkf/summary/stats/?mid=rTJe39EU",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/benevento-rZhSxrse/ternana-zVUNUKkf/?mid=rTJe39EU"
   },
@@ -15886,8 +16161,63 @@
     "home": "Pro Vercelli",
     "home_goals": 0,
     "id": "z3Gm5VqI",
+    "shots": {
+      "AS": 4,
+      "AST": 0,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "05.11.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/pro-vercelli-KjGeTD9G/summary/stats/?mid=z3Gm5VqI",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/pro-vercelli-KjGeTD9G/?mid=z3Gm5VqI"
   },
