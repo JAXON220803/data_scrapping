@@ -193,8 +193,63 @@
     "home": "Cittadella",
     "home_goals": 0,
     "id": "0lxgDDJl",
+    "shots": {
+      "AS": 9,
+      "AST": 6,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "24.09.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/cittadella-C0yUqo8c/summary/stats/?mid=0lxgDDJl",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/cittadella-C0yUqo8c/?mid=0lxgDDJl"
   },
@@ -2850,8 +2905,63 @@
     "home": "Ternana",
     "home_goals": 0,
     "id": "GdbALyC8",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 5,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "20.09.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/ternana-zVUNUKkf/summary/stats/?mid=GdbALyC8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/ternana-zVUNUKkf/?mid=GdbALyC8"
   },
@@ -4146,8 +4256,63 @@
     "home": "Novara",
     "home_goals": 2,
     "id": "O2BOcYJ1",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 22,
+      "HST": 11
+    },
     "source": "flashscore",
     "source_status": "20.09.2016",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "22",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "22",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "11",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/novara-rPRQmc5D/summary/stats/?mid=O2BOcYJ1",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/novara-rPRQmc5D/?mid=O2BOcYJ1"
   },
@@ -5865,8 +6030,63 @@
     "home": "Avellino",
     "home_goals": 0,
     "id": "UoNu6dCL",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 10,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "20.09.2016",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/cittadella-C0yUqo8c/summary/stats/?mid=UoNu6dCL",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/cittadella-C0yUqo8c/?mid=UoNu6dCL"
   },
@@ -6282,8 +6502,63 @@
     "home": "Brescia",
     "home_goals": 2,
     "id": "YDIB0zzq",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "20.09.2016",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "28",
+        "name": "Free kicks"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "24",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/carpi-4Mj4hjbN/summary/stats/?mid=YDIB0zzq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/carpi-4Mj4hjbN/?mid=YDIB0zzq"
   },
@@ -8289,8 +8564,63 @@
     "home": "Ascoli",
     "home_goals": 2,
     "id": "jeOy7xcF",
+    "shots": {
+      "AS": 7,
+      "AST": 1,
+      "HS": 10,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "20.09.2016",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/vicenza-plvm35Pu/summary/stats/?mid=jeOy7xcF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/vicenza-plvm35Pu/?mid=jeOy7xcF"
   },
