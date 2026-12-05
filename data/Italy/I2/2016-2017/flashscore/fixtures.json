@@ -5738,8 +5738,63 @@
     "home": "Carpi",
     "home_goals": 1,
     "id": "SOVo7cEC",
+    "shots": {
+      "AS": 11,
+      "AST": 4,
+      "HS": 8,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "03.10.2016",
+    "statistics": [
+      {
+        "away": "60%",
+        "home": "40%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/pisa-roasMsOT/summary/stats/?mid=SOVo7cEC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/pisa-roasMsOT/?mid=SOVo7cEC"
   },
@@ -5824,8 +5879,63 @@
     "home": "Cittadella",
     "home_goals": 2,
     "id": "Sd9E8AkH",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 11,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "08.10.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "19",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/frosinone-pfo9H1Wp/summary/stats/?mid=Sd9E8AkH",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/frosinone-pfo9H1Wp/?mid=Sd9E8AkH"
   },
@@ -7555,8 +7665,63 @@
     "home": "Ascoli",
     "home_goals": 0,
     "id": "bqvVAuFm",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 13,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "02.10.2016",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/spezia-re6VD39b/summary/stats/?mid=bqvVAuFm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/spezia-re6VD39b/?mid=bqvVAuFm"
   },
@@ -11341,8 +11506,63 @@
     "home": "Cesena",
     "home_goals": 2,
     "id": "tSZk6HTI",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 13,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "02.10.2016",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/latina-CrARgwBF/summary/stats/?mid=tSZk6HTI",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/latina-CrARgwBF/?mid=tSZk6HTI"
   },
@@ -12251,8 +12471,63 @@
     "home": "Novara",
     "home_goals": 1,
     "id": "xWbl28Sp",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 8,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "08.10.2016",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/novara-rPRQmc5D/summary/stats/?mid=xWbl28Sp",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/novara-rPRQmc5D/?mid=xWbl28Sp"
   },
@@ -12409,8 +12684,63 @@
     "home": "Avellino",
     "home_goals": 3,
     "id": "xzwZ9aUg",
+    "shots": {
+      "AS": 16,
+      "AST": 7,
+      "HS": 8,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "01.10.2016",
+    "statistics": [
+      {
+        "away": "58%",
+        "home": "42%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "9",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/pro-vercelli-KjGeTD9G/summary/stats/?mid=xzwZ9aUg",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/pro-vercelli-KjGeTD9G/?mid=xzwZ9aUg"
   },
