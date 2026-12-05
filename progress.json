@@ -1,33 +1,31 @@
 {
-  "completed_missing_matches": 2130,
-  "filled_cells_percent": 7.0861,
-  "filled_percent": 7.0828,
+  "completed_missing_matches": 2133,
+  "filled_cells_percent": 7.0961,
+  "filled_percent": 7.0927,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
-      "reason": "TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Show more matches\", exact=True)\n    - locator resolved to <button data-testid=\"wcl-bu",
-      "requests": 19,
-      "retry_at": 1796460281.2489276,
-      "status": "adapter_error",
+      "reason": "Run request budget reached (20/20)",
+      "requests": 20,
+      "status": "paused_by_budget",
       "target": "Italy/I2/2016-2017"
     },
     "sofascore": {
-      "previous_status": "Blocked",
       "reason": "HTTP 403: source denied access",
-      "requests": 0,
-      "retry_at": 1796489910.8670142,
-      "status": "waiting_after_error",
+      "requests": 1,
+      "retry_at": 1796577050.1754904,
+      "status": "Blocked",
       "target": "Netherlands/N1/2016-2017"
     }
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
-  "provider_fixture_records": 6045,
-  "provider_records_with_all_shots": 2683,
-  "provider_records_with_statistics": 2687,
-  "recovered_cells": 8524,
+  "provider_fixture_records": 6331,
+  "provider_records_with_all_shots": 2687,
+  "provider_records_with_statistics": 2691,
+  "recovered_cells": 8536,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 27943,
+  "reference_matches_still_missing_shots": 27940,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -1911,24 +1909,24 @@
       }
     },
     {
-      "cells_recovered": 352,
-      "completed_missing_matches": 88,
-      "filled_percent": 19.0476,
+      "cells_recovered": 364,
+      "completed_missing_matches": 91,
+      "filled_percent": 19.697,
       "id": "Italy/I2/2016-2017",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 374,
+      "remaining_missing_shots": 371,
       "sources": {
         "flashscore": {
-          "all_shot_values": 116,
-          "fixtures": 139,
-          "inventory_complete": false,
-          "inventory_shortfall": null,
+          "all_shot_values": 120,
+          "fixtures": 425,
+          "inventory_complete": true,
+          "inventory_shortfall": 37,
           "last_error": "Flashscore Show more returned HTTP 200 with empty archive payload (0)",
-          "phase": "inventory",
+          "phase": "statistics",
           "reason": null,
-          "statistics_available": 116,
-          "statistics_checked": 116
+          "statistics_available": 120,
+          "statistics_checked": 120
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3829,5 +3827,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-05T07:45:10.674180+00:00"
+  "updated_utc": "2026-12-05T17:16:12.511498+00:00"
 }
