@@ -492,8 +492,63 @@
     "home": "Ternana",
     "home_goals": 4,
     "id": "0p25hh0C",
+    "shots": {
+      "AS": 18,
+      "AST": 7,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "29.10.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "18",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "18",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "11",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/ternana-zVUNUKkf/summary/stats/?mid=0p25hh0C",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/ternana-zVUNUKkf/?mid=0p25hh0C"
   },
@@ -1280,8 +1335,63 @@
     "home": "Frosinone",
     "home_goals": 2,
     "id": "630kdz1m",
+    "shots": {
+      "AS": 10,
+      "AST": 6,
+      "HS": 9,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "29.10.2016",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/frosinone-pfo9H1Wp/summary/stats/?mid=630kdz1m",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/frosinone-pfo9H1Wp/?mid=630kdz1m"
   },
@@ -4817,8 +4927,63 @@
     "home": "Bari",
     "home_goals": 2,
     "id": "KCRWwgoJ",
+    "shots": {
+      "AS": 3,
+      "AST": 1,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "29.10.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/pro-vercelli-KjGeTD9G/summary/stats/?mid=KCRWwgoJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/pro-vercelli-KjGeTD9G/?mid=KCRWwgoJ"
   },
@@ -6881,8 +7046,63 @@
     "home": "Salernitana",
     "home_goals": 0,
     "id": "SIlbfEVa",
+    "shots": {
+      "AS": 7,
+      "AST": 0,
+      "HS": 11,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "29.10.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/pisa-roasMsOT/salernitana-Mq05g4BP/summary/stats/?mid=SIlbfEVa",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/pisa-roasMsOT/salernitana-Mq05g4BP/?mid=SIlbfEVa"
   },
@@ -9591,8 +9811,63 @@
     "home": "Benevento",
     "home_goals": 1,
     "id": "dUAF2xOJ",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "29.10.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/benevento-rZhSxrse/spezia-re6VD39b/summary/stats/?mid=dUAF2xOJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/benevento-rZhSxrse/spezia-re6VD39b/?mid=dUAF2xOJ"
   },
@@ -10115,8 +10390,63 @@
     "home": "Cittadella",
     "home_goals": 2,
     "id": "h0docGos",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 18,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "29.10.2016",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "13",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "28",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "24",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/latina-CrARgwBF/summary/stats/?mid=h0docGos",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/latina-CrARgwBF/?mid=h0docGos"
   },
