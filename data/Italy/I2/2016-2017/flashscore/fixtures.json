@@ -425,8 +425,63 @@
     "home": "Ternana",
     "home_goals": 1,
     "id": "0nDrs4eq",
+    "shots": {
+      "AS": 13,
+      "AST": 4,
+      "HS": 6,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "22.10.2016",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/ternana-zVUNUKkf/summary/stats/?mid=0nDrs4eq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/ternana-zVUNUKkf/?mid=0nDrs4eq"
   },
@@ -1340,8 +1395,63 @@
     "home": "Bari",
     "home_goals": 3,
     "id": "6BY5TpRq",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 11,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "22.10.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/trapani-WKvNghE4/summary/stats/?mid=6BY5TpRq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/trapani-WKvNghE4/?mid=6BY5TpRq"
   },
@@ -1994,8 +2104,63 @@
     "home": "Novara",
     "home_goals": 1,
     "id": "8lY3ln39",
+    "shots": {
+      "AS": 3,
+      "AST": 1,
+      "HS": 15,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "22.10.2016",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/novara-rPRQmc5D/summary/stats/?mid=8lY3ln39",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/novara-rPRQmc5D/?mid=8lY3ln39"
   },
@@ -6673,8 +6838,63 @@
     "home": "Spal",
     "home_goals": 3,
     "id": "U3MCnQXL",
+    "shots": {
+      "AS": 25,
+      "AST": 14,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "22.10.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "25",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "25",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "11",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/spal-SCurW5ZE/summary/stats/?mid=U3MCnQXL",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/spal-SCurW5ZE/?mid=U3MCnQXL"
   },
@@ -11490,8 +11710,63 @@
     "home": "Salernitana",
     "home_goals": 1,
     "id": "nuX7m6IF",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 16,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "22.10.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/salernitana-Mq05g4BP/summary/stats/?mid=nuX7m6IF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/salernitana-Mq05g4BP/?mid=nuX7m6IF"
   },
@@ -13111,8 +13386,63 @@
     "home": "Latina",
     "home_goals": 1,
     "id": "vFTakSm3",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 6,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "22.10.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/pisa-roasMsOT/summary/stats/?mid=vFTakSm3",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/pisa-roasMsOT/?mid=vFTakSm3"
   },
