@@ -3336,8 +3336,63 @@
     "home": "Ascoli",
     "home_goals": 2,
     "id": "AFqdFF7P",
+    "shots": {
+      "AS": 11,
+      "AST": 6,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "13.12.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/entella-hUuJfYbb/summary/stats/?mid=AFqdFF7P",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/entella-hUuJfYbb/?mid=AFqdFF7P"
   },
@@ -5428,8 +5483,63 @@
     "home": "Trapani",
     "home_goals": 1,
     "id": "GbZmmCtN",
+    "shots": {
+      "AS": 11,
+      "AST": 7,
+      "HS": 9,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "16.12.2016",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "19",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/trapani-WKvNghE4/summary/stats/?mid=GbZmmCtN",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/trapani-WKvNghE4/?mid=GbZmmCtN"
   },
@@ -6292,8 +6402,63 @@
     "home": "Brescia",
     "home_goals": 0,
     "id": "IuPQZ166",
+    "shots": {
+      "AS": 11,
+      "AST": 8,
+      "HS": 11,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "11.12.2016",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/novara-rPRQmc5D/summary/stats/?mid=IuPQZ166",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/novara-rPRQmc5D/?mid=IuPQZ166"
   },
@@ -8832,8 +8997,63 @@
     "home": "Frosinone",
     "home_goals": 1,
     "id": "Qs6HdPDJ",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 10,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "10.12.2016",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "27",
+        "name": "Free kicks"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/salernitana-Mq05g4BP/summary/stats/?mid=Qs6HdPDJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/salernitana-Mq05g4BP/?mid=Qs6HdPDJ"
   },
@@ -10629,8 +10849,63 @@
     "home": "L.R. Vicenza",
     "home_goals": 1,
     "id": "Wrk0l1La",
+    "shots": {
+      "AS": 7,
+      "AST": 2,
+      "HS": 3,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "10.12.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "6",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/verona-rJVAIaHo/vicenza-plvm35Pu/summary/stats/?mid=Wrk0l1La",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/verona-rJVAIaHo/vicenza-plvm35Pu/?mid=Wrk0l1La"
   },
@@ -18004,8 +18279,63 @@
     "home": "Avellino",
     "home_goals": 1,
     "id": "vkQMzri0",
+    "shots": {
+      "AS": 12,
+      "AST": 6,
+      "HS": 11,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "10.12.2016",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/benevento-rZhSxrse/summary/stats/?mid=vkQMzri0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/benevento-rZhSxrse/?mid=vkQMzri0"
   },
