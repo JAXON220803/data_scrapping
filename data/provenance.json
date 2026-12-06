@@ -58080,6 +58080,46 @@
     "value": 6
   },
   {
+    "away": "Brescia",
+    "date": "17/12/16",
+    "field": "AS",
+    "fixture_id": "vgvPhGCo",
+    "home": "Latina",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 15
+  },
+  {
+    "away": "Brescia",
+    "date": "17/12/16",
+    "field": "AST",
+    "fixture_id": "vgvPhGCo",
+    "home": "Latina",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 6
+  },
+  {
+    "away": "Brescia",
+    "date": "17/12/16",
+    "field": "HS",
+    "fixture_id": "vgvPhGCo",
+    "home": "Latina",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 12
+  },
+  {
+    "away": "Brescia",
+    "date": "17/12/16",
+    "field": "HST",
+    "fixture_id": "vgvPhGCo",
+    "home": "Latina",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 5
+  },
+  {
     "away": "Cesena",
     "date": "17/12/16",
     "field": "AS",
@@ -58198,6 +58238,166 @@
     "source": "flashscore",
     "target": "Italy/I2/2016-2017",
     "value": 2
+  },
+  {
+    "away": "Perugia",
+    "date": "17/12/16",
+    "field": "AS",
+    "fixture_id": "roytkYBA",
+    "home": "Spezia",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 6
+  },
+  {
+    "away": "Perugia",
+    "date": "17/12/16",
+    "field": "AST",
+    "fixture_id": "roytkYBA",
+    "home": "Spezia",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Perugia",
+    "date": "17/12/16",
+    "field": "HS",
+    "fixture_id": "roytkYBA",
+    "home": "Spezia",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 13
+  },
+  {
+    "away": "Perugia",
+    "date": "17/12/16",
+    "field": "HST",
+    "fixture_id": "roytkYBA",
+    "home": "Spezia",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Ascoli",
+    "date": "18/12/16",
+    "field": "AS",
+    "fixture_id": "hbw9nujC",
+    "home": "Benevento",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Ascoli",
+    "date": "18/12/16",
+    "field": "AST",
+    "fixture_id": "hbw9nujC",
+    "home": "Benevento",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Ascoli",
+    "date": "18/12/16",
+    "field": "HS",
+    "fixture_id": "hbw9nujC",
+    "home": "Benevento",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 21
+  },
+  {
+    "away": "Ascoli",
+    "date": "18/12/16",
+    "field": "HST",
+    "fixture_id": "hbw9nujC",
+    "home": "Benevento",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 8
+  },
+  {
+    "away": "Bari",
+    "date": "24/12/16",
+    "field": "AS",
+    "fixture_id": "EqhinWeT",
+    "home": "Ascoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Bari",
+    "date": "24/12/16",
+    "field": "AST",
+    "fixture_id": "EqhinWeT",
+    "home": "Ascoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Bari",
+    "date": "24/12/16",
+    "field": "HS",
+    "fixture_id": "EqhinWeT",
+    "home": "Ascoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 18
+  },
+  {
+    "away": "Bari",
+    "date": "24/12/16",
+    "field": "HST",
+    "fixture_id": "EqhinWeT",
+    "home": "Ascoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Benevento",
+    "date": "24/12/16",
+    "field": "AS",
+    "fixture_id": "8nBE3XQ3",
+    "home": "Frosinone",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 9
+  },
+  {
+    "away": "Benevento",
+    "date": "24/12/16",
+    "field": "AST",
+    "fixture_id": "8nBE3XQ3",
+    "home": "Frosinone",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 8
+  },
+  {
+    "away": "Benevento",
+    "date": "24/12/16",
+    "field": "HS",
+    "fixture_id": "8nBE3XQ3",
+    "home": "Frosinone",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 16
+  },
+  {
+    "away": "Benevento",
+    "date": "24/12/16",
+    "field": "HST",
+    "fixture_id": "8nBE3XQ3",
+    "home": "Frosinone",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 5
   },
   {
     "away": "Carpi",
