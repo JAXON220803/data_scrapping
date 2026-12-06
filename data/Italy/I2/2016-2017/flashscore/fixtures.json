@@ -1411,8 +1411,63 @@
     "home": "Spezia",
     "home_goals": 2,
     "id": "4QYmbi7E",
+    "shots": {
+      "AS": 9,
+      "AST": 3,
+      "HS": 6,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "18.02.2017",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "19",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/spezia-re6VD39b/trapani-WKvNghE4/summary/stats/?mid=4QYmbi7E",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/spezia-re6VD39b/trapani-WKvNghE4/?mid=4QYmbi7E"
   },
@@ -3072,8 +3127,63 @@
     "home": "Ternana",
     "home_goals": 0,
     "id": "8QPjsaWM",
+    "shots": {
+      "AS": 9,
+      "AST": 3,
+      "HS": 6,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "12.02.2017",
+    "statistics": [
+      {
+        "away": "58%",
+        "home": "42%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/ternana-zVUNUKkf/summary/stats/?mid=8QPjsaWM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/ternana-zVUNUKkf/?mid=8QPjsaWM"
   },
@@ -14272,8 +14382,63 @@
     "home": "Latina",
     "home_goals": 0,
     "id": "bTsbyUa1",
+    "shots": {
+      "AS": 12,
+      "AST": 5,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "17.02.2017",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/novara-rPRQmc5D/summary/stats/?mid=bTsbyUa1",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/novara-rPRQmc5D/?mid=bTsbyUa1"
   },
@@ -17321,8 +17486,63 @@
     "home": "Benevento",
     "home_goals": 2,
     "id": "jkVoruHG",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 19,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "11.02.2017",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "19",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "19",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/benevento-rZhSxrse/latina-CrARgwBF/summary/stats/?mid=jkVoruHG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/benevento-rZhSxrse/latina-CrARgwBF/?mid=jkVoruHG"
   },
@@ -18374,8 +18594,63 @@
     "home": "Brescia",
     "home_goals": 1,
     "id": "nHOftJoT",
+    "shots": {
+      "AS": 8,
+      "AST": 6,
+      "HS": 14,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "11.02.2017",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/pisa-roasMsOT/summary/stats/?mid=nHOftJoT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/pisa-roasMsOT/?mid=nHOftJoT"
   },
@@ -19092,8 +19367,63 @@
     "home": "Ascoli",
     "home_goals": 3,
     "id": "ny5AL5nk",
+    "shots": {
+      "AS": 14,
+      "AST": 6,
+      "HS": 4,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "14.02.2017",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "13",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "23",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/pro-vercelli-KjGeTD9G/summary/stats/?mid=ny5AL5nk",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/pro-vercelli-KjGeTD9G/?mid=ny5AL5nk"
   },
