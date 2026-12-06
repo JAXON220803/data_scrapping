@@ -56960,6 +56960,86 @@
     "value": 2
   },
   {
+    "away": "Avellino",
+    "date": "26/11/16",
+    "field": "AS",
+    "fixture_id": "xS61C78r",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 6
+  },
+  {
+    "away": "Avellino",
+    "date": "26/11/16",
+    "field": "AST",
+    "fixture_id": "xS61C78r",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Avellino",
+    "date": "26/11/16",
+    "field": "HS",
+    "fixture_id": "xS61C78r",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 14
+  },
+  {
+    "away": "Avellino",
+    "date": "26/11/16",
+    "field": "HST",
+    "fixture_id": "xS61C78r",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 11
+  },
+  {
+    "away": "Ternana",
+    "date": "26/11/16",
+    "field": "AS",
+    "fixture_id": "Wl65BRNl",
+    "home": "Frosinone",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Ternana",
+    "date": "26/11/16",
+    "field": "AST",
+    "fixture_id": "Wl65BRNl",
+    "home": "Frosinone",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Ternana",
+    "date": "26/11/16",
+    "field": "HS",
+    "fixture_id": "Wl65BRNl",
+    "home": "Frosinone",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 13
+  },
+  {
+    "away": "Ternana",
+    "date": "26/11/16",
+    "field": "HST",
+    "fixture_id": "Wl65BRNl",
+    "home": "Frosinone",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 6
+  },
+  {
     "away": "Novara",
     "date": "26/11/16",
     "field": "AS",
@@ -57038,6 +57118,126 @@
     "source": "flashscore",
     "target": "Italy/I2/2016-2017",
     "value": 5
+  },
+  {
+    "away": "Latina",
+    "date": "26/11/16",
+    "field": "AS",
+    "fixture_id": "Wpj4WSaE",
+    "home": "Spal",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 10
+  },
+  {
+    "away": "Latina",
+    "date": "26/11/16",
+    "field": "AST",
+    "fixture_id": "Wpj4WSaE",
+    "home": "Spal",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 0
+  },
+  {
+    "away": "Latina",
+    "date": "26/11/16",
+    "field": "HS",
+    "fixture_id": "Wpj4WSaE",
+    "home": "Spal",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Latina",
+    "date": "26/11/16",
+    "field": "HST",
+    "fixture_id": "Wpj4WSaE",
+    "home": "Spal",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 1
+  },
+  {
+    "away": "Bari",
+    "date": "27/11/16",
+    "field": "AS",
+    "fixture_id": "Au59Aowe",
+    "home": "Verona",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Bari",
+    "date": "27/11/16",
+    "field": "AST",
+    "fixture_id": "Au59Aowe",
+    "home": "Verona",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Bari",
+    "date": "27/11/16",
+    "field": "HS",
+    "fixture_id": "Au59Aowe",
+    "home": "Verona",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Bari",
+    "date": "27/11/16",
+    "field": "HST",
+    "fixture_id": "Au59Aowe",
+    "home": "Verona",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Pro Vercelli",
+    "date": "28/11/16",
+    "field": "AS",
+    "fixture_id": "KAn0X8p8",
+    "home": "Salernitana",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 10
+  },
+  {
+    "away": "Pro Vercelli",
+    "date": "28/11/16",
+    "field": "AST",
+    "fixture_id": "KAn0X8p8",
+    "home": "Salernitana",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Pro Vercelli",
+    "date": "28/11/16",
+    "field": "HS",
+    "fixture_id": "KAn0X8p8",
+    "home": "Salernitana",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 14
+  },
+  {
+    "away": "Pro Vercelli",
+    "date": "28/11/16",
+    "field": "HST",
+    "fixture_id": "KAn0X8p8",
+    "home": "Salernitana",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 7
   },
   {
     "away": "Carpi",
