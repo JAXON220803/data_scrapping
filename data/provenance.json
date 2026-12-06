@@ -59080,6 +59080,46 @@
     "value": 3
   },
   {
+    "away": "Bari",
+    "date": "21/01/17",
+    "field": "AS",
+    "fixture_id": "Y9MNU9P2",
+    "home": "Cittadella",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Bari",
+    "date": "21/01/17",
+    "field": "AST",
+    "fixture_id": "Y9MNU9P2",
+    "home": "Cittadella",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Bari",
+    "date": "21/01/17",
+    "field": "HS",
+    "fixture_id": "Y9MNU9P2",
+    "home": "Cittadella",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 20
+  },
+  {
+    "away": "Bari",
+    "date": "21/01/17",
+    "field": "HST",
+    "fixture_id": "Y9MNU9P2",
+    "home": "Cittadella",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 13
+  },
+  {
     "away": "Verona",
     "date": "21/01/17",
     "field": "AS",
@@ -59120,6 +59160,86 @@
     "value": 5
   },
   {
+    "away": "Ternana",
+    "date": "21/01/17",
+    "field": "AS",
+    "fixture_id": "f18IJqH1",
+    "home": "Pisa",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Ternana",
+    "date": "21/01/17",
+    "field": "AST",
+    "fixture_id": "f18IJqH1",
+    "home": "Pisa",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Ternana",
+    "date": "21/01/17",
+    "field": "HS",
+    "fixture_id": "f18IJqH1",
+    "home": "Pisa",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Ternana",
+    "date": "21/01/17",
+    "field": "HST",
+    "fixture_id": "f18IJqH1",
+    "home": "Pisa",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Benevento",
+    "date": "21/01/17",
+    "field": "AS",
+    "fixture_id": "nDQRTTv9",
+    "home": "Spal",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 11
+  },
+  {
+    "away": "Benevento",
+    "date": "21/01/17",
+    "field": "AST",
+    "fixture_id": "nDQRTTv9",
+    "home": "Spal",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Benevento",
+    "date": "21/01/17",
+    "field": "HS",
+    "fixture_id": "nDQRTTv9",
+    "home": "Spal",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 8
+  },
+  {
+    "away": "Benevento",
+    "date": "21/01/17",
+    "field": "HST",
+    "fixture_id": "nDQRTTv9",
+    "home": "Spal",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 6
+  },
+  {
     "away": "Novara",
     "date": "21/01/17",
     "field": "AS",
@@ -59155,6 +59275,86 @@
     "field": "HST",
     "fixture_id": "4CF5MoXr",
     "home": "Trapani",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Spezia",
+    "date": "22/01/17",
+    "field": "AS",
+    "fixture_id": "0v9EKP1e",
+    "home": "Salernitana",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 9
+  },
+  {
+    "away": "Spezia",
+    "date": "22/01/17",
+    "field": "AST",
+    "fixture_id": "0v9EKP1e",
+    "home": "Salernitana",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Spezia",
+    "date": "22/01/17",
+    "field": "HS",
+    "fixture_id": "0v9EKP1e",
+    "home": "Salernitana",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 6
+  },
+  {
+    "away": "Spezia",
+    "date": "22/01/17",
+    "field": "HST",
+    "fixture_id": "0v9EKP1e",
+    "home": "Salernitana",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Cesena",
+    "date": "23/01/17",
+    "field": "AS",
+    "fixture_id": "UyGWSmfF",
+    "home": "Perugia",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 6
+  },
+  {
+    "away": "Cesena",
+    "date": "23/01/17",
+    "field": "AST",
+    "fixture_id": "UyGWSmfF",
+    "home": "Perugia",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Cesena",
+    "date": "23/01/17",
+    "field": "HS",
+    "fixture_id": "UyGWSmfF",
+    "home": "Perugia",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 10
+  },
+  {
+    "away": "Cesena",
+    "date": "23/01/17",
+    "field": "HST",
+    "fixture_id": "UyGWSmfF",
+    "home": "Perugia",
     "source": "flashscore",
     "target": "Italy/I2/2016-2017",
     "value": 7
