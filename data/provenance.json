@@ -60080,6 +60080,126 @@
     "value": 3
   },
   {
+    "away": "Trapani",
+    "date": "11/02/17",
+    "field": "AS",
+    "fixture_id": "dSiDb01c",
+    "home": "Ascoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 8
+  },
+  {
+    "away": "Trapani",
+    "date": "11/02/17",
+    "field": "AST",
+    "fixture_id": "dSiDb01c",
+    "home": "Ascoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Trapani",
+    "date": "11/02/17",
+    "field": "HS",
+    "fixture_id": "dSiDb01c",
+    "home": "Ascoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 10
+  },
+  {
+    "away": "Trapani",
+    "date": "11/02/17",
+    "field": "HST",
+    "fixture_id": "dSiDb01c",
+    "home": "Ascoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 6
+  },
+  {
+    "away": "Verona",
+    "date": "11/02/17",
+    "field": "AS",
+    "fixture_id": "CbWsqL1A",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 10
+  },
+  {
+    "away": "Verona",
+    "date": "11/02/17",
+    "field": "AST",
+    "fixture_id": "CbWsqL1A",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Verona",
+    "date": "11/02/17",
+    "field": "HS",
+    "fixture_id": "CbWsqL1A",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Verona",
+    "date": "11/02/17",
+    "field": "HST",
+    "fixture_id": "CbWsqL1A",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Bari",
+    "date": "11/02/17",
+    "field": "AS",
+    "fixture_id": "M9wVoNHi",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Bari",
+    "date": "11/02/17",
+    "field": "AST",
+    "fixture_id": "M9wVoNHi",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Bari",
+    "date": "11/02/17",
+    "field": "HS",
+    "fixture_id": "M9wVoNHi",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Bari",
+    "date": "11/02/17",
+    "field": "HST",
+    "fixture_id": "M9wVoNHi",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 3
+  },
+  {
     "away": "Carpi",
     "date": "11/02/17",
     "field": "AS",
@@ -60118,6 +60238,86 @@
     "source": "flashscore",
     "target": "Italy/I2/2016-2017",
     "value": 2
+  },
+  {
+    "away": "Cittadella",
+    "date": "11/02/17",
+    "field": "AS",
+    "fixture_id": "IyXwp1n4",
+    "home": "Novara",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 9
+  },
+  {
+    "away": "Cittadella",
+    "date": "11/02/17",
+    "field": "AST",
+    "fixture_id": "IyXwp1n4",
+    "home": "Novara",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Cittadella",
+    "date": "11/02/17",
+    "field": "HS",
+    "fixture_id": "IyXwp1n4",
+    "home": "Novara",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 11
+  },
+  {
+    "away": "Cittadella",
+    "date": "11/02/17",
+    "field": "HST",
+    "fixture_id": "IyXwp1n4",
+    "home": "Novara",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Spezia",
+    "date": "11/02/17",
+    "field": "AS",
+    "fixture_id": "Iyg9atni",
+    "home": "Pro Vercelli",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Spezia",
+    "date": "11/02/17",
+    "field": "AST",
+    "fixture_id": "Iyg9atni",
+    "home": "Pro Vercelli",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Spezia",
+    "date": "11/02/17",
+    "field": "HS",
+    "fixture_id": "Iyg9atni",
+    "home": "Pro Vercelli",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 10
+  },
+  {
+    "away": "Spezia",
+    "date": "11/02/17",
+    "field": "HST",
+    "fixture_id": "Iyg9atni",
+    "home": "Pro Vercelli",
+    "source": "flashscore",
+    "target": "Italy/I2/2016-2017",
+    "value": 5
   },
   {
     "away": "Carpi",
