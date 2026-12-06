@@ -1490,8 +1490,63 @@
     "home": "Frosinone",
     "home_goals": 1,
     "id": "4YSZpsXc",
+    "shots": {
+      "AS": 10,
+      "AST": 4,
+      "HS": 10,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "11.02.2017",
+    "statistics": [
+      {
+        "away": "37%",
+        "home": "63%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/frosinone-pfo9H1Wp/summary/stats/?mid=4YSZpsXc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/frosinone-pfo9H1Wp/?mid=4YSZpsXc"
   },
@@ -1569,8 +1624,63 @@
     "home": "L.R. Vicenza",
     "home_goals": 0,
     "id": "4dBMywfp",
+    "shots": {
+      "AS": 12,
+      "AST": 6,
+      "HS": 4,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "10.02.2017",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/vicenza-plvm35Pu/summary/stats/?mid=4dBMywfp",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/vicenza-plvm35Pu/?mid=4dBMywfp"
   },
@@ -14785,8 +14895,63 @@
     "home": "Spal",
     "home_goals": 1,
     "id": "dl1pzQIu",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 14,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "04.02.2017",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/spal-SCurW5ZE/summary/stats/?mid=dl1pzQIu",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/spal-SCurW5ZE/?mid=dl1pzQIu"
   },
@@ -15481,8 +15646,63 @@
     "home": "Trapani",
     "home_goals": 0,
     "id": "fZJmZqYo",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 11,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "06.02.2017",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/trapani-WKvNghE4/summary/stats/?mid=fZJmZqYo",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/trapani-WKvNghE4/?mid=fZJmZqYo"
   },
@@ -18755,8 +18975,63 @@
     "home": "Carpi",
     "home_goals": 1,
     "id": "pOC0WsI4",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 7,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "05.02.2017",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "30",
+        "home": "7",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "6",
+        "home": "26",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/cesena-xddf1qfh/summary/stats/?mid=pOC0WsI4",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/cesena-xddf1qfh/?mid=pOC0WsI4"
   },
@@ -19667,8 +19942,63 @@
     "home": "Bari",
     "home_goals": 2,
     "id": "rJvRn32o",
+    "shots": {
+      "AS": 12,
+      "AST": 5,
+      "HS": 8,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "04.02.2017",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "21",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/vicenza-plvm35Pu/summary/stats/?mid=rJvRn32o",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/vicenza-plvm35Pu/?mid=rJvRn32o"
   },
