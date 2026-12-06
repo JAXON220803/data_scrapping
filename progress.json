@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 2295,
-  "filled_cells_percent": 7.6348,
-  "filled_percent": 7.6314,
+  "completed_missing_matches": 2301,
+  "filled_cells_percent": 7.6547,
+  "filled_percent": 7.6514,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 6331,
-  "provider_records_with_all_shots": 2885,
-  "provider_records_with_statistics": 2889,
-  "recovered_cells": 9184,
+  "provider_records_with_all_shots": 2891,
+  "provider_records_with_statistics": 2895,
+  "recovered_cells": 9208,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 27778,
+  "reference_matches_still_missing_shots": 27772,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -1902,24 +1902,24 @@
       }
     },
     {
-      "cells_recovered": 1012,
-      "completed_missing_matches": 253,
-      "filled_percent": 54.7619,
+      "cells_recovered": 1036,
+      "completed_missing_matches": 259,
+      "filled_percent": 56.0606,
       "id": "Italy/I2/2016-2017",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 209,
+      "remaining_missing_shots": 203,
       "sources": {
         "flashscore": {
-          "all_shot_values": 318,
+          "all_shot_values": 324,
           "fixtures": 425,
           "inventory_complete": true,
           "inventory_shortfall": 37,
           "last_error": "Flashscore Show more returned HTTP 200 with empty archive payload (0)",
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 318,
-          "statistics_checked": 318
+          "statistics_available": 324,
+          "statistics_checked": 324
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-06T05:28:35.925811+00:00"
+  "updated_utc": "2026-12-06T05:34:51.397298+00:00"
 }
