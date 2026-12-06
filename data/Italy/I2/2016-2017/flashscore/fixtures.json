@@ -5746,8 +5746,63 @@
     "home": "Pro Vercelli",
     "home_goals": 2,
     "id": "GYkcEluM",
+    "shots": {
+      "AS": 7,
+      "AST": 7,
+      "HS": 9,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "30.12.2016",
+    "statistics": [
+      {
+        "away": "58%",
+        "home": "42%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "31",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "29",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/pro-vercelli-KjGeTD9G/summary/stats/?mid=GYkcEluM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/pro-vercelli-KjGeTD9G/?mid=GYkcEluM"
   },
@@ -11320,8 +11375,63 @@
     "home": "Bari",
     "home_goals": 1,
     "id": "WpGgfTmj",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "29.12.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/spal-SCurW5ZE/summary/stats/?mid=WpGgfTmj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/spal-SCurW5ZE/?mid=WpGgfTmj"
   },
@@ -16246,8 +16356,63 @@
     "home": "Carpi",
     "home_goals": 1,
     "id": "nXM55gdi",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 5,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "24.12.2016",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "27",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "24",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/verona-rJVAIaHo/summary/stats/?mid=nXM55gdi",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/verona-rJVAIaHo/?mid=nXM55gdi"
   },
@@ -17139,8 +17304,63 @@
     "home": "Spezia",
     "home_goals": 0,
     "id": "pltT8S2q",
+    "shots": {
+      "AS": 13,
+      "AST": 5,
+      "HS": 7,
+      "HST": 0
+    },
     "source": "flashscore",
     "source_status": "28.12.2016",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "0",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/spezia-re6VD39b/vicenza-plvm35Pu/summary/stats/?mid=pltT8S2q",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/spezia-re6VD39b/vicenza-plvm35Pu/?mid=pltT8S2q"
   },
@@ -19597,8 +19817,63 @@
     "home": "L.R. Vicenza",
     "home_goals": 2,
     "id": "xOGke9Yq",
+    "shots": {
+      "AS": 7,
+      "AST": 2,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "24.12.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/vicenza-plvm35Pu/summary/stats/?mid=xOGke9Yq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/vicenza-plvm35Pu/?mid=xOGke9Yq"
   },
@@ -20279,8 +20554,63 @@
     "home": "Entella",
     "home_goals": 4,
     "id": "zFUNakQS",
+    "shots": {
+      "AS": 16,
+      "AST": 8,
+      "HS": 10,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "24.12.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "9",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "8",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/novara-rPRQmc5D/summary/stats/?mid=zFUNakQS",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/novara-rPRQmc5D/?mid=zFUNakQS"
   },
