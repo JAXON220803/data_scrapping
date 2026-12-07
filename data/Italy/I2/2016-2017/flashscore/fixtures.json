@@ -353,8 +353,63 @@
     "home": "Pisa",
     "home_goals": 0,
     "id": "0MFN0pTC",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 6,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "28.02.2017",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/pisa-roasMsOT/summary/stats/?mid=0MFN0pTC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/pisa-roasMsOT/?mid=0MFN0pTC"
   },
@@ -2684,8 +2739,63 @@
     "home": "Salernitana",
     "home_goals": 1,
     "id": "6J6DN7zQ",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 16,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "28.02.2017",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "22",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/spal-SCurW5ZE/summary/stats/?mid=6J6DN7zQ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/spal-SCurW5ZE/?mid=6J6DN7zQ"
   },
@@ -5829,8 +5939,63 @@
     "home": "Latina",
     "home_goals": 1,
     "id": "EPJRa4rJ",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 6,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "28.02.2017",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/latina-CrARgwBF/summary/stats/?mid=EPJRa4rJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/latina-CrARgwBF/?mid=EPJRa4rJ"
   },
@@ -7442,8 +7607,63 @@
     "home": "Bari",
     "home_goals": 2,
     "id": "IcQI1QD6",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "27.02.2017",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/brescia-jci0qO9B/summary/stats/?mid=IcQI1QD6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/brescia-jci0qO9B/?mid=IcQI1QD6"
   },
@@ -23406,8 +23626,63 @@
     "home": "Frosinone",
     "home_goals": 1,
     "id": "vm3XkTEf",
+    "shots": {
+      "AS": 4,
+      "AST": 1,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "25.02.2017",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/verona-rJVAIaHo/summary/stats/?mid=vm3XkTEf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/verona-rJVAIaHo/?mid=vm3XkTEf"
   },
@@ -23418,8 +23693,63 @@
     "home": "Trapani",
     "home_goals": 1,
     "id": "vqmWAUjK",
+    "shots": {
+      "AS": 5,
+      "AST": 4,
+      "HS": 12,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "25.02.2017",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "26",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/trapani-WKvNghE4/summary/stats/?mid=vqmWAUjK",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/trapani-WKvNghE4/?mid=vqmWAUjK"
   },
