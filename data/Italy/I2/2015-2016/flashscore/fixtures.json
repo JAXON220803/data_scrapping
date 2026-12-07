@@ -4011,8 +4011,63 @@
     "home": "Trapani",
     "home_goals": 1,
     "id": "QZHERyRE",
+    "shots": {
+      "AS": 8,
+      "AST": 7,
+      "HS": 9,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "09.06.2016",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "21",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/trapani-WKvNghE4/summary/stats/?mid=QZHERyRE",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/trapani-WKvNghE4/?mid=QZHERyRE"
   },
