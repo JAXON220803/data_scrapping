@@ -4,7 +4,7 @@
 
 A match counts as filled only when all four shot values are present. The denominator is the originally incomplete reference matches, without counting provider duplicates.
 
-Updated: 2026-12-07T05:27:43.203140+00:00
+Updated: 2026-12-07T15:13:29.723142+00:00
 
 - Whole league-seasons selected: 115
 - Provider season tasks completed: 20/230
