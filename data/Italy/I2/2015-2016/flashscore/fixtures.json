@@ -200,6 +200,42 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/vicenza-plvm35Pu/?mid=08zeFAKh"
   },
+  "0A1gyjSn": {
+    "away": "L.R. Vicenza",
+    "away_goals": 0,
+    "date": "2016-03-05",
+    "home": "Novara",
+    "home_goals": 4,
+    "id": "0A1gyjSn",
+    "source": "flashscore",
+    "source_status": "05.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/vicenza-plvm35Pu/?mid=0A1gyjSn"
+  },
+  "0EN4ZKwG": {
+    "away": "Trapani",
+    "away_goals": 0,
+    "date": "2015-11-15",
+    "home": "Brescia",
+    "home_goals": 3,
+    "id": "0EN4ZKwG",
+    "source": "flashscore",
+    "source_status": "15.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/trapani-WKvNghE4/?mid=0EN4ZKwG"
+  },
+  "0GWyaY2d": {
+    "away": "Ternana",
+    "away_goals": 0,
+    "date": "2015-12-19",
+    "home": "Cesena",
+    "home_goals": 4,
+    "id": "0GWyaY2d",
+    "source": "flashscore",
+    "source_status": "19.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/ternana-zVUNUKkf/?mid=0GWyaY2d"
+  },
   "0MFTT9Zo": {
     "away": "Bari",
     "away_goals": 1,
@@ -266,6 +302,157 @@
     "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/bari-xIkUr2vO/summary/stats/?mid=0MFTT9Zo",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/bari-xIkUr2vO/?mid=0MFTT9Zo"
+  },
+  "0YskaSvk": {
+    "away": "Ternana",
+    "away_goals": 0,
+    "date": "2015-10-11",
+    "home": "Spezia",
+    "home_goals": 1,
+    "id": "0YskaSvk",
+    "source": "flashscore",
+    "source_status": "11.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/spezia-re6VD39b/ternana-zVUNUKkf/?mid=0YskaSvk"
+  },
+  "0bRuYktj": {
+    "away": "Ternana",
+    "away_goals": 1,
+    "date": "2015-09-26",
+    "home": "Salernitana",
+    "home_goals": 2,
+    "id": "0bRuYktj",
+    "shots": {
+      "AS": 10,
+      "AST": 4,
+      "HS": 11,
+      "HST": 4
+    },
+    "source": "flashscore",
+    "source_status": "26.09.2015",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "5",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "20",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/ternana-zVUNUKkf/summary/stats/?mid=0bRuYktj",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/ternana-zVUNUKkf/?mid=0bRuYktj"
+  },
+  "0fwcs9yf": {
+    "away": "Novara",
+    "away_goals": 1,
+    "date": "2015-11-28",
+    "home": "Livorno",
+    "home_goals": 0,
+    "id": "0fwcs9yf",
+    "source": "flashscore",
+    "source_status": "28.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/novara-rPRQmc5D/?mid=0fwcs9yf"
+  },
+  "0jmoQA1e": {
+    "away": "Avellino",
+    "away_goals": 2,
+    "date": "2015-12-27",
+    "home": "Cesena",
+    "home_goals": 1,
+    "id": "0jmoQA1e",
+    "source": "flashscore",
+    "source_status": "27.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/cesena-xddf1qfh/?mid=0jmoQA1e"
+  },
+  "0n7zkgkj": {
+    "away": "Trapani",
+    "away_goals": 0,
+    "date": "2015-11-29",
+    "home": "Ascoli",
+    "home_goals": 0,
+    "id": "0n7zkgkj",
+    "source": "flashscore",
+    "source_status": "29.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/trapani-WKvNghE4/?mid=0n7zkgkj"
+  },
+  "0nDc5krJ": {
+    "away": "Avellino",
+    "away_goals": 0,
+    "date": "2016-03-01",
+    "home": "Brescia",
+    "home_goals": 1,
+    "id": "0nDc5krJ",
+    "source": "flashscore",
+    "source_status": "01.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/brescia-jci0qO9B/?mid=0nDc5krJ"
+  },
+  "0pI22SQo": {
+    "away": "Bari",
+    "away_goals": 2,
+    "date": "2016-03-19",
+    "home": "Novara",
+    "home_goals": 1,
+    "id": "0pI22SQo",
+    "source": "flashscore",
+    "source_status": "19.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/novara-rPRQmc5D/?mid=0pI22SQo"
+  },
+  "0pMWEt9C": {
+    "away": "Ascoli",
+    "away_goals": 0,
+    "date": "2016-03-05",
+    "home": "Crotone",
+    "home_goals": 2,
+    "id": "0pMWEt9C",
+    "source": "flashscore",
+    "source_status": "05.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/crotone-d8H0SxkJ/?mid=0pMWEt9C"
   },
   "0ri4tmJi": {
     "away": "Ascoli",
@@ -334,6 +521,73 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/spezia-re6VD39b/?mid=0ri4tmJi"
   },
+  "0zmctEY9": {
+    "away": "Spezia",
+    "away_goals": 2,
+    "date": "2015-09-26",
+    "home": "Livorno",
+    "home_goals": 1,
+    "id": "0zmctEY9",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 9,
+      "HST": 6
+    },
+    "source": "flashscore",
+    "source_status": "26.09.2015",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "28",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/spezia-re6VD39b/summary/stats/?mid=0zmctEY9",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/spezia-re6VD39b/?mid=0zmctEY9"
+  },
   "29EJbpQA": {
     "away": "Crotone",
     "away_goals": 0,
@@ -400,6 +654,114 @@
     "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/crotone-d8H0SxkJ/summary/stats/?mid=29EJbpQA",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/crotone-d8H0SxkJ/?mid=29EJbpQA"
+  },
+  "2F7AWCOR": {
+    "away": "Latina",
+    "away_goals": 1,
+    "date": "2015-12-23",
+    "home": "L.R. Vicenza",
+    "home_goals": 1,
+    "id": "2F7AWCOR",
+    "source": "flashscore",
+    "source_status": "23.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/vicenza-plvm35Pu/?mid=2F7AWCOR"
+  },
+  "2JLSygrH": {
+    "away": "Modena",
+    "away_goals": 1,
+    "date": "2015-11-07",
+    "home": "Cagliari",
+    "home_goals": 2,
+    "id": "2JLSygrH",
+    "source": "flashscore",
+    "source_status": "07.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/modena-MBn63swN/?mid=2JLSygrH"
+  },
+  "2JcMmBbQ": {
+    "away": "Cagliari",
+    "away_goals": 0,
+    "date": "2015-11-28",
+    "home": "Brescia",
+    "home_goals": 4,
+    "id": "2JcMmBbQ",
+    "source": "flashscore",
+    "source_status": "28.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/cagliari-SCGVmKHb/?mid=2JcMmBbQ"
+  },
+  "2LAKNHuc": {
+    "away": "Avellino",
+    "away_goals": 1,
+    "date": "2015-12-19",
+    "home": "Como",
+    "home_goals": 0,
+    "id": "2LAKNHuc",
+    "source": "flashscore",
+    "source_status": "19.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/como-ttyLthOA/?mid=2LAKNHuc"
+  },
+  "2NX98WH2": {
+    "away": "Cesena",
+    "away_goals": 1,
+    "date": "2015-10-11",
+    "home": "Cagliari",
+    "home_goals": 3,
+    "id": "2NX98WH2",
+    "source": "flashscore",
+    "source_status": "11.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/cesena-xddf1qfh/?mid=2NX98WH2"
+  },
+  "2NuR3NlO": {
+    "away": "Lanciano",
+    "away_goals": 2,
+    "date": "2015-12-12",
+    "home": "Avellino",
+    "home_goals": 3,
+    "id": "2NuR3NlO",
+    "source": "flashscore",
+    "source_status": "12.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/lanciano-Aw4xC2ks/?mid=2NuR3NlO"
+  },
+  "2POxTcan": {
+    "away": "Cagliari",
+    "away_goals": 0,
+    "date": "2015-10-27",
+    "home": "Perugia",
+    "home_goals": 0,
+    "id": "2POxTcan",
+    "source": "flashscore",
+    "source_status": "27.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/perugia-ht2m7Kl6/?mid=2POxTcan"
+  },
+  "2ZcAX7RB": {
+    "away": "Pro Vercelli",
+    "away_goals": 2,
+    "date": "2016-03-12",
+    "home": "Bari",
+    "home_goals": 6,
+    "id": "2ZcAX7RB",
+    "source": "flashscore",
+    "source_status": "12.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/pro-vercelli-KjGeTD9G/?mid=2ZcAX7RB"
+  },
+  "2gEVEmcP": {
+    "away": "Pescara",
+    "away_goals": 0,
+    "date": "2015-12-08",
+    "home": "Brescia",
+    "home_goals": 2,
+    "id": "2gEVEmcP",
+    "source": "flashscore",
+    "source_status": "08.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/pescara-WW0i6v4C/?mid=2gEVEmcP"
   },
   "2iD9TZc1": {
     "away": "Spezia",
@@ -669,6 +1031,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/latina-CrARgwBF/?mid=40oPKq0d"
   },
+  "420cA75t": {
+    "away": "Trapani",
+    "away_goals": 0,
+    "date": "2015-12-08",
+    "home": "Cesena",
+    "home_goals": 0,
+    "id": "420cA75t",
+    "source": "flashscore",
+    "source_status": "08.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/trapani-WKvNghE4/?mid=420cA75t"
+  },
+  "428E5bx2": {
+    "away": "Livorno",
+    "away_goals": 1,
+    "date": "2016-02-27",
+    "home": "Avellino",
+    "home_goals": 2,
+    "id": "428E5bx2",
+    "source": "flashscore",
+    "source_status": "27.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/livorno-0zxhbdWT/?mid=428E5bx2"
+  },
   "4498sBKL": {
     "away": "Spezia",
     "away_goals": 2,
@@ -735,6 +1121,18 @@
     "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/spezia-re6VD39b/summary/stats/?mid=4498sBKL",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/spezia-re6VD39b/?mid=4498sBKL"
+  },
+  "48glrz4c": {
+    "away": "Avellino",
+    "away_goals": 1,
+    "date": "2015-09-27",
+    "home": "Bari",
+    "home_goals": 2,
+    "id": "48glrz4c",
+    "source": "flashscore",
+    "source_status": "27.09.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/bari-xIkUr2vO/?mid=48glrz4c"
   },
   "4EQcZrFk": {
     "away": "Salernitana",
@@ -803,6 +1201,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/salernitana-Mq05g4BP/?mid=4EQcZrFk"
   },
+  "4GcQBGd3": {
+    "away": "Brescia",
+    "away_goals": 0,
+    "date": "2015-12-04",
+    "home": "Entella",
+    "home_goals": 0,
+    "id": "4GcQBGd3",
+    "source": "flashscore",
+    "source_status": "04.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/entella-hUuJfYbb/?mid=4GcQBGd3"
+  },
   "4IG9jskl": {
     "away": "Pro Vercelli",
     "away_goals": 1,
@@ -869,6 +1279,54 @@
     "statistics_url": "https://www.flashscore.com/match/football/como-ttyLthOA/pro-vercelli-KjGeTD9G/summary/stats/?mid=4IG9jskl",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/como-ttyLthOA/pro-vercelli-KjGeTD9G/?mid=4IG9jskl"
+  },
+  "4KJl7BD6": {
+    "away": "Salernitana",
+    "away_goals": 1,
+    "date": "2016-02-27",
+    "home": "Trapani",
+    "home_goals": 1,
+    "id": "4KJl7BD6",
+    "source": "flashscore",
+    "source_status": "27.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/trapani-WKvNghE4/?mid=4KJl7BD6"
+  },
+  "4M4hsOgp": {
+    "away": "Pescara",
+    "away_goals": 2,
+    "date": "2016-02-06",
+    "home": "Salernitana",
+    "home_goals": 2,
+    "id": "4M4hsOgp",
+    "source": "flashscore",
+    "source_status": "06.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/salernitana-Mq05g4BP/?mid=4M4hsOgp"
+  },
+  "4OgxSWWr": {
+    "away": "Ternana",
+    "away_goals": 0,
+    "date": "2015-12-27",
+    "home": "Brescia",
+    "home_goals": 0,
+    "id": "4OgxSWWr",
+    "source": "flashscore",
+    "source_status": "27.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/ternana-zVUNUKkf/?mid=4OgxSWWr"
+  },
+  "4SqlqV6s": {
+    "away": "Pescara",
+    "away_goals": 0,
+    "date": "2015-11-27",
+    "home": "Cesena",
+    "home_goals": 1,
+    "id": "4SqlqV6s",
+    "source": "flashscore",
+    "source_status": "27.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/pescara-WW0i6v4C/?mid=4SqlqV6s"
   },
   "4bfd0IIC": {
     "away": "Salernitana",
@@ -937,6 +1395,54 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/pro-vercelli-KjGeTD9G/salernitana-Mq05g4BP/?mid=4bfd0IIC"
   },
+  "4dZrawDc": {
+    "away": "Entella",
+    "away_goals": 0,
+    "date": "2015-11-01",
+    "home": "Spezia",
+    "home_goals": 0,
+    "id": "4dZrawDc",
+    "source": "flashscore",
+    "source_status": "01.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/spezia-re6VD39b/?mid=4dZrawDc"
+  },
+  "4lLOe8jm": {
+    "away": "Lanciano",
+    "away_goals": 1,
+    "date": "2015-12-05",
+    "home": "Novara",
+    "home_goals": 4,
+    "id": "4lLOe8jm",
+    "source": "flashscore",
+    "source_status": "05.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/novara-rPRQmc5D/?mid=4lLOe8jm"
+  },
+  "4nUeys93": {
+    "away": "Spezia",
+    "away_goals": 1,
+    "date": "2015-11-07",
+    "home": "Trapani",
+    "home_goals": 5,
+    "id": "4nUeys93",
+    "source": "flashscore",
+    "source_status": "07.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/spezia-re6VD39b/trapani-WKvNghE4/?mid=4nUeys93"
+  },
+  "4poyymXA": {
+    "away": "L.R. Vicenza",
+    "away_goals": 1,
+    "date": "2016-01-30",
+    "home": "Como",
+    "home_goals": 1,
+    "id": "4poyymXA",
+    "source": "flashscore",
+    "source_status": "30.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/vicenza-plvm35Pu/?mid=4poyymXA"
+  },
   "4vAl86Gj": {
     "away": "Livorno",
     "away_goals": 2,
@@ -1003,6 +1509,30 @@
     "statistics_url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/livorno-0zxhbdWT/summary/stats/?mid=4vAl86Gj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/livorno-0zxhbdWT/?mid=4vAl86Gj"
+  },
+  "4vGNtC4P": {
+    "away": "Como",
+    "away_goals": 1,
+    "date": "2016-03-05",
+    "home": "Latina",
+    "home_goals": 1,
+    "id": "4vGNtC4P",
+    "source": "flashscore",
+    "source_status": "05.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/latina-CrARgwBF/?mid=4vGNtC4P"
+  },
+  "4x7cmtEo": {
+    "away": "Ascoli",
+    "away_goals": 4,
+    "date": "2015-10-03",
+    "home": "Como",
+    "home_goals": 0,
+    "id": "4x7cmtEo",
+    "source": "flashscore",
+    "source_status": "03.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/como-ttyLthOA/?mid=4x7cmtEo"
   },
   "63C99MeQ": {
     "away": "Brescia",
@@ -1071,6 +1601,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/cagliari-SCGVmKHb/?mid=63C99MeQ"
   },
+  "67ncUsF2": {
+    "away": "Como",
+    "away_goals": 1,
+    "date": "2016-02-27",
+    "home": "Brescia",
+    "home_goals": 2,
+    "id": "67ncUsF2",
+    "source": "flashscore",
+    "source_status": "27.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/como-ttyLthOA/?mid=67ncUsF2"
+  },
   "69eUgevq": {
     "away": "Lanciano",
     "away_goals": 0,
@@ -1138,6 +1680,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/lanciano-Aw4xC2ks/?mid=69eUgevq"
   },
+  "6Dul2ADJ": {
+    "away": "Como",
+    "away_goals": 1,
+    "date": "2015-12-06",
+    "home": "Cagliari",
+    "home_goals": 1,
+    "id": "6Dul2ADJ",
+    "source": "flashscore",
+    "source_status": "06.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/como-ttyLthOA/?mid=6Dul2ADJ"
+  },
   "6P5lRoNS": {
     "away": "Novara",
     "away_goals": 0,
@@ -1204,6 +1758,42 @@
     "statistics_url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/trapani-WKvNghE4/summary/stats/?mid=6P5lRoNS",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/trapani-WKvNghE4/?mid=6P5lRoNS"
+  },
+  "6ZhwlKh9": {
+    "away": "Livorno",
+    "away_goals": 0,
+    "date": "2015-11-22",
+    "home": "Bari",
+    "home_goals": 1,
+    "id": "6ZhwlKh9",
+    "source": "flashscore",
+    "source_status": "22.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/livorno-0zxhbdWT/?mid=6ZhwlKh9"
+  },
+  "6m2kxWCt": {
+    "away": "Livorno",
+    "away_goals": 0,
+    "date": "2016-03-06",
+    "home": "Modena",
+    "home_goals": 1,
+    "id": "6m2kxWCt",
+    "source": "flashscore",
+    "source_status": "06.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/modena-MBn63swN/?mid=6m2kxWCt"
+  },
+  "6oBMH4Vd": {
+    "away": "Latina",
+    "away_goals": 0,
+    "date": "2016-02-19",
+    "home": "Bari",
+    "home_goals": 0,
+    "id": "6oBMH4Vd",
+    "source": "flashscore",
+    "source_status": "19.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/latina-CrARgwBF/?mid=6oBMH4Vd"
   },
   "6oJwDe2I": {
     "away": "Pro Vercelli",
@@ -1406,6 +1996,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/pro-vercelli-KjGeTD9G/?mid=6qlXWkgi"
   },
+  "6sLA06eb": {
+    "away": "Livorno",
+    "away_goals": 0,
+    "date": "2016-03-19",
+    "home": "Trapani",
+    "home_goals": 1,
+    "id": "6sLA06eb",
+    "source": "flashscore",
+    "source_status": "19.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/trapani-WKvNghE4/?mid=6sLA06eb"
+  },
+  "6sauoReB": {
+    "away": "Ternana",
+    "away_goals": 2,
+    "date": "2016-03-21",
+    "home": "Avellino",
+    "home_goals": 0,
+    "id": "6sauoReB",
+    "source": "flashscore",
+    "source_status": "21.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/ternana-zVUNUKkf/?mid=6sauoReB"
+  },
   "6syZdqCK": {
     "away": "Pescara",
     "away_goals": 3,
@@ -1529,6 +2143,66 @@
     "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/spezia-re6VD39b/summary/stats/?mid=6woNuoxM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/spezia-re6VD39b/?mid=6woNuoxM"
+  },
+  "6yO5MDrU": {
+    "away": "Lanciano",
+    "away_goals": 0,
+    "date": "2015-10-31",
+    "home": "Cesena",
+    "home_goals": 2,
+    "id": "6yO5MDrU",
+    "source": "flashscore",
+    "source_status": "31.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/lanciano-Aw4xC2ks/?mid=6yO5MDrU"
+  },
+  "80EJTk7f": {
+    "away": "Brescia",
+    "away_goals": 0,
+    "date": "2015-11-21",
+    "home": "Perugia",
+    "home_goals": 4,
+    "id": "80EJTk7f",
+    "source": "flashscore",
+    "source_status": "21.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/perugia-ht2m7Kl6/?mid=80EJTk7f"
+  },
+  "80j5vh3M": {
+    "away": "Como",
+    "away_goals": 2,
+    "date": "2015-09-28",
+    "home": "Novara",
+    "home_goals": 0,
+    "id": "80j5vh3M",
+    "source": "flashscore",
+    "source_status": "28.09.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/novara-rPRQmc5D/?mid=80j5vh3M"
+  },
+  "8233Ebpg": {
+    "away": "Avellino",
+    "away_goals": 1,
+    "date": "2015-10-24",
+    "home": "Spezia",
+    "home_goals": 1,
+    "id": "8233Ebpg",
+    "source": "flashscore",
+    "source_status": "24.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/spezia-re6VD39b/?mid=8233Ebpg"
+  },
+  "8ALzE0OI": {
+    "away": "Bari",
+    "away_goals": 0,
+    "date": "2016-03-05",
+    "home": "Entella",
+    "home_goals": 2,
+    "id": "8ALzE0OI",
+    "source": "flashscore",
+    "source_status": "05.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/entella-hUuJfYbb/?mid=8ALzE0OI"
   },
   "8Cby5t4s": {
     "away": "Spezia",
@@ -1664,6 +2338,78 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/modena-MBn63swN/?mid=8ET3wzf2"
   },
+  "8GjgOlW7": {
+    "away": "Pescara",
+    "away_goals": 1,
+    "date": "2015-12-27",
+    "home": "Latina",
+    "home_goals": 0,
+    "id": "8GjgOlW7",
+    "source": "flashscore",
+    "source_status": "27.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/pescara-WW0i6v4C/?mid=8GjgOlW7"
+  },
+  "8dO7CiXe": {
+    "away": "Cesena",
+    "away_goals": 0,
+    "date": "2015-12-23",
+    "home": "Novara",
+    "home_goals": 0,
+    "id": "8dO7CiXe",
+    "source": "flashscore",
+    "source_status": "23.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/novara-rPRQmc5D/?mid=8dO7CiXe"
+  },
+  "8h86Xh9L": {
+    "away": "Lanciano",
+    "away_goals": 1,
+    "date": "2015-12-23",
+    "home": "Ternana",
+    "home_goals": 1,
+    "id": "8h86Xh9L",
+    "source": "flashscore",
+    "source_status": "23.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/ternana-zVUNUKkf/?mid=8h86Xh9L"
+  },
+  "8jcg1NvD": {
+    "away": "Entella",
+    "away_goals": 0,
+    "date": "2016-02-06",
+    "home": "Cagliari",
+    "home_goals": 1,
+    "id": "8jcg1NvD",
+    "source": "flashscore",
+    "source_status": "06.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/entella-hUuJfYbb/?mid=8jcg1NvD"
+  },
+  "8x4NnpWM": {
+    "away": "Spezia",
+    "away_goals": 0,
+    "date": "2016-02-06",
+    "home": "Perugia",
+    "home_goals": 0,
+    "id": "8x4NnpWM",
+    "source": "flashscore",
+    "source_status": "06.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/spezia-re6VD39b/?mid=8x4NnpWM"
+  },
+  "A3y6j7F0": {
+    "away": "Como",
+    "away_goals": 1,
+    "date": "2016-01-25",
+    "home": "Livorno",
+    "home_goals": 1,
+    "id": "A3y6j7F0",
+    "source": "flashscore",
+    "source_status": "25.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/livorno-0zxhbdWT/?mid=A3y6j7F0"
+  },
   "ADOsPolH": {
     "away": "Pescara",
     "away_goals": 0,
@@ -1798,6 +2544,42 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/como-ttyLthOA/crotone-d8H0SxkJ/?mid=AHYhJWOi"
   },
+  "ALUymY88": {
+    "away": "Novara",
+    "away_goals": 0,
+    "date": "2015-12-27",
+    "home": "Modena",
+    "home_goals": 3,
+    "id": "ALUymY88",
+    "source": "flashscore",
+    "source_status": "27.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/modena-MBn63swN/novara-rPRQmc5D/?mid=ALUymY88"
+  },
+  "APUixNgc": {
+    "away": "Livorno",
+    "away_goals": 0,
+    "date": "2015-11-07",
+    "home": "Pro Vercelli",
+    "home_goals": 1,
+    "id": "APUixNgc",
+    "source": "flashscore",
+    "source_status": "07.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/pro-vercelli-KjGeTD9G/?mid=APUixNgc"
+  },
+  "AchhxG5p": {
+    "away": "Ascoli",
+    "away_goals": 0,
+    "date": "2015-10-27",
+    "home": "Avellino",
+    "home_goals": 3,
+    "id": "AchhxG5p",
+    "source": "flashscore",
+    "source_status": "27.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/avellino-A332L1f5/?mid=AchhxG5p"
+  },
   "AczK96lU": {
     "away": "Ascoli",
     "away_goals": 3,
@@ -1864,6 +2646,30 @@
     "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/trapani-WKvNghE4/summary/stats/?mid=AczK96lU",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/trapani-WKvNghE4/?mid=AczK96lU"
+  },
+  "AmDvTIGq": {
+    "away": "L.R. Vicenza",
+    "away_goals": 2,
+    "date": "2015-11-14",
+    "home": "Livorno",
+    "home_goals": 2,
+    "id": "AmDvTIGq",
+    "source": "flashscore",
+    "source_status": "14.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/vicenza-plvm35Pu/?mid=AmDvTIGq"
+  },
+  "AoESLeA9": {
+    "away": "Salernitana",
+    "away_goals": 0,
+    "date": "2015-12-18",
+    "home": "Modena",
+    "home_goals": 2,
+    "id": "AoESLeA9",
+    "source": "flashscore",
+    "source_status": "18.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/modena-MBn63swN/salernitana-Mq05g4BP/?mid=AoESLeA9"
   },
   "AwAbaHGL": {
     "away": "Cesena",
@@ -2195,6 +3001,42 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/livorno-0zxhbdWT/?mid=C4HNGw3g"
   },
+  "CAAEl61A": {
+    "away": "Cesena",
+    "away_goals": 0,
+    "date": "2016-02-07",
+    "home": "Modena",
+    "home_goals": 0,
+    "id": "CAAEl61A",
+    "source": "flashscore",
+    "source_status": "07.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/modena-MBn63swN/?mid=CAAEl61A"
+  },
+  "CAlqZQ1N": {
+    "away": "Trapani",
+    "away_goals": 3,
+    "date": "2016-01-30",
+    "home": "Lanciano",
+    "home_goals": 0,
+    "id": "CAlqZQ1N",
+    "source": "flashscore",
+    "source_status": "30.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/trapani-WKvNghE4/?mid=CAlqZQ1N"
+  },
+  "CEOWgnLa": {
+    "away": "Spezia",
+    "away_goals": 2,
+    "date": "2015-12-05",
+    "home": "Pescara",
+    "home_goals": 2,
+    "id": "CEOWgnLa",
+    "source": "flashscore",
+    "source_status": "05.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/spezia-re6VD39b/?mid=CEOWgnLa"
+  },
   "CGoJtRMF": {
     "away": "Modena",
     "away_goals": 0,
@@ -2261,6 +3103,114 @@
     "statistics_url": "https://www.flashscore.com/match/football/modena-MBn63swN/salernitana-Mq05g4BP/summary/stats/?mid=CGoJtRMF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/salernitana-Mq05g4BP/?mid=CGoJtRMF"
+  },
+  "CKL61nth": {
+    "away": "Salernitana",
+    "away_goals": 1,
+    "date": "2016-03-19",
+    "home": "Perugia",
+    "home_goals": 1,
+    "id": "CKL61nth",
+    "source": "flashscore",
+    "source_status": "19.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/salernitana-Mq05g4BP/?mid=CKL61nth"
+  },
+  "CKmqOpnQ": {
+    "away": "Como",
+    "away_goals": 0,
+    "date": "2016-02-20",
+    "home": "Ascoli",
+    "home_goals": 1,
+    "id": "CKmqOpnQ",
+    "source": "flashscore",
+    "source_status": "20.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/como-ttyLthOA/?mid=CKmqOpnQ"
+  },
+  "CMYnbcS3": {
+    "away": "Ascoli",
+    "away_goals": 0,
+    "date": "2015-11-07",
+    "home": "L.R. Vicenza",
+    "home_goals": 3,
+    "id": "CMYnbcS3",
+    "source": "flashscore",
+    "source_status": "07.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/vicenza-plvm35Pu/?mid=CMYnbcS3"
+  },
+  "CQtGNWcm": {
+    "away": "Latina",
+    "away_goals": 0,
+    "date": "2016-03-01",
+    "home": "Perugia",
+    "home_goals": 2,
+    "id": "CQtGNWcm",
+    "source": "flashscore",
+    "source_status": "01.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/perugia-ht2m7Kl6/?mid=CQtGNWcm"
+  },
+  "CS358ozg": {
+    "away": "Salernitana",
+    "away_goals": 0,
+    "date": "2015-12-09",
+    "home": "Livorno",
+    "home_goals": 0,
+    "id": "CS358ozg",
+    "source": "flashscore",
+    "source_status": "09.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/salernitana-Mq05g4BP/?mid=CS358ozg"
+  },
+  "CUUbED2q": {
+    "away": "Brescia",
+    "away_goals": 2,
+    "date": "2015-12-23",
+    "home": "Bari",
+    "home_goals": 1,
+    "id": "CUUbED2q",
+    "source": "flashscore",
+    "source_status": "23.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/brescia-jci0qO9B/?mid=CUUbED2q"
+  },
+  "CYKAVBxr": {
+    "away": "Salernitana",
+    "away_goals": 2,
+    "date": "2015-11-21",
+    "home": "Latina",
+    "home_goals": 2,
+    "id": "CYKAVBxr",
+    "source": "flashscore",
+    "source_status": "21.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/salernitana-Mq05g4BP/?mid=CYKAVBxr"
+  },
+  "CdkdPZQ2": {
+    "away": "Spezia",
+    "away_goals": 0,
+    "date": "2015-12-27",
+    "home": "Ascoli",
+    "home_goals": 3,
+    "id": "CdkdPZQ2",
+    "source": "flashscore",
+    "source_status": "27.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/spezia-re6VD39b/?mid=CdkdPZQ2"
+  },
+  "Cp5czAsg": {
+    "away": "Ternana",
+    "away_goals": 0,
+    "date": "2016-03-05",
+    "home": "Perugia",
+    "home_goals": 1,
+    "id": "Cp5czAsg",
+    "source": "flashscore",
+    "source_status": "05.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/ternana-zVUNUKkf/?mid=Cp5czAsg"
   },
   "Crr8ke5m": {
     "away": "Perugia",
@@ -2463,6 +3413,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/como-ttyLthOA/spezia-re6VD39b/?mid=CvU5XMq2"
   },
+  "E7vSqmu2": {
+    "away": "Lanciano",
+    "away_goals": 0,
+    "date": "2015-10-11",
+    "home": "Bari",
+    "home_goals": 1,
+    "id": "E7vSqmu2",
+    "source": "flashscore",
+    "source_status": "11.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/lanciano-Aw4xC2ks/?mid=E7vSqmu2"
+  },
   "E9iuVTN3": {
     "away": "Avellino",
     "away_goals": 2,
@@ -2597,6 +3559,121 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/spezia-re6VD39b/trapani-WKvNghE4/?mid=EBGk1wn9"
   },
+  "EDRSkkst": {
+    "away": "Novara",
+    "away_goals": 2,
+    "date": "2016-03-12",
+    "home": "Pescara",
+    "home_goals": 1,
+    "id": "EDRSkkst",
+    "source": "flashscore",
+    "source_status": "12.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/pescara-WW0i6v4C/?mid=EDRSkkst"
+  },
+  "EDRmTxTT": {
+    "away": "Brescia",
+    "away_goals": 0,
+    "date": "2015-09-26",
+    "home": "Ascoli",
+    "home_goals": 0,
+    "id": "EDRmTxTT",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 5,
+      "HST": 0
+    },
+    "source": "flashscore",
+    "source_status": "26.09.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "32",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/brescia-jci0qO9B/summary/stats/?mid=EDRmTxTT",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/brescia-jci0qO9B/?mid=EDRmTxTT"
+  },
+  "EH1sDtpS": {
+    "away": "Trapani",
+    "away_goals": 2,
+    "date": "2016-02-22",
+    "home": "Perugia",
+    "home_goals": 0,
+    "id": "EH1sDtpS",
+    "source": "flashscore",
+    "source_status": "22.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/trapani-WKvNghE4/?mid=EH1sDtpS"
+  },
+  "EJh2v7LC": {
+    "away": "L.R. Vicenza",
+    "away_goals": 0,
+    "date": "2015-11-28",
+    "home": "Ternana",
+    "home_goals": 2,
+    "id": "EJh2v7LC",
+    "source": "flashscore",
+    "source_status": "28.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ternana-zVUNUKkf/vicenza-plvm35Pu/?mid=EJh2v7LC"
+  },
+  "ER6MsxrN": {
+    "away": "Crotone",
+    "away_goals": 1,
+    "date": "2015-10-24",
+    "home": "Ascoli",
+    "home_goals": 0,
+    "id": "ER6MsxrN",
+    "source": "flashscore",
+    "source_status": "24.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/crotone-d8H0SxkJ/?mid=ER6MsxrN"
+  },
   "EVSFs779": {
     "away": "Trapani",
     "away_goals": 1,
@@ -2663,6 +3740,42 @@
     "statistics_url": "https://www.flashscore.com/match/football/pro-vercelli-KjGeTD9G/trapani-WKvNghE4/summary/stats/?mid=EVSFs779",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/pro-vercelli-KjGeTD9G/trapani-WKvNghE4/?mid=EVSFs779"
+  },
+  "EXk5SLqF": {
+    "away": "L.R. Vicenza",
+    "away_goals": 0,
+    "date": "2016-02-27",
+    "home": "Crotone",
+    "home_goals": 2,
+    "id": "EXk5SLqF",
+    "source": "flashscore",
+    "source_status": "27.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/vicenza-plvm35Pu/?mid=EXk5SLqF"
+  },
+  "EgFcZEv9": {
+    "away": "Cagliari",
+    "away_goals": 2,
+    "date": "2015-12-24",
+    "home": "Salernitana",
+    "home_goals": 0,
+    "id": "EgFcZEv9",
+    "source": "flashscore",
+    "source_status": "24.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/salernitana-Mq05g4BP/?mid=EgFcZEv9"
+  },
+  "Ek1uUYKJ": {
+    "away": "Novara",
+    "away_goals": 1,
+    "date": "2016-02-29",
+    "home": "Cagliari",
+    "home_goals": 0,
+    "id": "Ek1uUYKJ",
+    "source": "flashscore",
+    "source_status": "29.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/novara-rPRQmc5D/?mid=Ek1uUYKJ"
   },
   "Eq8ld6M2": {
     "away": "Ternana",
@@ -2798,6 +3911,102 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/salernitana-Mq05g4BP/?mid=Ewary9ck"
   },
+  "G2JGvebb": {
+    "away": "Perugia",
+    "away_goals": 1,
+    "date": "2015-10-31",
+    "home": "Salernitana",
+    "home_goals": 1,
+    "id": "G2JGvebb",
+    "source": "flashscore",
+    "source_status": "31.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/salernitana-Mq05g4BP/?mid=G2JGvebb"
+  },
+  "GOEOMye3": {
+    "away": "Crotone",
+    "away_goals": 2,
+    "date": "2015-12-19",
+    "home": "Latina",
+    "home_goals": 2,
+    "id": "GOEOMye3",
+    "source": "flashscore",
+    "source_status": "19.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/latina-CrARgwBF/?mid=GOEOMye3"
+  },
+  "GQ13VjLp": {
+    "away": "Brescia",
+    "away_goals": 0,
+    "date": "2015-11-07",
+    "home": "Novara",
+    "home_goals": 4,
+    "id": "GQ13VjLp",
+    "source": "flashscore",
+    "source_status": "07.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/novara-rPRQmc5D/?mid=GQ13VjLp"
+  },
+  "GQ50IM3H": {
+    "away": "Brescia",
+    "away_goals": 2,
+    "date": "2015-12-12",
+    "home": "L.R. Vicenza",
+    "home_goals": 1,
+    "id": "GQ50IM3H",
+    "source": "flashscore",
+    "source_status": "12.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/vicenza-plvm35Pu/?mid=GQ50IM3H"
+  },
+  "GQqV2s4U": {
+    "away": "Perugia",
+    "away_goals": 0,
+    "date": "2015-12-13",
+    "home": "Bari",
+    "home_goals": 1,
+    "id": "GQqV2s4U",
+    "source": "flashscore",
+    "source_status": "13.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/perugia-ht2m7Kl6/?mid=GQqV2s4U"
+  },
+  "GS27DIaa": {
+    "away": "Perugia",
+    "away_goals": 1,
+    "date": "2015-10-24",
+    "home": "Ternana",
+    "home_goals": 0,
+    "id": "GS27DIaa",
+    "source": "flashscore",
+    "source_status": "24.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/ternana-zVUNUKkf/?mid=GS27DIaa"
+  },
+  "GbqTJZvM": {
+    "away": "Pro Vercelli",
+    "away_goals": 1,
+    "date": "2015-12-19",
+    "home": "Trapani",
+    "home_goals": 1,
+    "id": "GbqTJZvM",
+    "source": "flashscore",
+    "source_status": "19.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pro-vercelli-KjGeTD9G/trapani-WKvNghE4/?mid=GbqTJZvM"
+  },
+  "GnVhPFbB": {
+    "away": "Novara",
+    "away_goals": 1,
+    "date": "2015-10-31",
+    "home": "Bari",
+    "home_goals": 1,
+    "id": "GnVhPFbB",
+    "source": "flashscore",
+    "source_status": "31.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/novara-rPRQmc5D/?mid=GnVhPFbB"
+  },
   "Gx2q3KYg": {
     "away": "Livorno",
     "away_goals": 1,
@@ -2932,6 +4141,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/como-ttyLthOA/?mid=GxOEIaYt"
   },
+  "I14t4Pff": {
+    "away": "Ascoli",
+    "away_goals": 0,
+    "date": "2016-01-30",
+    "home": "Cesena",
+    "home_goals": 3,
+    "id": "I14t4Pff",
+    "source": "flashscore",
+    "source_status": "30.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/cesena-xddf1qfh/?mid=I14t4Pff"
+  },
+  "I5dRckNQ": {
+    "away": "Trapani",
+    "away_goals": 0,
+    "date": "2016-01-16",
+    "home": "Ternana",
+    "home_goals": 1,
+    "id": "I5dRckNQ",
+    "source": "flashscore",
+    "source_status": "16.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ternana-zVUNUKkf/trapani-WKvNghE4/?mid=I5dRckNQ"
+  },
   "I7DCtVZR": {
     "away": "Novara",
     "away_goals": 4,
@@ -3065,6 +4298,66 @@
     "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/modena-MBn63swN/summary/stats/?mid=INo7eTWp",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/modena-MBn63swN/?mid=INo7eTWp"
+  },
+  "ITvElopD": {
+    "away": "Crotone",
+    "away_goals": 1,
+    "date": "2016-01-23",
+    "home": "Novara",
+    "home_goals": 0,
+    "id": "ITvElopD",
+    "source": "flashscore",
+    "source_status": "23.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/novara-rPRQmc5D/?mid=ITvElopD"
+  },
+  "IVHvgLhd": {
+    "away": "Salernitana",
+    "away_goals": 0,
+    "date": "2016-02-13",
+    "home": "Ternana",
+    "home_goals": 4,
+    "id": "IVHvgLhd",
+    "source": "flashscore",
+    "source_status": "13.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/ternana-zVUNUKkf/?mid=IVHvgLhd"
+  },
+  "IaDDqbDA": {
+    "away": "Ascoli",
+    "away_goals": 1,
+    "date": "2015-10-17",
+    "home": "Modena",
+    "home_goals": 2,
+    "id": "IaDDqbDA",
+    "source": "flashscore",
+    "source_status": "17.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/modena-MBn63swN/?mid=IaDDqbDA"
+  },
+  "ImBAknn4": {
+    "away": "Ternana",
+    "away_goals": 0,
+    "date": "2016-02-06",
+    "home": "Livorno",
+    "home_goals": 1,
+    "id": "ImBAknn4",
+    "source": "flashscore",
+    "source_status": "06.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/ternana-zVUNUKkf/?mid=ImBAknn4"
+  },
+  "Io6280hq": {
+    "away": "Crotone",
+    "away_goals": 1,
+    "date": "2016-02-21",
+    "home": "Salernitana",
+    "home_goals": 1,
+    "id": "Io6280hq",
+    "source": "flashscore",
+    "source_status": "21.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/salernitana-Mq05g4BP/?mid=Io6280hq"
   },
   "IqVaEUZb": {
     "away": "Entella",
@@ -3267,6 +4560,54 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/trapani-WKvNghE4/?mid=K6xqOLAJ"
   },
+  "KErgg9Vs": {
+    "away": "Modena",
+    "away_goals": 1,
+    "date": "2016-01-16",
+    "home": "L.R. Vicenza",
+    "home_goals": 2,
+    "id": "KErgg9Vs",
+    "source": "flashscore",
+    "source_status": "16.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/modena-MBn63swN/vicenza-plvm35Pu/?mid=KErgg9Vs"
+  },
+  "KGqh1USP": {
+    "away": "Cesena",
+    "away_goals": 0,
+    "date": "2015-12-05",
+    "home": "Crotone",
+    "home_goals": 2,
+    "id": "KGqh1USP",
+    "source": "flashscore",
+    "source_status": "05.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/crotone-d8H0SxkJ/?mid=KGqh1USP"
+  },
+  "KQ0c0sfJ": {
+    "away": "Ascoli",
+    "away_goals": 2,
+    "date": "2016-02-15",
+    "home": "Brescia",
+    "home_goals": 2,
+    "id": "KQ0c0sfJ",
+    "source": "flashscore",
+    "source_status": "15.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/brescia-jci0qO9B/?mid=KQ0c0sfJ"
+  },
+  "KQdTmTBh": {
+    "away": "Modena",
+    "away_goals": 0,
+    "date": "2016-03-12",
+    "home": "Spezia",
+    "home_goals": 2,
+    "id": "KQdTmTBh",
+    "source": "flashscore",
+    "source_status": "12.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/modena-MBn63swN/spezia-re6VD39b/?mid=KQdTmTBh"
+  },
   "KSN4UFre": {
     "away": "Trapani",
     "away_goals": 1,
@@ -3333,6 +4674,30 @@
     "statistics_url": "https://www.flashscore.com/match/football/spezia-re6VD39b/trapani-WKvNghE4/summary/stats/?mid=KSN4UFre",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/spezia-re6VD39b/trapani-WKvNghE4/?mid=KSN4UFre"
+  },
+  "KbjM43ZH": {
+    "away": "Cagliari",
+    "away_goals": 3,
+    "date": "2015-12-09",
+    "home": "Lanciano",
+    "home_goals": 1,
+    "id": "KbjM43ZH",
+    "source": "flashscore",
+    "source_status": "09.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/lanciano-Aw4xC2ks/?mid=KbjM43ZH"
+  },
+  "KjtKMjDg": {
+    "away": "Trapani",
+    "away_goals": 2,
+    "date": "2016-03-01",
+    "home": "Pescara",
+    "home_goals": 1,
+    "id": "KjtKMjDg",
+    "source": "flashscore",
+    "source_status": "01.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/trapani-WKvNghE4/?mid=KjtKMjDg"
   },
   "KnEHIqRp": {
     "away": "Livorno",
@@ -3468,6 +4833,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/como-ttyLthOA/ternana-zVUNUKkf/?mid=KnhyW98c"
   },
+  "Kxcsmv8F": {
+    "away": "Ternana",
+    "away_goals": 0,
+    "date": "2015-11-21",
+    "home": "Crotone",
+    "home_goals": 3,
+    "id": "Kxcsmv8F",
+    "source": "flashscore",
+    "source_status": "21.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/ternana-zVUNUKkf/?mid=Kxcsmv8F"
+  },
+  "M7bq938D": {
+    "away": "Latina",
+    "away_goals": 1,
+    "date": "2015-10-24",
+    "home": "Como",
+    "home_goals": 1,
+    "id": "M7bq938D",
+    "source": "flashscore",
+    "source_status": "24.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/latina-CrARgwBF/?mid=M7bq938D"
+  },
   "MFf5hOLR": {
     "away": "Crotone",
     "away_goals": 0,
@@ -3534,6 +4923,66 @@
     "statistics_url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/trapani-WKvNghE4/summary/stats/?mid=MFf5hOLR",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/trapani-WKvNghE4/?mid=MFf5hOLR"
+  },
+  "MHyiGj5n": {
+    "away": "Spezia",
+    "away_goals": 2,
+    "date": "2016-03-18",
+    "home": "Entella",
+    "home_goals": 2,
+    "id": "MHyiGj5n",
+    "source": "flashscore",
+    "source_status": "18.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/spezia-re6VD39b/?mid=MHyiGj5n"
+  },
+  "MLH1i8Hi": {
+    "away": "Modena",
+    "away_goals": 1,
+    "date": "2016-01-30",
+    "home": "Ternana",
+    "home_goals": 2,
+    "id": "MLH1i8Hi",
+    "source": "flashscore",
+    "source_status": "30.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/modena-MBn63swN/ternana-zVUNUKkf/?mid=MLH1i8Hi"
+  },
+  "MNx4aNFS": {
+    "away": "Cagliari",
+    "away_goals": 3,
+    "date": "2016-02-13",
+    "home": "Latina",
+    "home_goals": 1,
+    "id": "MNx4aNFS",
+    "source": "flashscore",
+    "source_status": "13.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/latina-CrARgwBF/?mid=MNx4aNFS"
+  },
+  "MPXXaEmj": {
+    "away": "Bari",
+    "away_goals": 1,
+    "date": "2015-12-19",
+    "home": "Cagliari",
+    "home_goals": 2,
+    "id": "MPXXaEmj",
+    "source": "flashscore",
+    "source_status": "19.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/cagliari-SCGVmKHb/?mid=MPXXaEmj"
+  },
+  "MRCiKrZ4": {
+    "away": "Latina",
+    "away_goals": 1,
+    "date": "2015-12-12",
+    "home": "Spezia",
+    "home_goals": 2,
+    "id": "MRCiKrZ4",
+    "source": "flashscore",
+    "source_status": "12.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/spezia-re6VD39b/?mid=MRCiKrZ4"
   },
   "MVGPUkKu": {
     "away": "Modena",
@@ -3602,6 +5051,42 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/modena-MBn63swN/?mid=MVGPUkKu"
   },
+  "MalsRjnk": {
+    "away": "Pro Vercelli",
+    "away_goals": 0,
+    "date": "2015-12-27",
+    "home": "Cagliari",
+    "home_goals": 3,
+    "id": "MalsRjnk",
+    "source": "flashscore",
+    "source_status": "27.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/pro-vercelli-KjGeTD9G/?mid=MalsRjnk"
+  },
+  "MeEg6VSC": {
+    "away": "Ternana",
+    "away_goals": 0,
+    "date": "2016-03-01",
+    "home": "Bari",
+    "home_goals": 4,
+    "id": "MeEg6VSC",
+    "source": "flashscore",
+    "source_status": "01.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/ternana-zVUNUKkf/?mid=MeEg6VSC"
+  },
+  "MgNSFMg6": {
+    "away": "Entella",
+    "away_goals": 2,
+    "date": "2016-03-01",
+    "home": "Salernitana",
+    "home_goals": 2,
+    "id": "MgNSFMg6",
+    "source": "flashscore",
+    "source_status": "01.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/salernitana-Mq05g4BP/?mid=MgNSFMg6"
+  },
   "Mih0sT3o": {
     "away": "Avellino",
     "away_goals": 0,
@@ -3669,6 +5154,121 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/entella-hUuJfYbb/?mid=Mih0sT3o"
   },
+  "MqlgsfJ3": {
+    "away": "Latina",
+    "away_goals": 2,
+    "date": "2015-09-26",
+    "home": "Cagliari",
+    "home_goals": 3,
+    "id": "MqlgsfJ3",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 16,
+      "HST": 8
+    },
+    "source": "flashscore",
+    "source_status": "26.09.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "24",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/latina-CrARgwBF/summary/stats/?mid=MqlgsfJ3",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/latina-CrARgwBF/?mid=MqlgsfJ3"
+  },
+  "O0ddyzLj": {
+    "away": "Livorno",
+    "away_goals": 0,
+    "date": "2015-10-27",
+    "home": "Entella",
+    "home_goals": 0,
+    "id": "O0ddyzLj",
+    "source": "flashscore",
+    "source_status": "27.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/livorno-0zxhbdWT/?mid=O0ddyzLj"
+  },
+  "O6uAkRU6": {
+    "away": "Avellino",
+    "away_goals": 1,
+    "date": "2016-01-23",
+    "home": "Modena",
+    "home_goals": 1,
+    "id": "O6uAkRU6",
+    "source": "flashscore",
+    "source_status": "23.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/modena-MBn63swN/?mid=O6uAkRU6"
+  },
+  "OA3Yl0w3": {
+    "away": "Crotone",
+    "away_goals": 1,
+    "date": "2015-11-15",
+    "home": "Lanciano",
+    "home_goals": 1,
+    "id": "OA3Yl0w3",
+    "source": "flashscore",
+    "source_status": "15.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/lanciano-Aw4xC2ks/?mid=OA3Yl0w3"
+  },
+  "OCY0NgTN": {
+    "away": "L.R. Vicenza",
+    "away_goals": 0,
+    "date": "2015-11-02",
+    "home": "Cagliari",
+    "home_goals": 2,
+    "id": "OCY0NgTN",
+    "source": "flashscore",
+    "source_status": "02.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/vicenza-plvm35Pu/?mid=OCY0NgTN"
+  },
   "OMTYDymC": {
     "away": "Pescara",
     "away_goals": 1,
@@ -3735,6 +5335,66 @@
     "statistics_url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/spezia-re6VD39b/summary/stats/?mid=OMTYDymC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/spezia-re6VD39b/?mid=OMTYDymC"
+  },
+  "OY9yzXCT": {
+    "away": "Cesena",
+    "away_goals": 0,
+    "date": "2015-11-07",
+    "home": "Latina",
+    "home_goals": 1,
+    "id": "OY9yzXCT",
+    "source": "flashscore",
+    "source_status": "07.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/latina-CrARgwBF/?mid=OY9yzXCT"
+  },
+  "OYPYTwpt": {
+    "away": "Pescara",
+    "away_goals": 0,
+    "date": "2015-11-03",
+    "home": "Novara",
+    "home_goals": 1,
+    "id": "OYPYTwpt",
+    "source": "flashscore",
+    "source_status": "03.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/pescara-WW0i6v4C/?mid=OYPYTwpt"
+  },
+  "ObgS8fEU": {
+    "away": "Spezia",
+    "away_goals": 1,
+    "date": "2015-10-27",
+    "home": "Modena",
+    "home_goals": 1,
+    "id": "ObgS8fEU",
+    "source": "flashscore",
+    "source_status": "27.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/modena-MBn63swN/spezia-re6VD39b/?mid=ObgS8fEU"
+  },
+  "Oh0yySFD": {
+    "away": "Novara",
+    "away_goals": 0,
+    "date": "2016-01-16",
+    "home": "Latina",
+    "home_goals": 1,
+    "id": "Oh0yySFD",
+    "source": "flashscore",
+    "source_status": "16.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/novara-rPRQmc5D/?mid=Oh0yySFD"
+  },
+  "OlnJVodO": {
+    "away": "Perugia",
+    "away_goals": 2,
+    "date": "2016-03-14",
+    "home": "Cagliari",
+    "home_goals": 0,
+    "id": "OlnJVodO",
+    "source": "flashscore",
+    "source_status": "14.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/perugia-ht2m7Kl6/?mid=OlnJVodO"
   },
   "OpjZhFgk": {
     "away": "Avellino",
@@ -3870,6 +5530,54 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/como-ttyLthOA/?mid=OvN4A2tK"
   },
+  "Ox0miVnS": {
+    "away": "Cagliari",
+    "away_goals": 0,
+    "date": "2015-10-03",
+    "home": "Pescara",
+    "home_goals": 1,
+    "id": "Ox0miVnS",
+    "source": "flashscore",
+    "source_status": "03.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/pescara-WW0i6v4C/?mid=Ox0miVnS"
+  },
+  "OxE9pvb4": {
+    "away": "Entella",
+    "away_goals": 0,
+    "date": "2015-10-11",
+    "home": "Perugia",
+    "home_goals": 0,
+    "id": "OxE9pvb4",
+    "source": "flashscore",
+    "source_status": "11.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/perugia-ht2m7Kl6/?mid=OxE9pvb4"
+  },
+  "OxMI6AnF": {
+    "away": "Avellino",
+    "away_goals": 1,
+    "date": "2015-10-11",
+    "home": "Livorno",
+    "home_goals": 1,
+    "id": "OxMI6AnF",
+    "source": "flashscore",
+    "source_status": "11.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/livorno-0zxhbdWT/?mid=OxMI6AnF"
+  },
+  "Q5zu0Jci": {
+    "away": "Pro Vercelli",
+    "away_goals": 1,
+    "date": "2015-10-31",
+    "home": "Ascoli",
+    "home_goals": 0,
+    "id": "Q5zu0Jci",
+    "source": "flashscore",
+    "source_status": "31.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/pro-vercelli-KjGeTD9G/?mid=Q5zu0Jci"
+  },
   "Q9nLLPpj": {
     "away": "Cagliari",
     "away_goals": 3,
@@ -3936,6 +5644,18 @@
     "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/cagliari-SCGVmKHb/summary/stats/?mid=Q9nLLPpj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/cagliari-SCGVmKHb/?mid=Q9nLLPpj"
+  },
+  "QDEImQGG": {
+    "away": "Avellino",
+    "away_goals": 1,
+    "date": "2016-02-06",
+    "home": "Novara",
+    "home_goals": 4,
+    "id": "QDEImQGG",
+    "source": "flashscore",
+    "source_status": "06.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/novara-rPRQmc5D/?mid=QDEImQGG"
   },
   "QNRgzPaq": {
     "away": "Bari",
@@ -4004,6 +5724,66 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/brescia-jci0qO9B/?mid=QNRgzPaq"
   },
+  "QR7l23P6": {
+    "away": "Latina",
+    "away_goals": 0,
+    "date": "2016-02-06",
+    "home": "Ascoli",
+    "home_goals": 0,
+    "id": "QR7l23P6",
+    "source": "flashscore",
+    "source_status": "06.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/latina-CrARgwBF/?mid=QR7l23P6"
+  },
+  "QRTJHrPg": {
+    "away": "Perugia",
+    "away_goals": 1,
+    "date": "2016-02-27",
+    "home": "Entella",
+    "home_goals": 2,
+    "id": "QRTJHrPg",
+    "source": "flashscore",
+    "source_status": "27.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/perugia-ht2m7Kl6/?mid=QRTJHrPg"
+  },
+  "QTKp8ib0": {
+    "away": "Spezia",
+    "away_goals": 2,
+    "date": "2016-02-27",
+    "home": "Ternana",
+    "home_goals": 1,
+    "id": "QTKp8ib0",
+    "source": "flashscore",
+    "source_status": "27.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/spezia-re6VD39b/ternana-zVUNUKkf/?mid=QTKp8ib0"
+  },
+  "QVoZ9fRF": {
+    "away": "Latina",
+    "away_goals": 0,
+    "date": "2015-12-08",
+    "home": "Entella",
+    "home_goals": 1,
+    "id": "QVoZ9fRF",
+    "source": "flashscore",
+    "source_status": "08.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/latina-CrARgwBF/?mid=QVoZ9fRF"
+  },
+  "QXY2DXHk": {
+    "away": "Trapani",
+    "away_goals": 0,
+    "date": "2015-12-23",
+    "home": "Crotone",
+    "home_goals": 0,
+    "id": "QXY2DXHk",
+    "source": "flashscore",
+    "source_status": "23.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/trapani-WKvNghE4/?mid=QXY2DXHk"
+  },
   "QZHERyRE": {
     "away": "Pescara",
     "away_goals": 1,
@@ -4070,6 +5850,54 @@
     "statistics_url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/trapani-WKvNghE4/summary/stats/?mid=QZHERyRE",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/trapani-WKvNghE4/?mid=QZHERyRE"
+  },
+  "QcMKdlys": {
+    "away": "Livorno",
+    "away_goals": 1,
+    "date": "2015-12-05",
+    "home": "Latina",
+    "home_goals": 3,
+    "id": "QcMKdlys",
+    "source": "flashscore",
+    "source_status": "05.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/livorno-0zxhbdWT/?mid=QcMKdlys"
+  },
+  "QgUL0jl2": {
+    "away": "Entella",
+    "away_goals": 0,
+    "date": "2015-12-22",
+    "home": "Avellino",
+    "home_goals": 2,
+    "id": "QgUL0jl2",
+    "source": "flashscore",
+    "source_status": "22.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/entella-hUuJfYbb/?mid=QgUL0jl2"
+  },
+  "QgnXyTH4": {
+    "away": "Livorno",
+    "away_goals": 3,
+    "date": "2016-01-30",
+    "home": "Brescia",
+    "home_goals": 1,
+    "id": "QgnXyTH4",
+    "source": "flashscore",
+    "source_status": "30.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/livorno-0zxhbdWT/?mid=QgnXyTH4"
+  },
+  "Qie6oKrb": {
+    "away": "Pescara",
+    "away_goals": 1,
+    "date": "2015-10-11",
+    "home": "Ascoli",
+    "home_goals": 3,
+    "id": "Qie6oKrb",
+    "source": "flashscore",
+    "source_status": "11.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/pescara-WW0i6v4C/?mid=Qie6oKrb"
   },
   "QmBp9n1p": {
     "away": "L.R. Vicenza",
@@ -4138,6 +5966,78 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/vicenza-plvm35Pu/?mid=QmBp9n1p"
   },
+  "Qu5zBPw1": {
+    "away": "Lanciano",
+    "away_goals": 1,
+    "date": "2015-10-24",
+    "home": "Brescia",
+    "home_goals": 2,
+    "id": "Qu5zBPw1",
+    "source": "flashscore",
+    "source_status": "24.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/lanciano-Aw4xC2ks/?mid=Qu5zBPw1"
+  },
+  "QyVnj4KO": {
+    "away": "Pro Vercelli",
+    "away_goals": 0,
+    "date": "2015-12-08",
+    "home": "Avellino",
+    "home_goals": 1,
+    "id": "QyVnj4KO",
+    "source": "flashscore",
+    "source_status": "08.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/pro-vercelli-KjGeTD9G/?mid=QyVnj4KO"
+  },
+  "S0aVFr09": {
+    "away": "Cesena",
+    "away_goals": 1,
+    "date": "2016-02-20",
+    "home": "Livorno",
+    "home_goals": 1,
+    "id": "S0aVFr09",
+    "source": "flashscore",
+    "source_status": "20.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/livorno-0zxhbdWT/?mid=S0aVFr09"
+  },
+  "S0w0030M": {
+    "away": "Modena",
+    "away_goals": 1,
+    "date": "2016-02-13",
+    "home": "Lanciano",
+    "home_goals": 2,
+    "id": "S0w0030M",
+    "source": "flashscore",
+    "source_status": "13.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/modena-MBn63swN/?mid=S0w0030M"
+  },
+  "S4DmLOJb": {
+    "away": "Cesena",
+    "away_goals": 0,
+    "date": "2015-12-12",
+    "home": "Pro Vercelli",
+    "home_goals": 2,
+    "id": "S4DmLOJb",
+    "source": "flashscore",
+    "source_status": "12.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/pro-vercelli-KjGeTD9G/?mid=S4DmLOJb"
+  },
+  "SA6vgiIF": {
+    "away": "Salernitana",
+    "away_goals": 0,
+    "date": "2015-10-02",
+    "home": "Crotone",
+    "home_goals": 4,
+    "id": "SA6vgiIF",
+    "source": "flashscore",
+    "source_status": "02.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/salernitana-Mq05g4BP/?mid=SA6vgiIF"
+  },
   "SGwlp0T7": {
     "away": "Latina",
     "away_goals": 1,
@@ -4204,6 +6104,66 @@
     "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/pescara-WW0i6v4C/summary/stats/?mid=SGwlp0T7",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/pescara-WW0i6v4C/?mid=SGwlp0T7"
+  },
+  "SMWvISRO": {
+    "away": "Brescia",
+    "away_goals": 0,
+    "date": "2016-03-05",
+    "home": "Lanciano",
+    "home_goals": 1,
+    "id": "SMWvISRO",
+    "source": "flashscore",
+    "source_status": "05.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/lanciano-Aw4xC2ks/?mid=SMWvISRO"
+  },
+  "SQ6Sxlo1": {
+    "away": "Cagliari",
+    "away_goals": 1,
+    "date": "2016-01-18",
+    "home": "Crotone",
+    "home_goals": 3,
+    "id": "SQ6Sxlo1",
+    "source": "flashscore",
+    "source_status": "18.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/crotone-d8H0SxkJ/?mid=SQ6Sxlo1"
+  },
+  "Sdmlq5QN": {
+    "away": "Cesena",
+    "away_goals": 0,
+    "date": "2016-03-19",
+    "home": "Lanciano",
+    "home_goals": 2,
+    "id": "Sdmlq5QN",
+    "source": "flashscore",
+    "source_status": "19.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/lanciano-Aw4xC2ks/?mid=Sdmlq5QN"
+  },
+  "SfxmHWkt": {
+    "away": "Ascoli",
+    "away_goals": 1,
+    "date": "2016-03-19",
+    "home": "Pro Vercelli",
+    "home_goals": 1,
+    "id": "SfxmHWkt",
+    "source": "flashscore",
+    "source_status": "19.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/pro-vercelli-KjGeTD9G/?mid=SfxmHWkt"
+  },
+  "Sh5qThzQ": {
+    "away": "Lanciano",
+    "away_goals": 1,
+    "date": "2016-03-01",
+    "home": "Como",
+    "home_goals": 1,
+    "id": "Sh5qThzQ",
+    "source": "flashscore",
+    "source_status": "01.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/lanciano-Aw4xC2ks/?mid=Sh5qThzQ"
   },
   "ShTcIjvb": {
     "away": "Perugia",
@@ -4272,6 +6232,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/perugia-ht2m7Kl6/?mid=ShTcIjvb"
   },
+  "SpNmKTGE": {
+    "away": "Perugia",
+    "away_goals": 1,
+    "date": "2015-10-18",
+    "home": "Latina",
+    "home_goals": 2,
+    "id": "SpNmKTGE",
+    "source": "flashscore",
+    "source_status": "18.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/perugia-ht2m7Kl6/?mid=SpNmKTGE"
+  },
+  "Svn1im0f": {
+    "away": "Ternana",
+    "away_goals": 0,
+    "date": "2016-01-23",
+    "home": "Cagliari",
+    "home_goals": 1,
+    "id": "Svn1im0f",
+    "source": "flashscore",
+    "source_status": "23.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/ternana-zVUNUKkf/?mid=Svn1im0f"
+  },
   "U17pQRYA": {
     "away": "Salernitana",
     "away_goals": 2,
@@ -4338,6 +6322,18 @@
     "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/salernitana-Mq05g4BP/summary/stats/?mid=U17pQRYA",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/salernitana-Mq05g4BP/?mid=U17pQRYA"
+  },
+  "UB4aFvVn": {
+    "away": "Cesena",
+    "away_goals": 1,
+    "date": "2015-10-24",
+    "home": "Salernitana",
+    "home_goals": 1,
+    "id": "UB4aFvVn",
+    "source": "flashscore",
+    "source_status": "24.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/salernitana-Mq05g4BP/?mid=UB4aFvVn"
   },
   "UHe8u7Yc": {
     "away": "Entella",
@@ -4473,6 +6469,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/pro-vercelli-KjGeTD9G/?mid=UNUavGvd"
   },
+  "URUFT4Pp": {
+    "away": "Bari",
+    "away_goals": 1,
+    "date": "2016-01-30",
+    "home": "Pescara",
+    "home_goals": 3,
+    "id": "URUFT4Pp",
+    "source": "flashscore",
+    "source_status": "30.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/pescara-WW0i6v4C/?mid=URUFT4Pp"
+  },
+  "URhOwkmh": {
+    "away": "Latina",
+    "away_goals": 2,
+    "date": "2016-01-23",
+    "home": "Trapani",
+    "home_goals": 1,
+    "id": "URhOwkmh",
+    "source": "flashscore",
+    "source_status": "23.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/trapani-WKvNghE4/?mid=URhOwkmh"
+  },
   "UuSIHJmm": {
     "away": "Novara",
     "away_goals": 1,
@@ -4539,6 +6559,54 @@
     "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/novara-rPRQmc5D/summary/stats/?mid=UuSIHJmm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/novara-rPRQmc5D/?mid=UuSIHJmm"
+  },
+  "W21mRdod": {
+    "away": "Novara",
+    "away_goals": 0,
+    "date": "2015-11-15",
+    "home": "Salernitana",
+    "home_goals": 1,
+    "id": "W21mRdod",
+    "source": "flashscore",
+    "source_status": "15.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/salernitana-Mq05g4BP/?mid=W21mRdod"
+  },
+  "W2PQ4lHR": {
+    "away": "Novara",
+    "away_goals": 1,
+    "date": "2015-10-10",
+    "home": "Pro Vercelli",
+    "home_goals": 0,
+    "id": "W2PQ4lHR",
+    "source": "flashscore",
+    "source_status": "10.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/pro-vercelli-KjGeTD9G/?mid=W2PQ4lHR"
+  },
+  "W4UFIO9m": {
+    "away": "Ascoli",
+    "away_goals": 2,
+    "date": "2016-02-27",
+    "home": "Pescara",
+    "home_goals": 2,
+    "id": "W4UFIO9m",
+    "source": "flashscore",
+    "source_status": "27.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/pescara-WW0i6v4C/?mid=W4UFIO9m"
+  },
+  "W6Lt9Xrf": {
+    "away": "Pro Vercelli",
+    "away_goals": 1,
+    "date": "2016-02-26",
+    "home": "Novara",
+    "home_goals": 1,
+    "id": "W6Lt9Xrf",
+    "source": "flashscore",
+    "source_status": "26.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/pro-vercelli-KjGeTD9G/?mid=W6Lt9Xrf"
   },
   "W6wBrmh3": {
     "away": "Lanciano",
@@ -4741,6 +6809,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/lanciano-Aw4xC2ks/?mid=WQZlKC9o"
   },
+  "WYqi2PV9": {
+    "away": "Novara",
+    "away_goals": 1,
+    "date": "2016-02-13",
+    "home": "Como",
+    "home_goals": 1,
+    "id": "WYqi2PV9",
+    "source": "flashscore",
+    "source_status": "13.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/novara-rPRQmc5D/?mid=WYqi2PV9"
+  },
   "WlpunMbe": {
     "away": "Lanciano",
     "away_goals": 2,
@@ -4807,6 +6887,42 @@
     "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/livorno-0zxhbdWT/summary/stats/?mid=WlpunMbe",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/livorno-0zxhbdWT/?mid=WlpunMbe"
+  },
+  "WxKvNpkn": {
+    "away": "Cagliari",
+    "away_goals": 1,
+    "date": "2015-12-12",
+    "home": "Livorno",
+    "home_goals": 1,
+    "id": "WxKvNpkn",
+    "source": "flashscore",
+    "source_status": "12.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/livorno-0zxhbdWT/?mid=WxKvNpkn"
+  },
+  "Y1GeJ2lB": {
+    "away": "Como",
+    "away_goals": 0,
+    "date": "2015-12-12",
+    "home": "Ternana",
+    "home_goals": 4,
+    "id": "Y1GeJ2lB",
+    "source": "flashscore",
+    "source_status": "12.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/ternana-zVUNUKkf/?mid=Y1GeJ2lB"
+  },
+  "Y7y5um66": {
+    "away": "Crotone",
+    "away_goals": 1,
+    "date": "2015-11-27",
+    "home": "Spezia",
+    "home_goals": 0,
+    "id": "Y7y5um66",
+    "source": "flashscore",
+    "source_status": "27.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/spezia-re6VD39b/?mid=Y7y5um66"
   },
   "YB7tT7hG": {
     "away": "Crotone",
@@ -4875,6 +6991,102 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/modena-MBn63swN/?mid=YB7tT7hG"
   },
+  "YBBh08Pr": {
+    "away": "Trapani",
+    "away_goals": 1,
+    "date": "2015-10-11",
+    "home": "Salernitana",
+    "home_goals": 0,
+    "id": "YBBh08Pr",
+    "source": "flashscore",
+    "source_status": "11.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/trapani-WKvNghE4/?mid=YBBh08Pr"
+  },
+  "YJkuz7nH": {
+    "away": "Perugia",
+    "away_goals": 2,
+    "date": "2016-01-30",
+    "home": "Crotone",
+    "home_goals": 1,
+    "id": "YJkuz7nH",
+    "source": "flashscore",
+    "source_status": "30.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/perugia-ht2m7Kl6/?mid=YJkuz7nH"
+  },
+  "YL2wADTm": {
+    "away": "Modena",
+    "away_goals": 1,
+    "date": "2016-02-27",
+    "home": "Latina",
+    "home_goals": 0,
+    "id": "YL2wADTm",
+    "source": "flashscore",
+    "source_status": "27.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/modena-MBn63swN/?mid=YL2wADTm"
+  },
+  "YNPSfS5g": {
+    "away": "Modena",
+    "away_goals": 0,
+    "date": "2015-12-04",
+    "home": "Perugia",
+    "home_goals": 1,
+    "id": "YNPSfS5g",
+    "source": "flashscore",
+    "source_status": "04.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/modena-MBn63swN/perugia-ht2m7Kl6/?mid=YNPSfS5g"
+  },
+  "YRLCXb8S": {
+    "away": "Pescara",
+    "away_goals": 2,
+    "date": "2015-11-15",
+    "home": "Como",
+    "home_goals": 0,
+    "id": "YRLCXb8S",
+    "source": "flashscore",
+    "source_status": "15.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/pescara-WW0i6v4C/?mid=YRLCXb8S"
+  },
+  "YTluPQWJ": {
+    "away": "Trapani",
+    "away_goals": 0,
+    "date": "2016-02-13",
+    "home": "Entella",
+    "home_goals": 4,
+    "id": "YTluPQWJ",
+    "source": "flashscore",
+    "source_status": "13.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/trapani-WKvNghE4/?mid=YTluPQWJ"
+  },
+  "YZsCOCrs": {
+    "away": "Crotone",
+    "away_goals": 0,
+    "date": "2016-03-01",
+    "home": "Livorno",
+    "home_goals": 0,
+    "id": "YZsCOCrs",
+    "source": "flashscore",
+    "source_status": "01.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/livorno-0zxhbdWT/?mid=YZsCOCrs"
+  },
+  "Yag6YmC5": {
+    "away": "Cagliari",
+    "away_goals": 2,
+    "date": "2016-03-05",
+    "home": "Trapani",
+    "home_goals": 2,
+    "id": "Yag6YmC5",
+    "source": "flashscore",
+    "source_status": "05.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/trapani-WKvNghE4/?mid=Yag6YmC5"
+  },
   "YeJIDShT": {
     "away": "Spezia",
     "away_goals": 3,
@@ -4941,6 +7153,18 @@
     "statistics_url": "https://www.flashscore.com/match/football/spezia-re6VD39b/vicenza-plvm35Pu/summary/stats/?mid=YeJIDShT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/spezia-re6VD39b/vicenza-plvm35Pu/?mid=YeJIDShT"
+  },
+  "Yeks8YeS": {
+    "away": "Entella",
+    "away_goals": 0,
+    "date": "2015-12-12",
+    "home": "Pescara",
+    "home_goals": 2,
+    "id": "Yeks8YeS",
+    "source": "flashscore",
+    "source_status": "12.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/pescara-WW0i6v4C/?mid=Yeks8YeS"
   },
   "YeyitxAq": {
     "away": "Latina",
@@ -5076,6 +7300,54 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/ternana-zVUNUKkf/?mid=Yiq4jyjs"
   },
+  "Yotcc691": {
+    "away": "Brescia",
+    "away_goals": 3,
+    "date": "2015-10-16",
+    "home": "Avellino",
+    "home_goals": 3,
+    "id": "Yotcc691",
+    "source": "flashscore",
+    "source_status": "16.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/brescia-jci0qO9B/?mid=Yotcc691"
+  },
+  "YqgIliqK": {
+    "away": "Perugia",
+    "away_goals": 2,
+    "date": "2015-11-28",
+    "home": "Avellino",
+    "home_goals": 1,
+    "id": "YqgIliqK",
+    "source": "flashscore",
+    "source_status": "28.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/perugia-ht2m7Kl6/?mid=YqgIliqK"
+  },
+  "YshE6P45": {
+    "away": "Novara",
+    "away_goals": 4,
+    "date": "2015-12-08",
+    "home": "Perugia",
+    "home_goals": 1,
+    "id": "YshE6P45",
+    "source": "flashscore",
+    "source_status": "08.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/perugia-ht2m7Kl6/?mid=YshE6P45"
+  },
+  "YyNedycG": {
+    "away": "Perugia",
+    "away_goals": 0,
+    "date": "2015-11-15",
+    "home": "Ascoli",
+    "home_goals": 1,
+    "id": "YyNedycG",
+    "source": "flashscore",
+    "source_status": "15.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/perugia-ht2m7Kl6/?mid=YyNedycG"
+  },
   "b1il2vl0": {
     "away": "Avellino",
     "away_goals": 0,
@@ -5210,6 +7482,42 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/trapani-WKvNghE4/?mid=bHXQb5s8"
   },
+  "bHeXnmRb": {
+    "away": "Latina",
+    "away_goals": 0,
+    "date": "2016-03-12",
+    "home": "Ternana",
+    "home_goals": 0,
+    "id": "bHeXnmRb",
+    "source": "flashscore",
+    "source_status": "12.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/ternana-zVUNUKkf/?mid=bHeXnmRb"
+  },
+  "bLoq4o1c": {
+    "away": "Bari",
+    "away_goals": 1,
+    "date": "2016-02-13",
+    "home": "Avellino",
+    "home_goals": 1,
+    "id": "bLoq4o1c",
+    "source": "flashscore",
+    "source_status": "13.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/bari-xIkUr2vO/?mid=bLoq4o1c"
+  },
+  "bPa19RKn": {
+    "away": "Crotone",
+    "away_goals": 1,
+    "date": "2015-12-09",
+    "home": "Como",
+    "home_goals": 0,
+    "id": "bPa19RKn",
+    "source": "flashscore",
+    "source_status": "09.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/crotone-d8H0SxkJ/?mid=bPa19RKn"
+  },
   "bcymNuQP": {
     "away": "Crotone",
     "away_goals": 1,
@@ -5277,6 +7585,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/crotone-d8H0SxkJ/?mid=bcymNuQP"
   },
+  "bkRmw3vi": {
+    "away": "Ternana",
+    "away_goals": 2,
+    "date": "2015-11-07",
+    "home": "Pescara",
+    "home_goals": 1,
+    "id": "bkRmw3vi",
+    "source": "flashscore",
+    "source_status": "07.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/ternana-zVUNUKkf/?mid=bkRmw3vi"
+  },
+  "bsuOLASa": {
+    "away": "Cesena",
+    "away_goals": 1,
+    "date": "2016-03-01",
+    "home": "Spezia",
+    "home_goals": 1,
+    "id": "bsuOLASa",
+    "source": "flashscore",
+    "source_status": "01.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/spezia-re6VD39b/?mid=bsuOLASa"
+  },
   "buGDk14f": {
     "away": "Bari",
     "away_goals": 2,
@@ -5343,6 +7675,18 @@
     "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/livorno-0zxhbdWT/summary/stats/?mid=buGDk14f",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/livorno-0zxhbdWT/?mid=buGDk14f"
+  },
+  "buvKwqlo": {
+    "away": "Como",
+    "away_goals": 2,
+    "date": "2016-03-19",
+    "home": "Modena",
+    "home_goals": 1,
+    "id": "buvKwqlo",
+    "source": "flashscore",
+    "source_status": "19.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/modena-MBn63swN/?mid=buvKwqlo"
   },
   "byQ1Y2Ue": {
     "away": "Novara",
@@ -5478,6 +7822,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/cesena-xddf1qfh/?mid=bynXmrUr"
   },
+  "d03FtHTo": {
+    "away": "Trapani",
+    "away_goals": 0,
+    "date": "2015-10-31",
+    "home": "Livorno",
+    "home_goals": 2,
+    "id": "d03FtHTo",
+    "source": "flashscore",
+    "source_status": "31.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/trapani-WKvNghE4/?mid=d03FtHTo"
+  },
   "d87v0LD5": {
     "away": "Pescara",
     "away_goals": 2,
@@ -5544,6 +7900,78 @@
     "statistics_url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/pescara-WW0i6v4C/summary/stats/?mid=d87v0LD5",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/pescara-WW0i6v4C/?mid=d87v0LD5"
+  },
+  "dEfGuBIu": {
+    "away": "Spezia",
+    "away_goals": 1,
+    "date": "2016-01-23",
+    "home": "Pro Vercelli",
+    "home_goals": 0,
+    "id": "dEfGuBIu",
+    "source": "flashscore",
+    "source_status": "23.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pro-vercelli-KjGeTD9G/spezia-re6VD39b/?mid=dEfGuBIu"
+  },
+  "dGTVfsOq": {
+    "away": "L.R. Vicenza",
+    "away_goals": 1,
+    "date": "2016-02-12",
+    "home": "Pescara",
+    "home_goals": 1,
+    "id": "dGTVfsOq",
+    "source": "flashscore",
+    "source_status": "12.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/vicenza-plvm35Pu/?mid=dGTVfsOq"
+  },
+  "dI42YYgF": {
+    "away": "Como",
+    "away_goals": 1,
+    "date": "2015-12-23",
+    "home": "Spezia",
+    "home_goals": 1,
+    "id": "dI42YYgF",
+    "source": "flashscore",
+    "source_status": "23.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/spezia-re6VD39b/?mid=dI42YYgF"
+  },
+  "dKRiJmWK": {
+    "away": "Cagliari",
+    "away_goals": 0,
+    "date": "2015-10-17",
+    "home": "Novara",
+    "home_goals": 1,
+    "id": "dKRiJmWK",
+    "source": "flashscore",
+    "source_status": "17.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/novara-rPRQmc5D/?mid=dKRiJmWK"
+  },
+  "dKwIm5aJ": {
+    "away": "Pescara",
+    "away_goals": 4,
+    "date": "2016-01-24",
+    "home": "Perugia",
+    "home_goals": 0,
+    "id": "dKwIm5aJ",
+    "source": "flashscore",
+    "source_status": "24.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/pescara-WW0i6v4C/?mid=dKwIm5aJ"
+  },
+  "dWihrPuU": {
+    "away": "Brescia",
+    "away_goals": 2,
+    "date": "2016-03-19",
+    "home": "Latina",
+    "home_goals": 2,
+    "id": "dWihrPuU",
+    "source": "flashscore",
+    "source_status": "19.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/latina-CrARgwBF/?mid=dWihrPuU"
   },
   "dYUInalD": {
     "away": "Novara",
@@ -5679,6 +8107,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/como-ttyLthOA/pescara-WW0i6v4C/?mid=dblsigO1"
   },
+  "djCHrISG": {
+    "away": "Salernitana",
+    "away_goals": 0,
+    "date": "2015-10-17",
+    "home": "Entella",
+    "home_goals": 1,
+    "id": "djCHrISG",
+    "source": "flashscore",
+    "source_status": "17.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/salernitana-Mq05g4BP/?mid=djCHrISG"
+  },
   "dl9xSm4b": {
     "away": "Ascoli",
     "away_goals": 3,
@@ -5745,6 +8185,54 @@
     "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/ternana-zVUNUKkf/summary/stats/?mid=dl9xSm4b",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/ternana-zVUNUKkf/?mid=dl9xSm4b"
+  },
+  "dnGX5oQs": {
+    "away": "Lanciano",
+    "away_goals": 0,
+    "date": "2016-01-23",
+    "home": "Ascoli",
+    "home_goals": 1,
+    "id": "dnGX5oQs",
+    "source": "flashscore",
+    "source_status": "23.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/lanciano-Aw4xC2ks/?mid=dnGX5oQs"
+  },
+  "dnOtSHEh": {
+    "away": "Bari",
+    "away_goals": 1,
+    "date": "2015-10-27",
+    "home": "Pro Vercelli",
+    "home_goals": 0,
+    "id": "dnOtSHEh",
+    "source": "flashscore",
+    "source_status": "27.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/pro-vercelli-KjGeTD9G/?mid=dnOtSHEh"
+  },
+  "dx567K7k": {
+    "away": "Lanciano",
+    "away_goals": 0,
+    "date": "2016-02-20",
+    "home": "Spezia",
+    "home_goals": 2,
+    "id": "dx567K7k",
+    "source": "flashscore",
+    "source_status": "20.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/spezia-re6VD39b/?mid=dx567K7k"
+  },
+  "dxTqoCwL": {
+    "away": "Bari",
+    "away_goals": 0,
+    "date": "2015-12-27",
+    "home": "Trapani",
+    "home_goals": 1,
+    "id": "dxTqoCwL",
+    "source": "flashscore",
+    "source_status": "27.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/trapani-WKvNghE4/?mid=dxTqoCwL"
   },
   "dz6f0c1F": {
     "away": "Pescara",
@@ -5947,6 +8435,198 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/trapani-WKvNghE4/?mid=f5KEE8wN"
   },
+  "f5jw9EtM": {
+    "away": "Ascoli",
+    "away_goals": 0,
+    "date": "2015-12-12",
+    "home": "Salernitana",
+    "home_goals": 2,
+    "id": "f5jw9EtM",
+    "source": "flashscore",
+    "source_status": "12.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/salernitana-Mq05g4BP/?mid=f5jw9EtM"
+  },
+  "f9YWJlcC": {
+    "away": "Spezia",
+    "away_goals": 1,
+    "date": "2016-03-05",
+    "home": "Avellino",
+    "home_goals": 0,
+    "id": "f9YWJlcC",
+    "source": "flashscore",
+    "source_status": "05.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/spezia-re6VD39b/?mid=f9YWJlcC"
+  },
+  "f9f2ZTda": {
+    "away": "Pescara",
+    "away_goals": 2,
+    "date": "2016-03-05",
+    "home": "Pro Vercelli",
+    "home_goals": 5,
+    "id": "f9f2ZTda",
+    "source": "flashscore",
+    "source_status": "05.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/pro-vercelli-KjGeTD9G/?mid=f9f2ZTda"
+  },
+  "fD8KvAGl": {
+    "away": "Cesena",
+    "away_goals": 1,
+    "date": "2016-01-17",
+    "home": "Brescia",
+    "home_goals": 2,
+    "id": "fD8KvAGl",
+    "source": "flashscore",
+    "source_status": "17.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/cesena-xddf1qfh/?mid=fD8KvAGl"
+  },
+  "fDnkPUG1": {
+    "away": "Salernitana",
+    "away_goals": 1,
+    "date": "2015-12-27",
+    "home": "Como",
+    "home_goals": 2,
+    "id": "fDnkPUG1",
+    "source": "flashscore",
+    "source_status": "27.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/salernitana-Mq05g4BP/?mid=fDnkPUG1"
+  },
+  "fH07UAzi": {
+    "away": "Lanciano",
+    "away_goals": 0,
+    "date": "2015-11-08",
+    "home": "Perugia",
+    "home_goals": 2,
+    "id": "fH07UAzi",
+    "source": "flashscore",
+    "source_status": "08.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/perugia-ht2m7Kl6/?mid=fH07UAzi"
+  },
+  "fHx1tTj0": {
+    "away": "Pro Vercelli",
+    "away_goals": 2,
+    "date": "2015-11-27",
+    "home": "Salernitana",
+    "home_goals": 1,
+    "id": "fHx1tTj0",
+    "source": "flashscore",
+    "source_status": "27.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pro-vercelli-KjGeTD9G/salernitana-Mq05g4BP/?mid=fHx1tTj0"
+  },
+  "fJ1BCxF5": {
+    "away": "Novara",
+    "away_goals": 2,
+    "date": "2015-10-23",
+    "home": "L.R. Vicenza",
+    "home_goals": 0,
+    "id": "fJ1BCxF5",
+    "source": "flashscore",
+    "source_status": "23.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/vicenza-plvm35Pu/?mid=fJ1BCxF5"
+  },
+  "fXtpRyUb": {
+    "away": "L.R. Vicenza",
+    "away_goals": 2,
+    "date": "2015-10-27",
+    "home": "Trapani",
+    "home_goals": 1,
+    "id": "fXtpRyUb",
+    "source": "flashscore",
+    "source_status": "27.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/trapani-WKvNghE4/vicenza-plvm35Pu/?mid=fXtpRyUb"
+  },
+  "fZwlYpHT": {
+    "away": "Pro Vercelli",
+    "away_goals": 0,
+    "date": "2016-01-30",
+    "home": "Latina",
+    "home_goals": 1,
+    "id": "fZwlYpHT",
+    "source": "flashscore",
+    "source_status": "30.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/pro-vercelli-KjGeTD9G/?mid=fZwlYpHT"
+  },
+  "fc8WfDm3": {
+    "away": "Modena",
+    "away_goals": 2,
+    "date": "2015-10-03",
+    "home": "Brescia",
+    "home_goals": 2,
+    "id": "fc8WfDm3",
+    "source": "flashscore",
+    "source_status": "03.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/modena-MBn63swN/?mid=fc8WfDm3"
+  },
+  "fcn1uYmG": {
+    "away": "Lanciano",
+    "away_goals": 0,
+    "date": "2015-09-26",
+    "home": "Modena",
+    "home_goals": 1,
+    "id": "fcn1uYmG",
+    "source": "flashscore",
+    "source_status": "26.09.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/modena-MBn63swN/?mid=fcn1uYmG"
+  },
+  "fgIKwFD4": {
+    "away": "Avellino",
+    "away_goals": 3,
+    "date": "2015-10-31",
+    "home": "Ternana",
+    "home_goals": 0,
+    "id": "fgIKwFD4",
+    "source": "flashscore",
+    "source_status": "31.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/ternana-zVUNUKkf/?mid=fgIKwFD4"
+  },
+  "fgfEkXTD": {
+    "away": "Cesena",
+    "away_goals": 1,
+    "date": "2015-11-21",
+    "home": "L.R. Vicenza",
+    "home_goals": 1,
+    "id": "fgfEkXTD",
+    "source": "flashscore",
+    "source_status": "21.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/vicenza-plvm35Pu/?mid=fgfEkXTD"
+  },
+  "figA75ka": {
+    "away": "Bari",
+    "away_goals": 1,
+    "date": "2015-12-08",
+    "home": "Modena",
+    "home_goals": 2,
+    "id": "figA75ka",
+    "source": "flashscore",
+    "source_status": "08.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/modena-MBn63swN/?mid=figA75ka"
+  },
+  "fkrXIgfS": {
+    "away": "Pescara",
+    "away_goals": 2,
+    "date": "2015-12-19",
+    "home": "Lanciano",
+    "home_goals": 1,
+    "id": "fkrXIgfS",
+    "source": "flashscore",
+    "source_status": "19.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/pescara-WW0i6v4C/?mid=fkrXIgfS"
+  },
   "fq7pjDw8": {
     "away": "Modena",
     "away_goals": 1,
@@ -6013,6 +8693,18 @@
     "statistics_url": "https://www.flashscore.com/match/football/modena-MBn63swN/pro-vercelli-KjGeTD9G/summary/stats/?mid=fq7pjDw8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/pro-vercelli-KjGeTD9G/?mid=fq7pjDw8"
+  },
+  "fwEyg6z6": {
+    "away": "Ternana",
+    "away_goals": 2,
+    "date": "2015-12-05",
+    "home": "Pro Vercelli",
+    "home_goals": 1,
+    "id": "fwEyg6z6",
+    "source": "flashscore",
+    "source_status": "05.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pro-vercelli-KjGeTD9G/ternana-zVUNUKkf/?mid=fwEyg6z6"
   },
   "h0jqUmwA": {
     "away": "Spezia",
@@ -6081,6 +8773,54 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/spezia-re6VD39b/?mid=h0jqUmwA"
   },
+  "h4QWl9dn": {
+    "away": "Lanciano",
+    "away_goals": 3,
+    "date": "2016-03-12",
+    "home": "Salernitana",
+    "home_goals": 1,
+    "id": "h4QWl9dn",
+    "source": "flashscore",
+    "source_status": "12.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/salernitana-Mq05g4BP/?mid=h4QWl9dn"
+  },
+  "hAi6wRzJ": {
+    "away": "Latina",
+    "away_goals": 1,
+    "date": "2015-11-28",
+    "home": "Lanciano",
+    "home_goals": 2,
+    "id": "hAi6wRzJ",
+    "source": "flashscore",
+    "source_status": "28.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/latina-CrARgwBF/?mid=hAi6wRzJ"
+  },
+  "hC2qSxWk": {
+    "away": "Pro Vercelli",
+    "away_goals": 0,
+    "date": "2015-11-14",
+    "home": "Modena",
+    "home_goals": 1,
+    "id": "hC2qSxWk",
+    "source": "flashscore",
+    "source_status": "14.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/modena-MBn63swN/pro-vercelli-KjGeTD9G/?mid=hC2qSxWk"
+  },
+  "hEVBJ4fs": {
+    "away": "Entella",
+    "away_goals": 3,
+    "date": "2016-02-20",
+    "home": "Pro Vercelli",
+    "home_goals": 2,
+    "id": "hEVBJ4fs",
+    "source": "flashscore",
+    "source_status": "20.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/pro-vercelli-KjGeTD9G/?mid=hEVBJ4fs"
+  },
   "hGv7qTxc": {
     "away": "Perugia",
     "away_goals": 1,
@@ -6147,6 +8887,54 @@
     "statistics_url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/perugia-ht2m7Kl6/summary/stats/?mid=hGv7qTxc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/perugia-ht2m7Kl6/?mid=hGv7qTxc"
+  },
+  "hI5QtdcT": {
+    "away": "Entella",
+    "away_goals": 0,
+    "date": "2015-10-24",
+    "home": "Bari",
+    "home_goals": 0,
+    "id": "hI5QtdcT",
+    "source": "flashscore",
+    "source_status": "24.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/entella-hUuJfYbb/?mid=hI5QtdcT"
+  },
+  "hOWvhQkC": {
+    "away": "Avellino",
+    "away_goals": 1,
+    "date": "2015-12-05",
+    "home": "Trapani",
+    "home_goals": 2,
+    "id": "hOWvhQkC",
+    "source": "flashscore",
+    "source_status": "05.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/trapani-WKvNghE4/?mid=hOWvhQkC"
+  },
+  "hS6SCo9l": {
+    "away": "Pescara",
+    "away_goals": 3,
+    "date": "2015-10-17",
+    "home": "Trapani",
+    "home_goals": 0,
+    "id": "hS6SCo9l",
+    "source": "flashscore",
+    "source_status": "17.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/trapani-WKvNghE4/?mid=hS6SCo9l"
+  },
+  "hYRyZVQq": {
+    "away": "Crotone",
+    "away_goals": 2,
+    "date": "2015-09-26",
+    "home": "Pro Vercelli",
+    "home_goals": 0,
+    "id": "hYRyZVQq",
+    "source": "flashscore",
+    "source_status": "26.09.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/pro-vercelli-KjGeTD9G/?mid=hYRyZVQq"
   },
   "hboym2qk": {
     "away": "Trapani",
@@ -6282,6 +9070,102 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/como-ttyLthOA/salernitana-Mq05g4BP/?mid=hfVZ73LE"
   },
+  "hhjJo9Ak": {
+    "away": "Perugia",
+    "away_goals": 0,
+    "date": "2015-10-05",
+    "home": "Trapani",
+    "home_goals": 0,
+    "id": "hhjJo9Ak",
+    "source": "flashscore",
+    "source_status": "05.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/trapani-WKvNghE4/?mid=hhjJo9Ak"
+  },
+  "hjTT0fYq": {
+    "away": "Spezia",
+    "away_goals": 1,
+    "date": "2015-12-19",
+    "home": "Brescia",
+    "home_goals": 1,
+    "id": "hjTT0fYq",
+    "source": "flashscore",
+    "source_status": "19.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/spezia-re6VD39b/?mid=hjTT0fYq"
+  },
+  "hlGVQmiD": {
+    "away": "Modena",
+    "away_goals": 1,
+    "date": "2015-11-21",
+    "home": "Trapani",
+    "home_goals": 2,
+    "id": "hlGVQmiD",
+    "source": "flashscore",
+    "source_status": "21.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/modena-MBn63swN/trapani-WKvNghE4/?mid=hlGVQmiD"
+  },
+  "hnLzOQZu": {
+    "away": "Modena",
+    "away_goals": 0,
+    "date": "2015-12-13",
+    "home": "Crotone",
+    "home_goals": 1,
+    "id": "hnLzOQZu",
+    "source": "flashscore",
+    "source_status": "13.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/modena-MBn63swN/?mid=hnLzOQZu"
+  },
+  "hrom35G3": {
+    "away": "Perugia",
+    "away_goals": 1,
+    "date": "2016-02-13",
+    "home": "Cesena",
+    "home_goals": 2,
+    "id": "hrom35G3",
+    "source": "flashscore",
+    "source_status": "13.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/perugia-ht2m7Kl6/?mid=hrom35G3"
+  },
+  "htWD2CJk": {
+    "away": "L.R. Vicenza",
+    "away_goals": 1,
+    "date": "2015-12-19",
+    "home": "Entella",
+    "home_goals": 4,
+    "id": "htWD2CJk",
+    "source": "flashscore",
+    "source_status": "19.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/vicenza-plvm35Pu/?mid=htWD2CJk"
+  },
+  "htfMCdsc": {
+    "away": "Ascoli",
+    "away_goals": 0,
+    "date": "2015-12-05",
+    "home": "Bari",
+    "home_goals": 3,
+    "id": "htfMCdsc",
+    "source": "flashscore",
+    "source_status": "05.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/bari-xIkUr2vO/?mid=htfMCdsc"
+  },
+  "hveyn7t5": {
+    "away": "Trapani",
+    "away_goals": 2,
+    "date": "2016-03-13",
+    "home": "L.R. Vicenza",
+    "home_goals": 1,
+    "id": "hveyn7t5",
+    "source": "flashscore",
+    "source_status": "13.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/trapani-WKvNghE4/vicenza-plvm35Pu/?mid=hveyn7t5"
+  },
   "hz7heQy9": {
     "away": "L.R. Vicenza",
     "away_goals": 1,
@@ -6416,6 +9300,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/latina-CrARgwBF/?mid=jB8tR7J4"
   },
+  "jDXjcHsA": {
+    "away": "Como",
+    "away_goals": 2,
+    "date": "2015-11-07",
+    "home": "Entella",
+    "home_goals": 2,
+    "id": "jDXjcHsA",
+    "source": "flashscore",
+    "source_status": "07.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/entella-hUuJfYbb/?mid=jDXjcHsA"
+  },
   "jFC5iNZs": {
     "away": "L.R. Vicenza",
     "away_goals": 1,
@@ -6482,6 +9378,66 @@
     "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/vicenza-plvm35Pu/summary/stats/?mid=jFC5iNZs",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/vicenza-plvm35Pu/?mid=jFC5iNZs"
+  },
+  "jPJEUVil": {
+    "away": "Spezia",
+    "away_goals": 0,
+    "date": "2015-11-21",
+    "home": "Novara",
+    "home_goals": 1,
+    "id": "jPJEUVil",
+    "source": "flashscore",
+    "source_status": "21.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/spezia-re6VD39b/?mid=jPJEUVil"
+  },
+  "jPuAwCIS": {
+    "away": "Cesena",
+    "away_goals": 0,
+    "date": "2015-09-26",
+    "home": "Perugia",
+    "home_goals": 0,
+    "id": "jPuAwCIS",
+    "source": "flashscore",
+    "source_status": "26.09.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/perugia-ht2m7Kl6/?mid=jPuAwCIS"
+  },
+  "jZpLLCsP": {
+    "away": "Entella",
+    "away_goals": 0,
+    "date": "2016-03-12",
+    "home": "Livorno",
+    "home_goals": 0,
+    "id": "jZpLLCsP",
+    "source": "flashscore",
+    "source_status": "12.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/livorno-0zxhbdWT/?mid=jZpLLCsP"
+  },
+  "ja4A6vNe": {
+    "away": "Avellino",
+    "away_goals": 0,
+    "date": "2016-02-20",
+    "home": "L.R. Vicenza",
+    "home_goals": 0,
+    "id": "ja4A6vNe",
+    "source": "flashscore",
+    "source_status": "20.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/vicenza-plvm35Pu/?mid=ja4A6vNe"
+  },
+  "jcDYAgEs": {
+    "away": "Bari",
+    "away_goals": 0,
+    "date": "2016-02-27",
+    "home": "Lanciano",
+    "home_goals": 1,
+    "id": "jcDYAgEs",
+    "source": "flashscore",
+    "source_status": "27.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/lanciano-Aw4xC2ks/?mid=jcDYAgEs"
   },
   "jcT7C84B": {
     "away": "Ternana",
@@ -6617,6 +9573,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/perugia-ht2m7Kl6/?mid=jeGRFcIa"
   },
+  "jml0Ogt9": {
+    "away": "Crotone",
+    "away_goals": 2,
+    "date": "2015-12-27",
+    "home": "Entella",
+    "home_goals": 1,
+    "id": "jml0Ogt9",
+    "source": "flashscore",
+    "source_status": "27.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/entella-hUuJfYbb/?mid=jml0Ogt9"
+  },
+  "joeKAGqI": {
+    "away": "Brescia",
+    "away_goals": 1,
+    "date": "2015-10-27",
+    "home": "Crotone",
+    "home_goals": 1,
+    "id": "joeKAGqI",
+    "source": "flashscore",
+    "source_status": "27.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/crotone-d8H0SxkJ/?mid=joeKAGqI"
+  },
   "l4NoO53N": {
     "away": "Ascoli",
     "away_goals": 0,
@@ -6683,6 +9663,78 @@
     "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/novara-rPRQmc5D/summary/stats/?mid=l4NoO53N",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/novara-rPRQmc5D/?mid=l4NoO53N"
+  },
+  "l6lppoBH": {
+    "away": "Pescara",
+    "away_goals": 2,
+    "date": "2016-03-20",
+    "home": "Crotone",
+    "home_goals": 4,
+    "id": "l6lppoBH",
+    "source": "flashscore",
+    "source_status": "20.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/pescara-WW0i6v4C/?mid=l6lppoBH"
+  },
+  "lAvd1qoG": {
+    "away": "Pro Vercelli",
+    "away_goals": 1,
+    "date": "2016-02-13",
+    "home": "Crotone",
+    "home_goals": 1,
+    "id": "lAvd1qoG",
+    "source": "flashscore",
+    "source_status": "13.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/pro-vercelli-KjGeTD9G/?mid=lAvd1qoG"
+  },
+  "lCTunhOE": {
+    "away": "L.R. Vicenza",
+    "away_goals": 1,
+    "date": "2016-01-19",
+    "home": "Perugia",
+    "home_goals": 0,
+    "id": "lCTunhOE",
+    "source": "flashscore",
+    "source_status": "19.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/vicenza-plvm35Pu/?mid=lCTunhOE"
+  },
+  "lEEqM44h": {
+    "away": "Trapani",
+    "away_goals": 1,
+    "date": "2015-12-14",
+    "home": "Novara",
+    "home_goals": 4,
+    "id": "lEEqM44h",
+    "source": "flashscore",
+    "source_status": "14.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/trapani-WKvNghE4/?mid=lEEqM44h"
+  },
+  "lGHOxZSA": {
+    "away": "Salernitana",
+    "away_goals": 1,
+    "date": "2015-11-06",
+    "home": "Bari",
+    "home_goals": 2,
+    "id": "lGHOxZSA",
+    "source": "flashscore",
+    "source_status": "06.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/salernitana-Mq05g4BP/?mid=lGHOxZSA"
+  },
+  "lK7zfX29": {
+    "away": "Livorno",
+    "away_goals": 0,
+    "date": "2015-10-03",
+    "home": "Cesena",
+    "home_goals": 1,
+    "id": "lK7zfX29",
+    "source": "flashscore",
+    "source_status": "03.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/livorno-0zxhbdWT/?mid=lK7zfX29"
   },
   "lQvpotE1": {
     "away": "Modena",
@@ -6751,6 +9803,42 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/novara-rPRQmc5D/?mid=lQvpotE1"
   },
+  "lWXzJ8CI": {
+    "away": "Salernitana",
+    "away_goals": 2,
+    "date": "2016-03-07",
+    "home": "Cesena",
+    "home_goals": 1,
+    "id": "lWXzJ8CI",
+    "source": "flashscore",
+    "source_status": "07.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/salernitana-Mq05g4BP/?mid=lWXzJ8CI"
+  },
+  "lfOqL918": {
+    "away": "Livorno",
+    "away_goals": 0,
+    "date": "2015-10-17",
+    "home": "Crotone",
+    "home_goals": 3,
+    "id": "lfOqL918",
+    "source": "flashscore",
+    "source_status": "17.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/livorno-0zxhbdWT/?mid=lfOqL918"
+  },
+  "llmchTpl": {
+    "away": "L.R. Vicenza",
+    "away_goals": 1,
+    "date": "2016-01-23",
+    "home": "Bari",
+    "home_goals": 2,
+    "id": "llmchTpl",
+    "source": "flashscore",
+    "source_status": "23.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/vicenza-plvm35Pu/?mid=llmchTpl"
+  },
   "lrnBBSJH": {
     "away": "Cagliari",
     "away_goals": 1,
@@ -6817,6 +9905,66 @@
     "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/cagliari-SCGVmKHb/summary/stats/?mid=lrnBBSJH",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/cagliari-SCGVmKHb/?mid=lrnBBSJH"
+  },
+  "lxDWKFPF": {
+    "away": "Livorno",
+    "away_goals": 1,
+    "date": "2015-12-18",
+    "home": "Perugia",
+    "home_goals": 4,
+    "id": "lxDWKFPF",
+    "source": "flashscore",
+    "source_status": "18.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/perugia-ht2m7Kl6/?mid=lxDWKFPF"
+  },
+  "lz8OwUVf": {
+    "away": "Perugia",
+    "away_goals": 0,
+    "date": "2016-01-16",
+    "home": "Como",
+    "home_goals": 1,
+    "id": "lz8OwUVf",
+    "source": "flashscore",
+    "source_status": "16.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/perugia-ht2m7Kl6/?mid=lz8OwUVf"
+  },
+  "n1KvDKwP": {
+    "away": "Avellino",
+    "away_goals": 4,
+    "date": "2016-03-12",
+    "home": "Ascoli",
+    "home_goals": 3,
+    "id": "n1KvDKwP",
+    "source": "flashscore",
+    "source_status": "12.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/avellino-A332L1f5/?mid=n1KvDKwP"
+  },
+  "n3VH1WYe": {
+    "away": "Ascoli",
+    "away_goals": 3,
+    "date": "2015-12-23",
+    "home": "Livorno",
+    "home_goals": 1,
+    "id": "n3VH1WYe",
+    "source": "flashscore",
+    "source_status": "23.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/livorno-0zxhbdWT/?mid=n3VH1WYe"
+  },
+  "nT2Ro4oT": {
+    "away": "Brescia",
+    "away_goals": 1,
+    "date": "2016-02-06",
+    "home": "Pro Vercelli",
+    "home_goals": 2,
+    "id": "nT2Ro4oT",
+    "source": "flashscore",
+    "source_status": "06.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/pro-vercelli-KjGeTD9G/?mid=nT2Ro4oT"
   },
   "naueudPk": {
     "away": "Perugia",
@@ -6885,6 +10033,90 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/perugia-ht2m7Kl6/?mid=naueudPk"
   },
+  "niDNS9M0": {
+    "away": "Avellino",
+    "away_goals": 2,
+    "date": "2015-11-20",
+    "home": "Pescara",
+    "home_goals": 3,
+    "id": "niDNS9M0",
+    "source": "flashscore",
+    "source_status": "20.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/pescara-WW0i6v4C/?mid=niDNS9M0"
+  },
+  "niZhrkMm": {
+    "away": "Bari",
+    "away_goals": 1,
+    "date": "2015-11-28",
+    "home": "Como",
+    "home_goals": 1,
+    "id": "niZhrkMm",
+    "source": "flashscore",
+    "source_status": "28.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/como-ttyLthOA/?mid=niZhrkMm"
+  },
+  "nk6WB5Of": {
+    "away": "Como",
+    "away_goals": 0,
+    "date": "2015-10-17",
+    "home": "Lanciano",
+    "home_goals": 1,
+    "id": "nk6WB5Of",
+    "source": "flashscore",
+    "source_status": "17.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/lanciano-Aw4xC2ks/?mid=nk6WB5Of"
+  },
+  "nkp1dQO7": {
+    "away": "Spezia",
+    "away_goals": 1,
+    "date": "2015-10-19",
+    "home": "Cesena",
+    "home_goals": 5,
+    "id": "nkp1dQO7",
+    "source": "flashscore",
+    "source_status": "19.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/spezia-re6VD39b/?mid=nkp1dQO7"
+  },
+  "nmFfGKFt": {
+    "away": "Pro Vercelli",
+    "away_goals": 0,
+    "date": "2015-10-23",
+    "home": "Pescara",
+    "home_goals": 1,
+    "id": "nmFfGKFt",
+    "source": "flashscore",
+    "source_status": "23.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/pro-vercelli-KjGeTD9G/?mid=nmFfGKFt"
+  },
+  "nmNBBBn2": {
+    "away": "Modena",
+    "away_goals": 0,
+    "date": "2015-12-23",
+    "home": "Pescara",
+    "home_goals": 1,
+    "id": "nmNBBBn2",
+    "source": "flashscore",
+    "source_status": "23.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/modena-MBn63swN/pescara-WW0i6v4C/?mid=nmNBBBn2"
+  },
+  "noWrip5I": {
+    "away": "Salernitana",
+    "away_goals": 0,
+    "date": "2015-12-06",
+    "home": "L.R. Vicenza",
+    "home_goals": 0,
+    "id": "noWrip5I",
+    "source": "flashscore",
+    "source_status": "06.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/vicenza-plvm35Pu/?mid=noWrip5I"
+  },
   "nqJASHB8": {
     "away": "Trapani",
     "away_goals": 0,
@@ -6951,6 +10183,114 @@
     "statistics_url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/trapani-WKvNghE4/summary/stats/?mid=nqJASHB8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/trapani-WKvNghE4/?mid=nqJASHB8"
+  },
+  "nuRaeeCM": {
+    "away": "Entella",
+    "away_goals": 2,
+    "date": "2015-11-15",
+    "home": "Ternana",
+    "home_goals": 1,
+    "id": "nuRaeeCM",
+    "source": "flashscore",
+    "source_status": "15.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/ternana-zVUNUKkf/?mid=nuRaeeCM"
+  },
+  "numVAzC9": {
+    "away": "Ternana",
+    "away_goals": 0,
+    "date": "2015-12-08",
+    "home": "Ascoli",
+    "home_goals": 1,
+    "id": "numVAzC9",
+    "source": "flashscore",
+    "source_status": "08.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/ternana-zVUNUKkf/?mid=numVAzC9"
+  },
+  "ny9p3qA0": {
+    "away": "Novara",
+    "away_goals": 0,
+    "date": "2016-01-31",
+    "home": "Entella",
+    "home_goals": 1,
+    "id": "ny9p3qA0",
+    "source": "flashscore",
+    "source_status": "31.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/novara-rPRQmc5D/?mid=ny9p3qA0"
+  },
+  "p21Xy807": {
+    "away": "Pro Vercelli",
+    "away_goals": 0,
+    "date": "2016-01-16",
+    "home": "Lanciano",
+    "home_goals": 1,
+    "id": "p21Xy807",
+    "source": "flashscore",
+    "source_status": "16.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/pro-vercelli-KjGeTD9G/?mid=p21Xy807"
+  },
+  "p8fO9zaO": {
+    "away": "Ternana",
+    "away_goals": 2,
+    "date": "2015-10-27",
+    "home": "Latina",
+    "home_goals": 1,
+    "id": "p8fO9zaO",
+    "source": "flashscore",
+    "source_status": "27.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/ternana-zVUNUKkf/?mid=p8fO9zaO"
+  },
+  "pAm4NDeF": {
+    "away": "Ascoli",
+    "away_goals": 0,
+    "date": "2016-01-18",
+    "home": "Entella",
+    "home_goals": 4,
+    "id": "pAm4NDeF",
+    "source": "flashscore",
+    "source_status": "18.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/entella-hUuJfYbb/?mid=pAm4NDeF"
+  },
+  "pIsu5Roi": {
+    "away": "Lanciano",
+    "away_goals": 2,
+    "date": "2016-02-06",
+    "home": "L.R. Vicenza",
+    "home_goals": 0,
+    "id": "pIsu5Roi",
+    "source": "flashscore",
+    "source_status": "06.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/vicenza-plvm35Pu/?mid=pIsu5Roi"
+  },
+  "pK4UktOd": {
+    "away": "Cagliari",
+    "away_goals": 3,
+    "date": "2015-11-15",
+    "home": "Spezia",
+    "home_goals": 0,
+    "id": "pK4UktOd",
+    "source": "flashscore",
+    "source_status": "15.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/spezia-re6VD39b/?mid=pK4UktOd"
+  },
+  "pMZdOZDH": {
+    "away": "Latina",
+    "away_goals": 0,
+    "date": "2015-10-31",
+    "home": "Brescia",
+    "home_goals": 1,
+    "id": "pMZdOZDH",
+    "source": "flashscore",
+    "source_status": "31.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/latina-CrARgwBF/?mid=pMZdOZDH"
   },
   "pUqRv5iS": {
     "away": "Cesena",
@@ -7086,6 +10426,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/vicenza-plvm35Pu/?mid=pWUUEHX5"
   },
+  "pYJEaQA4": {
+    "away": "Cagliari",
+    "away_goals": 2,
+    "date": "2016-03-19",
+    "home": "L.R. Vicenza",
+    "home_goals": 0,
+    "id": "pYJEaQA4",
+    "source": "flashscore",
+    "source_status": "19.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/vicenza-plvm35Pu/?mid=pYJEaQA4"
+  },
   "pYZxd3RQ": {
     "away": "Perugia",
     "away_goals": 2,
@@ -7153,6 +10505,90 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/perugia-ht2m7Kl6/?mid=pYZxd3RQ"
   },
+  "pbo1T1U8": {
+    "away": "Cagliari",
+    "away_goals": 0,
+    "date": "2016-02-26",
+    "home": "Cesena",
+    "home_goals": 2,
+    "id": "pbo1T1U8",
+    "source": "flashscore",
+    "source_status": "26.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/cesena-xddf1qfh/?mid=pbo1T1U8"
+  },
+  "pn1qhBXL": {
+    "away": "Bari",
+    "away_goals": 2,
+    "date": "2015-10-03",
+    "home": "Latina",
+    "home_goals": 1,
+    "id": "pn1qhBXL",
+    "source": "flashscore",
+    "source_status": "03.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/latina-CrARgwBF/?mid=pn1qhBXL"
+  },
+  "prBXzDcN": {
+    "away": "Avellino",
+    "away_goals": 1,
+    "date": "2015-11-09",
+    "home": "Crotone",
+    "home_goals": 3,
+    "id": "prBXzDcN",
+    "source": "flashscore",
+    "source_status": "09.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/crotone-d8H0SxkJ/?mid=prBXzDcN"
+  },
+  "pxAQGOp3": {
+    "away": "Pescara",
+    "away_goals": 1,
+    "date": "2016-02-20",
+    "home": "Cagliari",
+    "home_goals": 2,
+    "id": "pxAQGOp3",
+    "source": "flashscore",
+    "source_status": "20.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/pescara-WW0i6v4C/?mid=pxAQGOp3"
+  },
+  "rBCVkZZq": {
+    "away": "Lanciano",
+    "away_goals": 1,
+    "date": "2015-11-21",
+    "home": "Entella",
+    "home_goals": 1,
+    "id": "rBCVkZZq",
+    "source": "flashscore",
+    "source_status": "21.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/lanciano-Aw4xC2ks/?mid=rBCVkZZq"
+  },
+  "rD3dtr9j": {
+    "away": "Como",
+    "away_goals": 2,
+    "date": "2016-02-08",
+    "home": "Trapani",
+    "home_goals": 2,
+    "id": "rD3dtr9j",
+    "source": "flashscore",
+    "source_status": "08.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/trapani-WKvNghE4/?mid=rD3dtr9j"
+  },
+  "rHauAqg7": {
+    "away": "Trapani",
+    "away_goals": 1,
+    "date": "2015-10-24",
+    "home": "Cagliari",
+    "home_goals": 4,
+    "id": "rHauAqg7",
+    "source": "flashscore",
+    "source_status": "24.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/trapani-WKvNghE4/?mid=rHauAqg7"
+  },
   "rRMkNPIT": {
     "away": "Entella",
     "away_goals": 1,
@@ -7219,6 +10655,54 @@
     "statistics_url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/vicenza-plvm35Pu/summary/stats/?mid=rRMkNPIT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/vicenza-plvm35Pu/?mid=rRMkNPIT"
+  },
+  "rT51n0Ti": {
+    "away": "Pro Vercelli",
+    "away_goals": 0,
+    "date": "2015-10-03",
+    "home": "Entella",
+    "home_goals": 1,
+    "id": "rT51n0Ti",
+    "source": "flashscore",
+    "source_status": "03.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/pro-vercelli-KjGeTD9G/?mid=rT51n0Ti"
+  },
+  "rVIchl2o": {
+    "away": "Salernitana",
+    "away_goals": 1,
+    "date": "2016-02-01",
+    "home": "Spezia",
+    "home_goals": 3,
+    "id": "rVIchl2o",
+    "source": "flashscore",
+    "source_status": "01.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/spezia-re6VD39b/?mid=rVIchl2o"
+  },
+  "rVdSx92b": {
+    "away": "Cagliari",
+    "away_goals": 2,
+    "date": "2016-01-29",
+    "home": "Avellino",
+    "home_goals": 1,
+    "id": "rVdSx92b",
+    "source": "flashscore",
+    "source_status": "29.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/cagliari-SCGVmKHb/?mid=rVdSx92b"
+  },
+  "rcFXHXjo": {
+    "away": "Modena",
+    "away_goals": 1,
+    "date": "2015-10-31",
+    "home": "Como",
+    "home_goals": 1,
+    "id": "rcFXHXjo",
+    "source": "flashscore",
+    "source_status": "31.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/modena-MBn63swN/?mid=rcFXHXjo"
   },
   "rkg0axYI": {
     "away": "Ternana",
@@ -7421,6 +10905,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/como-ttyLthOA/?mid=rocGM5Vq"
   },
+  "rwTaz1O9": {
+    "away": "Latina",
+    "away_goals": 1,
+    "date": "2015-11-15",
+    "home": "Avellino",
+    "home_goals": 3,
+    "id": "rwTaz1O9",
+    "source": "flashscore",
+    "source_status": "15.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/latina-CrARgwBF/?mid=rwTaz1O9"
+  },
   "t0DNc4uH": {
     "away": "Novara",
     "away_goals": 0,
@@ -7487,6 +10983,102 @@
     "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/novara-rPRQmc5D/summary/stats/?mid=t0DNc4uH",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/novara-rPRQmc5D/?mid=t0DNc4uH"
+  },
+  "t2Q3fFRS": {
+    "away": "Ascoli",
+    "away_goals": 0,
+    "date": "2015-11-23",
+    "home": "Cagliari",
+    "home_goals": 3,
+    "id": "t2Q3fFRS",
+    "source": "flashscore",
+    "source_status": "23.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/cagliari-SCGVmKHb/?mid=t2Q3fFRS"
+  },
+  "t43ZE2FF": {
+    "away": "Brescia",
+    "away_goals": 0,
+    "date": "2016-02-20",
+    "home": "Modena",
+    "home_goals": 1,
+    "id": "t43ZE2FF",
+    "source": "flashscore",
+    "source_status": "20.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/modena-MBn63swN/?mid=t43ZE2FF"
+  },
+  "t6USKUs6": {
+    "away": "Pro Vercelli",
+    "away_goals": 1,
+    "date": "2016-03-01",
+    "home": "L.R. Vicenza",
+    "home_goals": 1,
+    "id": "t6USKUs6",
+    "source": "flashscore",
+    "source_status": "01.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pro-vercelli-KjGeTD9G/vicenza-plvm35Pu/?mid=t6USKUs6"
+  },
+  "t8iI5qKB": {
+    "away": "L.R. Vicenza",
+    "away_goals": 0,
+    "date": "2015-12-09",
+    "home": "Spezia",
+    "home_goals": 1,
+    "id": "t8iI5qKB",
+    "source": "flashscore",
+    "source_status": "09.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/spezia-re6VD39b/vicenza-plvm35Pu/?mid=t8iI5qKB"
+  },
+  "tA4Guj1r": {
+    "away": "Salernitana",
+    "away_goals": 0,
+    "date": "2016-01-16",
+    "home": "Avellino",
+    "home_goals": 1,
+    "id": "tA4Guj1r",
+    "source": "flashscore",
+    "source_status": "16.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/salernitana-Mq05g4BP/?mid=tA4Guj1r"
+  },
+  "tECRRTy7": {
+    "away": "Como",
+    "away_goals": 0,
+    "date": "2015-11-21",
+    "home": "Pro Vercelli",
+    "home_goals": 2,
+    "id": "tECRRTy7",
+    "source": "flashscore",
+    "source_status": "21.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/como-ttyLthOA/pro-vercelli-KjGeTD9G/?mid=tECRRTy7"
+  },
+  "tEWD7jX8": {
+    "away": "Brescia",
+    "away_goals": 3,
+    "date": "2015-10-11",
+    "home": "Como",
+    "home_goals": 1,
+    "id": "tEWD7jX8",
+    "source": "flashscore",
+    "source_status": "11.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/como-ttyLthOA/?mid=tEWD7jX8"
+  },
+  "tInFnkeq": {
+    "away": "Novara",
+    "away_goals": 0,
+    "date": "2015-10-03",
+    "home": "Ternana",
+    "home_goals": 2,
+    "id": "tInFnkeq",
+    "source": "flashscore",
+    "source_status": "03.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/ternana-zVUNUKkf/?mid=tInFnkeq"
   },
   "tKRV8q68": {
     "away": "Cagliari",
@@ -7555,6 +11147,90 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/pro-vercelli-KjGeTD9G/?mid=tKRV8q68"
   },
+  "tQdEWRtI": {
+    "away": "Crotone",
+    "away_goals": 0,
+    "date": "2016-03-11",
+    "home": "Brescia",
+    "home_goals": 3,
+    "id": "tQdEWRtI",
+    "source": "flashscore",
+    "source_status": "11.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/crotone-d8H0SxkJ/?mid=tQdEWRtI"
+  },
+  "tf4SegYd": {
+    "away": "L.R. Vicenza",
+    "away_goals": 4,
+    "date": "2015-10-03",
+    "home": "Avellino",
+    "home_goals": 1,
+    "id": "tf4SegYd",
+    "source": "flashscore",
+    "source_status": "03.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/vicenza-plvm35Pu/?mid=tf4SegYd"
+  },
+  "th3ODRgr": {
+    "away": "Bari",
+    "away_goals": 0,
+    "date": "2015-10-17",
+    "home": "Ternana",
+    "home_goals": 3,
+    "id": "th3ODRgr",
+    "source": "flashscore",
+    "source_status": "17.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/ternana-zVUNUKkf/?mid=th3ODRgr"
+  },
+  "v5M8YvgM": {
+    "away": "Bari",
+    "away_goals": 2,
+    "date": "2015-11-15",
+    "home": "Cesena",
+    "home_goals": 0,
+    "id": "v5M8YvgM",
+    "source": "flashscore",
+    "source_status": "15.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/cesena-xddf1qfh/?mid=v5M8YvgM"
+  },
+  "vB5x55ul": {
+    "away": "Entella",
+    "away_goals": 0,
+    "date": "2016-01-23",
+    "home": "Cesena",
+    "home_goals": 2,
+    "id": "vB5x55ul",
+    "source": "flashscore",
+    "source_status": "23.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/entella-hUuJfYbb/?mid=vB5x55ul"
+  },
+  "vPtgbnfe": {
+    "away": "Crotone",
+    "away_goals": 0,
+    "date": "2015-10-10",
+    "home": "L.R. Vicenza",
+    "home_goals": 0,
+    "id": "vPtgbnfe",
+    "source": "flashscore",
+    "source_status": "10.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/vicenza-plvm35Pu/?mid=vPtgbnfe"
+  },
+  "vVXNG2v0": {
+    "away": "Modena",
+    "away_goals": 1,
+    "date": "2016-03-01",
+    "home": "Ascoli",
+    "home_goals": 2,
+    "id": "vVXNG2v0",
+    "source": "flashscore",
+    "source_status": "01.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/modena-MBn63swN/?mid=vVXNG2v0"
+  },
   "vXdqauTB": {
     "away": "Novara",
     "away_goals": 2,
@@ -7622,6 +11298,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/pescara-WW0i6v4C/?mid=vXdqauTB"
   },
+  "vcC6jSWc": {
+    "away": "Crotone",
+    "away_goals": 3,
+    "date": "2016-02-05",
+    "home": "Bari",
+    "home_goals": 2,
+    "id": "vcC6jSWc",
+    "source": "flashscore",
+    "source_status": "05.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/crotone-d8H0SxkJ/?mid=vcC6jSWc"
+  },
   "vi50g46L": {
     "away": "Pro Vercelli",
     "away_goals": 2,
@@ -7688,6 +11376,54 @@
     "statistics_url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/pro-vercelli-KjGeTD9G/summary/stats/?mid=vi50g46L",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/pro-vercelli-KjGeTD9G/?mid=vi50g46L"
+  },
+  "vkQqX9ed": {
+    "away": "Pescara",
+    "away_goals": 2,
+    "date": "2015-09-26",
+    "home": "L.R. Vicenza",
+    "home_goals": 2,
+    "id": "vkQqX9ed",
+    "source": "flashscore",
+    "source_status": "26.09.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/vicenza-plvm35Pu/?mid=vkQqX9ed"
+  },
+  "vuJzf1wj": {
+    "away": "Livorno",
+    "away_goals": 0,
+    "date": "2016-02-14",
+    "home": "Spezia",
+    "home_goals": 3,
+    "id": "vuJzf1wj",
+    "source": "flashscore",
+    "source_status": "14.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/spezia-re6VD39b/?mid=vuJzf1wj"
+  },
+  "vw6vlD4d": {
+    "away": "Entella",
+    "away_goals": 1,
+    "date": "2015-11-28",
+    "home": "Modena",
+    "home_goals": 0,
+    "id": "vw6vlD4d",
+    "source": "flashscore",
+    "source_status": "28.11.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/modena-MBn63swN/?mid=vw6vlD4d"
+  },
+  "vwS93h4q": {
+    "away": "Novara",
+    "away_goals": 3,
+    "date": "2015-12-19",
+    "home": "Ascoli",
+    "home_goals": 1,
+    "id": "vwS93h4q",
+    "source": "flashscore",
+    "source_status": "19.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/novara-rPRQmc5D/?mid=vwS93h4q"
   },
   "x8WUcPdE": {
     "away": "Livorno",
@@ -7823,6 +11559,42 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/trapani-WKvNghE4/?mid=xWEHlLJ0"
   },
+  "xdWlQeq5": {
+    "away": "Salernitana",
+    "away_goals": 2,
+    "date": "2015-10-27",
+    "home": "Lanciano",
+    "home_goals": 2,
+    "id": "xdWlQeq5",
+    "source": "flashscore",
+    "source_status": "27.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/salernitana-Mq05g4BP/?mid=xdWlQeq5"
+  },
+  "xdlJaBhE": {
+    "away": "Livorno",
+    "away_goals": 1,
+    "date": "2016-01-16",
+    "home": "Pescara",
+    "home_goals": 2,
+    "id": "xdlJaBhE",
+    "source": "flashscore",
+    "source_status": "16.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/pescara-WW0i6v4C/?mid=xdlJaBhE"
+  },
+  "xhjNU5BU": {
+    "away": "Cesena",
+    "away_goals": 3,
+    "date": "2016-03-12",
+    "home": "Como",
+    "home_goals": 1,
+    "id": "xhjNU5BU",
+    "source": "flashscore",
+    "source_status": "12.03.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/como-ttyLthOA/?mid=xhjNU5BU"
+  },
   "xn3u40Jm": {
     "away": "Lanciano",
     "away_goals": 2,
@@ -7889,6 +11661,90 @@
     "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/latina-CrARgwBF/summary/stats/?mid=xn3u40Jm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/latina-CrARgwBF/?mid=xn3u40Jm"
+  },
+  "xriGBdUB": {
+    "away": "Como",
+    "away_goals": 1,
+    "date": "2015-10-27",
+    "home": "Cesena",
+    "home_goals": 3,
+    "id": "xriGBdUB",
+    "source": "flashscore",
+    "source_status": "27.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/como-ttyLthOA/?mid=xriGBdUB"
+  },
+  "xtQM5U1L": {
+    "away": "Latina",
+    "away_goals": 2,
+    "date": "2015-10-11",
+    "home": "Modena",
+    "home_goals": 0,
+    "id": "xtQM5U1L",
+    "source": "flashscore",
+    "source_status": "11.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/modena-MBn63swN/?mid=xtQM5U1L"
+  },
+  "z3GgzeP2": {
+    "away": "Perugia",
+    "away_goals": 1,
+    "date": "2015-12-23",
+    "home": "Pro Vercelli",
+    "home_goals": 0,
+    "id": "z3GgzeP2",
+    "source": "flashscore",
+    "source_status": "23.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/pro-vercelli-KjGeTD9G/?mid=z3GgzeP2"
+  },
+  "z5gKvVXo": {
+    "away": "Brescia",
+    "away_goals": 0,
+    "date": "2016-01-22",
+    "home": "Salernitana",
+    "home_goals": 3,
+    "id": "z5gKvVXo",
+    "source": "flashscore",
+    "source_status": "22.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/salernitana-Mq05g4BP/?mid=z5gKvVXo"
+  },
+  "zBQeI7oR": {
+    "away": "L.R. Vicenza",
+    "away_goals": 1,
+    "date": "2015-10-17",
+    "home": "Pro Vercelli",
+    "home_goals": 2,
+    "id": "zBQeI7oR",
+    "source": "flashscore",
+    "source_status": "17.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/pro-vercelli-KjGeTD9G/vicenza-plvm35Pu/?mid=zBQeI7oR"
+  },
+  "zBnRXnoE": {
+    "away": "Modena",
+    "away_goals": 0,
+    "date": "2015-10-24",
+    "home": "Livorno",
+    "home_goals": 2,
+    "id": "zBnRXnoE",
+    "source": "flashscore",
+    "source_status": "24.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/modena-MBn63swN/?mid=zBnRXnoE"
+  },
+  "zHuOpTPe": {
+    "away": "Spezia",
+    "away_goals": 0,
+    "date": "2015-10-03",
+    "home": "Lanciano",
+    "home_goals": 0,
+    "id": "zHuOpTPe",
+    "source": "flashscore",
+    "source_status": "03.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/spezia-re6VD39b/?mid=zHuOpTPe"
   },
   "zLHo2JW2": {
     "away": "Bari",
@@ -7957,6 +11813,42 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/salernitana-Mq05g4BP/?mid=zLHo2JW2"
   },
+  "zR2wEMUL": {
+    "away": "Ternana",
+    "away_goals": 2,
+    "date": "2016-02-20",
+    "home": "Novara",
+    "home_goals": 1,
+    "id": "zR2wEMUL",
+    "source": "flashscore",
+    "source_status": "20.02.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/ternana-zVUNUKkf/?mid=zR2wEMUL"
+  },
+  "zTRmpWhR": {
+    "away": "Livorno",
+    "away_goals": 1,
+    "date": "2015-12-27",
+    "home": "Lanciano",
+    "home_goals": 2,
+    "id": "zTRmpWhR",
+    "source": "flashscore",
+    "source_status": "27.12.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/livorno-0zxhbdWT/?mid=zTRmpWhR"
+  },
+  "zi2Juyqh": {
+    "away": "Crotone",
+    "away_goals": 1,
+    "date": "2015-10-31",
+    "home": "Pescara",
+    "home_goals": 4,
+    "id": "zi2Juyqh",
+    "source": "flashscore",
+    "source_status": "31.10.2015",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/pescara-WW0i6v4C/?mid=zi2Juyqh"
+  },
   "zm0vxkrq": {
     "away": "Salernitana",
     "away_goals": 4,
@@ -8023,5 +11915,17 @@
     "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/salernitana-Mq05g4BP/summary/stats/?mid=zm0vxkrq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/salernitana-Mq05g4BP/?mid=zm0vxkrq"
+  },
+  "zs7MbV7K": {
+    "away": "Bari",
+    "away_goals": 0,
+    "date": "2016-01-15",
+    "home": "Spezia",
+    "home_goals": 0,
+    "id": "zs7MbV7K",
+    "source": "flashscore",
+    "source_status": "15.01.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/spezia-re6VD39b/?mid=zs7MbV7K"
   }
 }
