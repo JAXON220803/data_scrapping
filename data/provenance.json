@@ -52440,6 +52440,46 @@
     "value": 3
   },
   {
+    "away": "Latina",
+    "date": "15/11/15",
+    "field": "AS",
+    "fixture_id": "rwTaz1O9",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 13
+  },
+  {
+    "away": "Latina",
+    "date": "15/11/15",
+    "field": "AST",
+    "fixture_id": "rwTaz1O9",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 4
+  },
+  {
+    "away": "Latina",
+    "date": "15/11/15",
+    "field": "HS",
+    "fixture_id": "rwTaz1O9",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 19
+  },
+  {
+    "away": "Latina",
+    "date": "15/11/15",
+    "field": "HST",
+    "fixture_id": "rwTaz1O9",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 10
+  },
+  {
     "away": "Trapani",
     "date": "15/11/15",
     "field": "AS",
@@ -52478,6 +52518,46 @@
     "source": "flashscore",
     "target": "Italy/I2/2015-2016",
     "value": 4
+  },
+  {
+    "away": "Bari",
+    "date": "15/11/15",
+    "field": "AS",
+    "fixture_id": "v5M8YvgM",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 20
+  },
+  {
+    "away": "Bari",
+    "date": "15/11/15",
+    "field": "AST",
+    "fixture_id": "v5M8YvgM",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 11
+  },
+  {
+    "away": "Bari",
+    "date": "15/11/15",
+    "field": "HS",
+    "fixture_id": "v5M8YvgM",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 33
+  },
+  {
+    "away": "Bari",
+    "date": "15/11/15",
+    "field": "HST",
+    "fixture_id": "v5M8YvgM",
+    "home": "Cesena",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 17
   },
   {
     "away": "Pescara",
@@ -52558,6 +52638,126 @@
     "source": "flashscore",
     "target": "Italy/I2/2015-2016",
     "value": 4
+  },
+  {
+    "away": "Cagliari",
+    "date": "15/11/15",
+    "field": "AS",
+    "fixture_id": "pK4UktOd",
+    "home": "Spezia",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 8
+  },
+  {
+    "away": "Cagliari",
+    "date": "15/11/15",
+    "field": "AST",
+    "fixture_id": "pK4UktOd",
+    "home": "Spezia",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 5
+  },
+  {
+    "away": "Cagliari",
+    "date": "15/11/15",
+    "field": "HS",
+    "fixture_id": "pK4UktOd",
+    "home": "Spezia",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 8
+  },
+  {
+    "away": "Cagliari",
+    "date": "15/11/15",
+    "field": "HST",
+    "fixture_id": "pK4UktOd",
+    "home": "Spezia",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 4
+  },
+  {
+    "away": "Avellino",
+    "date": "20/11/15",
+    "field": "AS",
+    "fixture_id": "niDNS9M0",
+    "home": "Pescara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 7
+  },
+  {
+    "away": "Avellino",
+    "date": "20/11/15",
+    "field": "AST",
+    "fixture_id": "niDNS9M0",
+    "home": "Pescara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 4
+  },
+  {
+    "away": "Avellino",
+    "date": "20/11/15",
+    "field": "HS",
+    "fixture_id": "niDNS9M0",
+    "home": "Pescara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 12
+  },
+  {
+    "away": "Avellino",
+    "date": "20/11/15",
+    "field": "HST",
+    "fixture_id": "niDNS9M0",
+    "home": "Pescara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 5
+  },
+  {
+    "away": "Brescia",
+    "date": "21/11/15",
+    "field": "AS",
+    "fixture_id": "80EJTk7f",
+    "home": "Perugia",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 4
+  },
+  {
+    "away": "Brescia",
+    "date": "21/11/15",
+    "field": "AST",
+    "fixture_id": "80EJTk7f",
+    "home": "Perugia",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 4
+  },
+  {
+    "away": "Brescia",
+    "date": "21/11/15",
+    "field": "HS",
+    "fixture_id": "80EJTk7f",
+    "home": "Perugia",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 12
+  },
+  {
+    "away": "Brescia",
+    "date": "21/11/15",
+    "field": "HST",
+    "fixture_id": "80EJTk7f",
+    "home": "Perugia",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 7
   },
   {
     "away": "Crotone",
