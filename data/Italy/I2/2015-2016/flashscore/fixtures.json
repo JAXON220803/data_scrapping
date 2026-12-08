@@ -4699,8 +4699,63 @@
     "home": "Livorno",
     "home_goals": 0,
     "id": "CS358ozg",
+    "shots": {
+      "AS": 4,
+      "AST": 2,
+      "HS": 19,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "09.12.2015",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "19",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "19",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "26",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "28",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/salernitana-Mq05g4BP/summary/stats/?mid=CS358ozg",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/salernitana-Mq05g4BP/?mid=CS358ozg"
   },
@@ -6772,8 +6827,63 @@
     "home": "Lanciano",
     "home_goals": 1,
     "id": "KbjM43ZH",
+    "shots": {
+      "AS": 11,
+      "AST": 5,
+      "HS": 6,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "09.12.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/lanciano-Aw4xC2ks/summary/stats/?mid=KbjM43ZH",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/lanciano-Aw4xC2ks/?mid=KbjM43ZH"
   },
@@ -11243,8 +11353,63 @@
     "home": "Como",
     "home_goals": 0,
     "id": "bPa19RKn",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 9,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "09.12.2015",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/como-ttyLthOA/crotone-d8H0SxkJ/summary/stats/?mid=bPa19RKn",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/como-ttyLthOA/crotone-d8H0SxkJ/?mid=bPa19RKn"
   },
@@ -13055,8 +13220,63 @@
     "home": "Modena",
     "home_goals": 2,
     "id": "figA75ka",
+    "shots": {
+      "AS": 13,
+      "AST": 7,
+      "HS": 14,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "08.12.2015",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/modena-MBn63swN/summary/stats/?mid=figA75ka",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/modena-MBn63swN/?mid=figA75ka"
   },
@@ -15968,8 +16188,63 @@
     "home": "Ascoli",
     "home_goals": 1,
     "id": "numVAzC9",
+    "shots": {
+      "AS": 7,
+      "AST": 0,
+      "HS": 9,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "08.12.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "31",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/ternana-zVUNUKkf/summary/stats/?mid=numVAzC9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/ternana-zVUNUKkf/?mid=numVAzC9"
   },
@@ -17397,8 +17672,63 @@
     "home": "Spezia",
     "home_goals": 1,
     "id": "t8iI5qKB",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 13,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "09.12.2015",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "31",
+        "home": "20",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/spezia-re6VD39b/vicenza-plvm35Pu/summary/stats/?mid=t8iI5qKB",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/spezia-re6VD39b/vicenza-plvm35Pu/?mid=t8iI5qKB"
   },
