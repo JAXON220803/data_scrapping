@@ -51760,6 +51760,86 @@
     "value": 2
   },
   {
+    "away": "Latina",
+    "date": "31/10/15",
+    "field": "AS",
+    "fixture_id": "pMZdOZDH",
+    "home": "Brescia",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 9
+  },
+  {
+    "away": "Latina",
+    "date": "31/10/15",
+    "field": "AST",
+    "fixture_id": "pMZdOZDH",
+    "home": "Brescia",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 3
+  },
+  {
+    "away": "Latina",
+    "date": "31/10/15",
+    "field": "HS",
+    "fixture_id": "pMZdOZDH",
+    "home": "Brescia",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 14
+  },
+  {
+    "away": "Latina",
+    "date": "31/10/15",
+    "field": "HST",
+    "fixture_id": "pMZdOZDH",
+    "home": "Brescia",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 8
+  },
+  {
+    "away": "Modena",
+    "date": "31/10/15",
+    "field": "AS",
+    "fixture_id": "rcFXHXjo",
+    "home": "Como",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 11
+  },
+  {
+    "away": "Modena",
+    "date": "31/10/15",
+    "field": "AST",
+    "fixture_id": "rcFXHXjo",
+    "home": "Como",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 5
+  },
+  {
+    "away": "Modena",
+    "date": "31/10/15",
+    "field": "HS",
+    "fixture_id": "rcFXHXjo",
+    "home": "Como",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 12
+  },
+  {
+    "away": "Modena",
+    "date": "31/10/15",
+    "field": "HST",
+    "fixture_id": "rcFXHXjo",
+    "home": "Como",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 10
+  },
+  {
     "away": "Trapani",
     "date": "31/10/15",
     "field": "AS",
@@ -51798,6 +51878,46 @@
     "source": "flashscore",
     "target": "Italy/I2/2015-2016",
     "value": 5
+  },
+  {
+    "away": "Crotone",
+    "date": "31/10/15",
+    "field": "AS",
+    "fixture_id": "zi2Juyqh",
+    "home": "Pescara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 11
+  },
+  {
+    "away": "Crotone",
+    "date": "31/10/15",
+    "field": "AST",
+    "fixture_id": "zi2Juyqh",
+    "home": "Pescara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 7
+  },
+  {
+    "away": "Crotone",
+    "date": "31/10/15",
+    "field": "HS",
+    "fixture_id": "zi2Juyqh",
+    "home": "Pescara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 13
+  },
+  {
+    "away": "Crotone",
+    "date": "31/10/15",
+    "field": "HST",
+    "fixture_id": "zi2Juyqh",
+    "home": "Pescara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 8
   },
   {
     "away": "Perugia",
@@ -51878,6 +51998,46 @@
     "source": "flashscore",
     "target": "Italy/I2/2015-2016",
     "value": 7
+  },
+  {
+    "away": "Pescara",
+    "date": "03/11/15",
+    "field": "AS",
+    "fixture_id": "OYPYTwpt",
+    "home": "Novara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 9
+  },
+  {
+    "away": "Pescara",
+    "date": "03/11/15",
+    "field": "AST",
+    "fixture_id": "OYPYTwpt",
+    "home": "Novara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 4
+  },
+  {
+    "away": "Pescara",
+    "date": "03/11/15",
+    "field": "HS",
+    "fixture_id": "OYPYTwpt",
+    "home": "Novara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 8
+  },
+  {
+    "away": "Pescara",
+    "date": "03/11/15",
+    "field": "HST",
+    "fixture_id": "OYPYTwpt",
+    "home": "Novara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 5
   },
   {
     "away": "Crotone",
