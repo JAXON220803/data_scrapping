@@ -1,17 +1,17 @@
 # Collection progress: in_progress
 
-**Missing matches filled: 8.45% — 2,542 / 30,073**
+**Missing matches filled: 8.47% — 2,546 / 30,073**
 
 A match counts as filled only when all four shot values are present. The denominator is the originally incomplete reference matches, without counting provider duplicates.
 
-Updated: 2026-12-09T03:42:41.843894+00:00
+Updated: 2026-12-09T03:48:55.322443+00:00
 
 - Whole league-seasons selected: 115
 - Provider season tasks completed: 20/230
 - Provider match records downloaded: 7064
-- Provider records with all four shot values: 3207
-- Previously empty reference cells recovered: 10172
-- Reference matches still missing shot values: 27531
+- Provider records with all four shot values: 3213
+- Previously empty reference cells recovered: 10188
+- Reference matches still missing shot values: 27527
 
 | Season | Sofa fixtures / checked / with shots | Flash fixtures / checked / with shots | Remaining gaps | Filled % |
 |---|---:|---:|---:|---:|
@@ -71,7 +71,7 @@ Updated: 2026-12-09T03:42:41.843894+00:00
 | Italy/I2/2012-2013 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
 | Italy/I2/2013-2014 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
 | Italy/I2/2014-2015 | 0 / 0 / 0 | 426 / 5 / 5 | 458 | 0.87% |
-| Italy/I2/2015-2016 | 0 / 0 / 0 | 427 / 328 / 328 | 227 | 50.87% |
+| Italy/I2/2015-2016 | 0 / 0 / 0 | 427 / 334 / 334 | 223 | 51.73% |
 | Italy/I2/2016-2017 | 0 / 0 / 0 | 425 / 425 / 425 | 119 | 74.24% |
 | Italy/I2/2018-2019 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
 | Italy/I2/2020-2021 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
