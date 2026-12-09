@@ -9025,8 +9025,63 @@
     "home": "Latina",
     "home_goals": 1,
     "id": "MNx4aNFS",
+    "shots": {
+      "AS": 12,
+      "AST": 7,
+      "HS": 13,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "13.02.2016",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "9",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/latina-CrARgwBF/summary/stats/?mid=MNx4aNFS",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/latina-CrARgwBF/?mid=MNx4aNFS"
   },
@@ -11454,8 +11509,63 @@
     "home": "Lanciano",
     "home_goals": 2,
     "id": "S0w0030M",
+    "shots": {
+      "AS": 11,
+      "AST": 6,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "13.02.2016",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/modena-MBn63swN/summary/stats/?mid=S0w0030M",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/modena-MBn63swN/?mid=S0w0030M"
   },
@@ -12801,8 +12911,63 @@
     "home": "Como",
     "home_goals": 1,
     "id": "WYqi2PV9",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 8,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "13.02.2016",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/como-ttyLthOA/novara-rPRQmc5D/summary/stats/?mid=WYqi2PV9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/como-ttyLthOA/novara-rPRQmc5D/?mid=WYqi2PV9"
   },
@@ -13428,8 +13593,63 @@
     "home": "Entella",
     "home_goals": 4,
     "id": "YTluPQWJ",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 15,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "13.02.2016",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/trapani-WKvNghE4/summary/stats/?mid=YTluPQWJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/trapani-WKvNghE4/?mid=YTluPQWJ"
   },
@@ -14146,8 +14366,63 @@
     "home": "Avellino",
     "home_goals": 1,
     "id": "bLoq4o1c",
+    "shots": {
+      "AS": 4,
+      "AST": 1,
+      "HS": 13,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "13.02.2016",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/bari-xIkUr2vO/summary/stats/?mid=bLoq4o1c",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/bari-xIkUr2vO/?mid=bLoq4o1c"
   },
@@ -17805,8 +18080,63 @@
     "home": "Cesena",
     "home_goals": 2,
     "id": "hrom35G3",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 12,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "13.02.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/perugia-ht2m7Kl6/summary/stats/?mid=hrom35G3",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/perugia-ht2m7Kl6/?mid=hrom35G3"
   },
