@@ -621,8 +621,63 @@
     "home": "Cesena",
     "home_goals": 1,
     "id": "0jmoQA1e",
+    "shots": {
+      "AS": 16,
+      "AST": 11,
+      "HS": 26,
+      "HST": 13
+    },
     "source": "flashscore",
     "source_status": "27.12.2015",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "26",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "26",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "13",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "24",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/cesena-xddf1qfh/summary/stats/?mid=0jmoQA1e",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/cesena-xddf1qfh/?mid=0jmoQA1e"
   },
@@ -2191,8 +2246,63 @@
     "home": "Brescia",
     "home_goals": 0,
     "id": "4OgxSWWr",
+    "shots": {
+      "AS": 17,
+      "AST": 12,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "27.12.2015",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "17",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "17",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/ternana-zVUNUKkf/summary/stats/?mid=4OgxSWWr",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/ternana-zVUNUKkf/?mid=4OgxSWWr"
   },
@@ -3830,8 +3940,63 @@
     "home": "Latina",
     "home_goals": 0,
     "id": "8GjgOlW7",
+    "shots": {
+      "AS": 13,
+      "AST": 8,
+      "HS": 11,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "27.12.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/pescara-WW0i6v4C/summary/stats/?mid=8GjgOlW7",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/pescara-WW0i6v4C/?mid=8GjgOlW7"
   },
@@ -6015,8 +6180,63 @@
     "home": "Salernitana",
     "home_goals": 0,
     "id": "EgFcZEv9",
+    "shots": {
+      "AS": 14,
+      "AST": 5,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "24.12.2015",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "9",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "16",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/salernitana-Mq05g4BP/summary/stats/?mid=EgFcZEv9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/salernitana-Mq05g4BP/?mid=EgFcZEv9"
   },
@@ -17570,8 +17790,63 @@
     "home": "Pescara",
     "home_goals": 1,
     "id": "nmNBBBn2",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "23.12.2015",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "25",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "37",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/modena-MBn63swN/pescara-WW0i6v4C/summary/stats/?mid=nmNBBBn2",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/pescara-WW0i6v4C/?mid=nmNBBBn2"
   },
@@ -20703,8 +20978,63 @@
     "home": "Pro Vercelli",
     "home_goals": 0,
     "id": "z3GgzeP2",
+    "shots": {
+      "AS": 4,
+      "AST": 2,
+      "HS": 13,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "23.12.2015",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/pro-vercelli-KjGeTD9G/summary/stats/?mid=z3GgzeP2",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/pro-vercelli-KjGeTD9G/?mid=z3GgzeP2"
   },
