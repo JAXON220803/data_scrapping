@@ -7185,8 +7185,63 @@
     "home": "Ternana",
     "home_goals": 1,
     "id": "I5dRckNQ",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 11,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "16.01.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "34",
+        "home": "35",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ternana-zVUNUKkf/trapani-WKvNghE4/summary/stats/?mid=I5dRckNQ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ternana-zVUNUKkf/trapani-WKvNghE4/?mid=I5dRckNQ"
   },
@@ -7647,8 +7702,63 @@
     "home": "L.R. Vicenza",
     "home_goals": 2,
     "id": "KErgg9Vs",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "16.01.2016",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/modena-MBn63swN/vicenza-plvm35Pu/summary/stats/?mid=KErgg9Vs",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/vicenza-plvm35Pu/?mid=KErgg9Vs"
   },
@@ -9174,8 +9284,63 @@
     "home": "Latina",
     "home_goals": 1,
     "id": "Oh0yySFD",
+    "shots": {
+      "AS": 10,
+      "AST": 2,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "16.01.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "27",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/novara-rPRQmc5D/summary/stats/?mid=Oh0yySFD",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/novara-rPRQmc5D/?mid=Oh0yySFD"
   },
@@ -17615,8 +17780,63 @@
     "home": "Como",
     "home_goals": 1,
     "id": "lz8OwUVf",
+    "shots": {
+      "AS": 10,
+      "AST": 7,
+      "HS": 10,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "16.01.2016",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "20",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/como-ttyLthOA/perugia-ht2m7Kl6/summary/stats/?mid=lz8OwUVf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/como-ttyLthOA/perugia-ht2m7Kl6/?mid=lz8OwUVf"
   },
@@ -21667,8 +21887,63 @@
     "home": "Lanciano",
     "home_goals": 2,
     "id": "zTRmpWhR",
+    "shots": {
+      "AS": 12,
+      "AST": 5,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "27.12.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "36",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/livorno-0zxhbdWT/summary/stats/?mid=zTRmpWhR",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/livorno-0zxhbdWT/?mid=zTRmpWhR"
   },
@@ -21813,8 +22088,63 @@
     "home": "Spezia",
     "home_goals": 0,
     "id": "zs7MbV7K",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 13,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "15.01.2016",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "15",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/spezia-re6VD39b/summary/stats/?mid=zs7MbV7K",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/spezia-re6VD39b/?mid=zs7MbV7K"
   }
