@@ -286,8 +286,63 @@
     "home": "Cesena",
     "home_goals": 4,
     "id": "0GWyaY2d",
+    "shots": {
+      "AS": 13,
+      "AST": 7,
+      "HS": 29,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "19.12.2015",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "29",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "29",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "20",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/ternana-zVUNUKkf/summary/stats/?mid=0GWyaY2d",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/ternana-zVUNUKkf/?mid=0GWyaY2d"
   },
@@ -1028,8 +1083,63 @@
     "home": "Como",
     "home_goals": 0,
     "id": "2LAKNHuc",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "19.12.2015",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "29",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/como-ttyLthOA/summary/stats/?mid=2LAKNHuc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/como-ttyLthOA/?mid=2LAKNHuc"
   },
@@ -5910,8 +6020,63 @@
     "home": "Latina",
     "home_goals": 2,
     "id": "GOEOMye3",
+    "shots": {
+      "AS": 18,
+      "AST": 11,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "19.12.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "18",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "18",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "27",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "13",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/latina-CrARgwBF/summary/stats/?mid=GOEOMye3",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/latina-CrARgwBF/?mid=GOEOMye3"
   },
@@ -6190,8 +6355,63 @@
     "home": "Trapani",
     "home_goals": 1,
     "id": "GbqTJZvM",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 6,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "19.12.2015",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/pro-vercelli-KjGeTD9G/trapani-WKvNghE4/summary/stats/?mid=GbqTJZvM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/pro-vercelli-KjGeTD9G/trapani-WKvNghE4/?mid=GbqTJZvM"
   },
@@ -7497,8 +7717,63 @@
     "home": "Cagliari",
     "home_goals": 2,
     "id": "MPXXaEmj",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 14,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "19.12.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "24",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "29",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/cagliari-SCGVmKHb/summary/stats/?mid=MPXXaEmj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/cagliari-SCGVmKHb/?mid=MPXXaEmj"
   },
@@ -16173,8 +16448,63 @@
     "home": "Perugia",
     "home_goals": 4,
     "id": "lxDWKFPF",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 15,
+      "HST": 11
+    },
     "source": "flashscore",
     "source_status": "18.12.2015",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "11",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "14",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/perugia-ht2m7Kl6/summary/stats/?mid=lxDWKFPF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/perugia-ht2m7Kl6/?mid=lxDWKFPF"
   },
