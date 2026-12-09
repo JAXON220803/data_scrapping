@@ -1875,8 +1875,63 @@
     "home": "Avellino",
     "home_goals": 2,
     "id": "428E5bx2",
+    "shots": {
+      "AS": 18,
+      "AST": 6,
+      "HS": 15,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "27.02.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "18",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "18",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/livorno-0zxhbdWT/summary/stats/?mid=428E5bx2",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/livorno-0zxhbdWT/?mid=428E5bx2"
   },
@@ -2222,8 +2277,63 @@
     "home": "Trapani",
     "home_goals": 1,
     "id": "4KJl7BD6",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 10,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "27.02.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "27",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "24",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/trapani-WKvNghE4/summary/stats/?mid=4KJl7BD6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/salernitana-Mq05g4BP/trapani-WKvNghE4/?mid=4KJl7BD6"
   },
@@ -6560,8 +6670,63 @@
     "home": "Perugia",
     "home_goals": 0,
     "id": "EH1sDtpS",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 5,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "22.02.2016",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/trapani-WKvNghE4/summary/stats/?mid=EH1sDtpS",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/perugia-ht2m7Kl6/trapani-WKvNghE4/?mid=EH1sDtpS"
   },
@@ -8204,8 +8369,63 @@
     "home": "Salernitana",
     "home_goals": 1,
     "id": "Io6280hq",
+    "shots": {
+      "AS": 4,
+      "AST": 2,
+      "HS": 11,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "21.02.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/salernitana-Mq05g4BP/summary/stats/?mid=Io6280hq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/salernitana-Mq05g4BP/?mid=Io6280hq"
   },
@@ -12918,8 +13138,63 @@
     "home": "Novara",
     "home_goals": 1,
     "id": "W6Lt9Xrf",
+    "shots": {
+      "AS": 3,
+      "AST": 1,
+      "HS": 16,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "26.02.2016",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/pro-vercelli-KjGeTD9G/summary/stats/?mid=W6Lt9Xrf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/pro-vercelli-KjGeTD9G/?mid=W6Lt9Xrf"
   },
@@ -21782,8 +22057,63 @@
     "home": "Cesena",
     "home_goals": 2,
     "id": "pbo1T1U8",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 21,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "26.02.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "12",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/cesena-xddf1qfh/summary/stats/?mid=pbo1T1U8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cagliari-SCGVmKHb/cesena-xddf1qfh/?mid=pbo1T1U8"
   },
