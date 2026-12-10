@@ -1626,8 +1626,63 @@
     "home": "Bari",
     "home_goals": 6,
     "id": "2ZcAX7RB",
+    "shots": {
+      "AS": 10,
+      "AST": 6,
+      "HS": 11,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "12.03.2016",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "7",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/pro-vercelli-KjGeTD9G/summary/stats/?mid=2ZcAX7RB",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/pro-vercelli-KjGeTD9G/?mid=2ZcAX7RB"
   },
@@ -7086,8 +7141,63 @@
     "home": "Pescara",
     "home_goals": 1,
     "id": "EDRSkkst",
+    "shots": {
+      "AS": 5,
+      "AST": 4,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "12.03.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/pescara-WW0i6v4C/summary/stats/?mid=EDRSkkst",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/pescara-WW0i6v4C/?mid=EDRSkkst"
   },
@@ -9443,8 +9553,63 @@
     "home": "Spezia",
     "home_goals": 2,
     "id": "KQdTmTBh",
+    "shots": {
+      "AS": 2,
+      "AST": 1,
+      "HS": 17,
+      "HST": 12
+    },
     "source": "flashscore",
     "source_status": "12.03.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "2",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "12",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "21",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/modena-MBn63swN/spezia-re6VD39b/summary/stats/?mid=KQdTmTBh",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/spezia-re6VD39b/?mid=KQdTmTBh"
   },
@@ -16059,8 +16224,63 @@
     "home": "Ternana",
     "home_goals": 0,
     "id": "bHeXnmRb",
+    "shots": {
+      "AS": 4,
+      "AST": 0,
+      "HS": 5,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "12.03.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/ternana-zVUNUKkf/summary/stats/?mid=bHeXnmRb",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/ternana-zVUNUKkf/?mid=bHeXnmRb"
   },
@@ -19110,8 +19330,63 @@
     "home": "Salernitana",
     "home_goals": 1,
     "id": "h4QWl9dn",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 18,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "12.03.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "19",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/salernitana-Mq05g4BP/summary/stats/?mid=h4QWl9dn",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/salernitana-Mq05g4BP/?mid=h4QWl9dn"
   },
@@ -20675,8 +20950,63 @@
     "home": "Livorno",
     "home_goals": 0,
     "id": "jZpLLCsP",
+    "shots": {
+      "AS": 9,
+      "AST": 1,
+      "HS": 11,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "12.03.2016",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "21",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/livorno-0zxhbdWT/summary/stats/?mid=jZpLLCsP",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/livorno-0zxhbdWT/?mid=jZpLLCsP"
   },
