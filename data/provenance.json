@@ -58240,6 +58240,46 @@
     "value": 6
   },
   {
+    "away": "Avellino",
+    "date": "12/03/16",
+    "field": "AS",
+    "fixture_id": "n1KvDKwP",
+    "home": "Ascoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 7
+  },
+  {
+    "away": "Avellino",
+    "date": "12/03/16",
+    "field": "AST",
+    "fixture_id": "n1KvDKwP",
+    "home": "Ascoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 5
+  },
+  {
+    "away": "Avellino",
+    "date": "12/03/16",
+    "field": "HS",
+    "fixture_id": "n1KvDKwP",
+    "home": "Ascoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 12
+  },
+  {
+    "away": "Avellino",
+    "date": "12/03/16",
+    "field": "HST",
+    "fixture_id": "n1KvDKwP",
+    "home": "Ascoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 9
+  },
+  {
     "away": "Pro Vercelli",
     "date": "12/03/16",
     "field": "AS",
@@ -58278,6 +58318,46 @@
     "source": "flashscore",
     "target": "Italy/I2/2015-2016",
     "value": 9
+  },
+  {
+    "away": "Cesena",
+    "date": "12/03/16",
+    "field": "AS",
+    "fixture_id": "xhjNU5BU",
+    "home": "Como",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 16
+  },
+  {
+    "away": "Cesena",
+    "date": "12/03/16",
+    "field": "AST",
+    "fixture_id": "xhjNU5BU",
+    "home": "Como",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 7
+  },
+  {
+    "away": "Cesena",
+    "date": "12/03/16",
+    "field": "HS",
+    "fixture_id": "xhjNU5BU",
+    "home": "Como",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 8
+  },
+  {
+    "away": "Cesena",
+    "date": "12/03/16",
+    "field": "HST",
+    "fixture_id": "xhjNU5BU",
+    "home": "Como",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 3
   },
   {
     "away": "Novara",
@@ -58398,6 +58478,86 @@
     "source": "flashscore",
     "target": "Italy/I2/2015-2016",
     "value": 2
+  },
+  {
+    "away": "Perugia",
+    "date": "14/03/16",
+    "field": "AS",
+    "fixture_id": "OlnJVodO",
+    "home": "Cagliari",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 6
+  },
+  {
+    "away": "Perugia",
+    "date": "14/03/16",
+    "field": "AST",
+    "fixture_id": "OlnJVodO",
+    "home": "Cagliari",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 3
+  },
+  {
+    "away": "Perugia",
+    "date": "14/03/16",
+    "field": "HS",
+    "fixture_id": "OlnJVodO",
+    "home": "Cagliari",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 14
+  },
+  {
+    "away": "Perugia",
+    "date": "14/03/16",
+    "field": "HST",
+    "fixture_id": "OlnJVodO",
+    "home": "Cagliari",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 6
+  },
+  {
+    "away": "Bari",
+    "date": "19/03/16",
+    "field": "AS",
+    "fixture_id": "0pI22SQo",
+    "home": "Novara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 8
+  },
+  {
+    "away": "Bari",
+    "date": "19/03/16",
+    "field": "AST",
+    "fixture_id": "0pI22SQo",
+    "home": "Novara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 4
+  },
+  {
+    "away": "Bari",
+    "date": "19/03/16",
+    "field": "HS",
+    "fixture_id": "0pI22SQo",
+    "home": "Novara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 16
+  },
+  {
+    "away": "Bari",
+    "date": "19/03/16",
+    "field": "HST",
+    "fixture_id": "0pI22SQo",
+    "home": "Novara",
+    "source": "flashscore",
+    "target": "Italy/I2/2015-2016",
+    "value": 7
   },
   {
     "away": "Crotone",
