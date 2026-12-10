@@ -10142,8 +10142,63 @@
     "home": "Salernitana",
     "home_goals": 2,
     "id": "MgNSFMg6",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 14,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "01.03.2016",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "25",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/salernitana-Mq05g4BP/summary/stats/?mid=MgNSFMg6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/salernitana-Mq05g4BP/?mid=MgNSFMg6"
   },
@@ -12815,8 +12870,63 @@
     "home": "Como",
     "home_goals": 1,
     "id": "Sh5qThzQ",
+    "shots": {
+      "AS": 10,
+      "AST": 2,
+      "HS": 19,
+      "HST": 12
+    },
     "source": "flashscore",
     "source_status": "01.03.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "19",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "19",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "12",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/como-ttyLthOA/lanciano-Aw4xC2ks/summary/stats/?mid=Sh5qThzQ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/como-ttyLthOA/lanciano-Aw4xC2ks/?mid=Sh5qThzQ"
   },
@@ -14760,8 +14870,63 @@
     "home": "Livorno",
     "home_goals": 0,
     "id": "YZsCOCrs",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "01.03.2016",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/livorno-0zxhbdWT/summary/stats/?mid=YZsCOCrs",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/livorno-0zxhbdWT/?mid=YZsCOCrs"
   },
@@ -15734,8 +15899,63 @@
     "home": "Spezia",
     "home_goals": 1,
     "id": "bsuOLASa",
+    "shots": {
+      "AS": 4,
+      "AST": 2,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "01.03.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/spezia-re6VD39b/summary/stats/?mid=bsuOLASa",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/spezia-re6VD39b/?mid=bsuOLASa"
   },
@@ -23990,8 +24210,63 @@
     "home": "L.R. Vicenza",
     "home_goals": 1,
     "id": "t6USKUs6",
+    "shots": {
+      "AS": 4,
+      "AST": 2,
+      "HS": 8,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "01.03.2016",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "6",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "6",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/pro-vercelli-KjGeTD9G/vicenza-plvm35Pu/summary/stats/?mid=t6USKUs6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/pro-vercelli-KjGeTD9G/vicenza-plvm35Pu/?mid=t6USKUs6"
   },
@@ -24751,8 +25026,63 @@
     "home": "Ascoli",
     "home_goals": 2,
     "id": "vVXNG2v0",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 10,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "01.03.2016",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/modena-MBn63swN/summary/stats/?mid=vVXNG2v0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/modena-MBn63swN/?mid=vVXNG2v0"
   },
