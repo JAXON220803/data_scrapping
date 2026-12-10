@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 2649,
-  "filled_cells_percent": 8.8119,
-  "filled_percent": 8.8086,
+  "completed_missing_matches": 2654,
+  "filled_cells_percent": 8.8285,
+  "filled_percent": 8.8252,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 7064,
-  "provider_records_with_all_shots": 3351,
-  "provider_records_with_statistics": 3355,
-  "recovered_cells": 10600,
+  "provider_records_with_all_shots": 3357,
+  "provider_records_with_statistics": 3361,
+  "recovered_cells": 10620,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 27424,
+  "reference_matches_still_missing_shots": 27419,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -1836,24 +1836,24 @@
       }
     },
     {
-      "cells_recovered": 152,
-      "completed_missing_matches": 38,
-      "filled_percent": 8.2251,
+      "cells_recovered": 172,
+      "completed_missing_matches": 43,
+      "filled_percent": 9.3074,
       "id": "Italy/I2/2014-2015",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 424,
+      "remaining_missing_shots": 419,
       "sources": {
         "flashscore": {
-          "all_shot_values": 50,
+          "all_shot_values": 56,
           "fixtures": 426,
           "inventory_complete": true,
           "inventory_shortfall": 36,
           "last_error": null,
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 50,
-          "statistics_checked": 50
+          "statistics_available": 56,
+          "statistics_checked": 56
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-10T08:33:45.014715+00:00"
+  "updated_utc": "2026-12-10T08:39:39.323908+00:00"
 }
