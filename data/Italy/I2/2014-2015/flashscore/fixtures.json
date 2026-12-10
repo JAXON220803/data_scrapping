@@ -354,8 +354,63 @@
     "home": "Pro Vercelli",
     "home_goals": 1,
     "id": "2wECVuBa",
+    "shots": {
+      "AS": 10,
+      "AST": 2,
+      "HS": 22,
+      "HST": 13
+    },
     "source": "flashscore",
     "source_status": "27.09.2014",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "22",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "22",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "13",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/pro-vercelli-KjGeTD9G/summary/stats/?mid=2wECVuBa",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/pro-vercelli-KjGeTD9G/?mid=2wECVuBa"
   },
@@ -546,8 +601,63 @@
     "home": "Modena",
     "home_goals": 2,
     "id": "6BK3X1tm",
+    "shots": {
+      "AS": 3,
+      "AST": 3,
+      "HS": 13,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "27.09.2014",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "0",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "30",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/modena-MBn63swN/spezia-re6VD39b/summary/stats/?mid=6BK3X1tm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/spezia-re6VD39b/?mid=6BK3X1tm"
   },
@@ -2609,8 +2719,63 @@
     "home": "Latina",
     "home_goals": 1,
     "id": "SKLaYsRt",
+    "shots": {
+      "AS": 12,
+      "AST": 6,
+      "HS": 16,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "27.09.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "25",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/ternana-zVUNUKkf/summary/stats/?mid=SKLaYsRt",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/ternana-zVUNUKkf/?mid=SKLaYsRt"
   },
@@ -4377,8 +4542,63 @@
     "home": "Ternana",
     "home_goals": 0,
     "id": "n71uXXU6",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 5,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "23.09.2014",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "25",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "41",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bologna-0M9xNN8N/ternana-zVUNUKkf/summary/stats/?mid=n71uXXU6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bologna-0M9xNN8N/ternana-zVUNUKkf/?mid=n71uXXU6"
   },
@@ -4905,8 +5125,63 @@
     "home": "Frosinone",
     "home_goals": 0,
     "id": "t6IdudNQ",
+    "shots": {
+      "AS": 7,
+      "AST": 1,
+      "HS": 7,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "23.09.2014",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "0",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "28",
+        "home": "35",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/frosinone-pfo9H1Wp/summary/stats/?mid=t6IdudNQ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/frosinone-pfo9H1Wp/?mid=t6IdudNQ"
   },
@@ -4989,8 +5264,58 @@
     "home": "Trapani",
     "home_goals": 2,
     "id": "tU0qWipD",
+    "shots": {
+      "AS": 11,
+      "AST": 3,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "23.09.2014",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "15",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/trapani-WKvNghE4/summary/stats/?mid=tU0qWipD",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/trapani-WKvNghE4/?mid=tU0qWipD"
   },

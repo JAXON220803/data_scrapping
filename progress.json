@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 2617,
-  "filled_cells_percent": 8.7055,
-  "filled_percent": 8.7022,
+  "completed_missing_matches": 2622,
+  "filled_cells_percent": 8.7221,
+  "filled_percent": 8.7188,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 7064,
-  "provider_records_with_all_shots": 3309,
-  "provider_records_with_statistics": 3313,
-  "recovered_cells": 10472,
+  "provider_records_with_all_shots": 3315,
+  "provider_records_with_statistics": 3319,
+  "recovered_cells": 10492,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 27456,
+  "reference_matches_still_missing_shots": 27451,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -1836,24 +1836,24 @@
       }
     },
     {
-      "cells_recovered": 24,
-      "completed_missing_matches": 6,
-      "filled_percent": 1.2987,
+      "cells_recovered": 44,
+      "completed_missing_matches": 11,
+      "filled_percent": 2.381,
       "id": "Italy/I2/2014-2015",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 456,
+      "remaining_missing_shots": 451,
       "sources": {
         "flashscore": {
-          "all_shot_values": 8,
+          "all_shot_values": 14,
           "fixtures": 426,
           "inventory_complete": true,
           "inventory_shortfall": 36,
           "last_error": null,
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 8,
-          "statistics_checked": 8
+          "statistics_available": 14,
+          "statistics_checked": 14
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-10T07:51:17.159848+00:00"
+  "updated_utc": "2026-12-10T07:57:09.169235+00:00"
 }
