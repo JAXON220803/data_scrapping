@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 2613,
-  "filled_cells_percent": 8.6922,
-  "filled_percent": 8.6889,
+  "completed_missing_matches": 2617,
+  "filled_cells_percent": 8.7055,
+  "filled_percent": 8.7022,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -9,16 +9,16 @@
       "reason": "Run request budget reached (20/20)",
       "requests": 20,
       "status": "paused_by_budget",
-      "target": "Italy/I2/2015-2016"
+      "target": "Italy/I2/2014-2015"
     }
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 7064,
-  "provider_records_with_all_shots": 3303,
-  "provider_records_with_statistics": 3307,
-  "recovered_cells": 10456,
+  "provider_records_with_all_shots": 3309,
+  "provider_records_with_statistics": 3313,
+  "recovered_cells": 10472,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 27460,
+  "reference_matches_still_missing_shots": 27456,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -1836,24 +1836,24 @@
       }
     },
     {
-      "cells_recovered": 16,
-      "completed_missing_matches": 4,
-      "filled_percent": 0.8658,
+      "cells_recovered": 24,
+      "completed_missing_matches": 6,
+      "filled_percent": 1.2987,
       "id": "Italy/I2/2014-2015",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 458,
+      "remaining_missing_shots": 456,
       "sources": {
         "flashscore": {
-          "all_shot_values": 5,
+          "all_shot_values": 8,
           "fixtures": 426,
           "inventory_complete": true,
           "inventory_shortfall": 36,
           "last_error": null,
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 5,
-          "statistics_checked": 5
+          "statistics_available": 8,
+          "statistics_checked": 8
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -1869,24 +1869,24 @@
       }
     },
     {
-      "cells_recovered": 1224,
-      "completed_missing_matches": 306,
-      "filled_percent": 66.2338,
+      "cells_recovered": 1232,
+      "completed_missing_matches": 308,
+      "filled_percent": 66.6667,
       "id": "Italy/I2/2015-2016",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 156,
+      "remaining_missing_shots": 154,
       "sources": {
         "flashscore": {
-          "all_shot_values": 424,
+          "all_shot_values": 427,
           "fixtures": 427,
           "inventory_complete": true,
           "inventory_shortfall": 35,
-          "last_error": "Flashscore Show more returned HTTP 200 with empty archive payload (0)",
-          "phase": "statistics",
-          "reason": null,
-          "statistics_available": 424,
-          "statistics_checked": 424
+          "last_error": null,
+          "phase": "done",
+          "reason": "all_source_fixtures_checked",
+          "statistics_available": 427,
+          "statistics_checked": 427
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3816,9 +3816,9 @@
       }
     }
   ],
-  "source_tasks_done": 20,
+  "source_tasks_done": 21,
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-10T07:45:27.367769+00:00"
+  "updated_utc": "2026-12-10T07:51:17.159848+00:00"
 }

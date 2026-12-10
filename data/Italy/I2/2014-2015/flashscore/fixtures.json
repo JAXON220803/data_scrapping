@@ -3197,8 +3197,63 @@
     "home": "Crotone",
     "home_goals": 1,
     "id": "bsTitx8K",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "23.09.2014",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "24",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/catania-4rwnnbnB/crotone-d8H0SxkJ/summary/stats/?mid=bsTitx8K",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/catania-4rwnnbnB/crotone-d8H0SxkJ/?mid=bsTitx8K"
   },
@@ -3821,8 +3876,58 @@
     "home": "Brescia",
     "home_goals": 1,
     "id": "hpt6IYFD",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "23.09.2014",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "14",
+        "home": "7",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/lanciano-Aw4xC2ks/summary/stats/?mid=hpt6IYFD",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/lanciano-Aw4xC2ks/?mid=hpt6IYFD"
   },
@@ -3941,8 +4046,63 @@
     "home": "Pescara",
     "home_goals": 1,
     "id": "ju8WYg0f",
+    "shots": {
+      "AS": 10,
+      "AST": 3,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "23.09.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "24",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "24",
+        "home": "20",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/pescara-WW0i6v4C/summary/stats/?mid=ju8WYg0f",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/pescara-WW0i6v4C/?mid=ju8WYg0f"
   },
