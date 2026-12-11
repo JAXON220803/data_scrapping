@@ -4728,8 +4728,63 @@
     "home": "Varese",
     "home_goals": 2,
     "id": "KnWMr536",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 16,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "06.12.2014",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/varese-vR5UXiHd/summary/stats/?mid=KnWMr536",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/varese-vR5UXiHd/?mid=KnWMr536"
   },
@@ -5104,8 +5159,63 @@
     "home": "Catania",
     "home_goals": 2,
     "id": "MyMsh9tK",
+    "shots": {
+      "AS": 17,
+      "AST": 12,
+      "HS": 18,
+      "HST": 11
+    },
     "source": "flashscore",
     "source_status": "06.12.2014",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "17",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "17",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "11",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bologna-0M9xNN8N/catania-4rwnnbnB/summary/stats/?mid=MyMsh9tK",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bologna-0M9xNN8N/catania-4rwnnbnB/?mid=MyMsh9tK"
   },
@@ -8708,8 +8818,63 @@
     "home": "Avellino",
     "home_goals": 1,
     "id": "fVTeU5lD",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 12,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "06.12.2014",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/crotone-d8H0SxkJ/summary/stats/?mid=fVTeU5lD",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/crotone-d8H0SxkJ/?mid=fVTeU5lD"
   },
@@ -10947,8 +11112,63 @@
     "home": "Bari",
     "home_goals": 0,
     "id": "roNwgkRD",
+    "shots": {
+      "AS": 11,
+      "AST": 5,
+      "HS": 11,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "06.12.2014",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "10",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "28",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/carpi-4Mj4hjbN/summary/stats/?mid=roNwgkRD",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/carpi-4Mj4hjbN/?mid=roNwgkRD"
   },
@@ -11445,8 +11665,63 @@
     "home": "Spezia",
     "home_goals": 0,
     "id": "tdXIqol0",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "06.12.2014",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/spezia-re6VD39b/summary/stats/?mid=tdXIqol0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/spezia-re6VD39b/?mid=tdXIqol0"
   },
@@ -12432,8 +12707,63 @@
     "home": "Perugia",
     "home_goals": 0,
     "id": "zq2Io7Jm",
+    "shots": {
+      "AS": 5,
+      "AST": 1,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "06.12.2014",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/perugia-ht2m7Kl6/summary/stats/?mid=zq2Io7Jm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/perugia-ht2m7Kl6/?mid=zq2Io7Jm"
   },
