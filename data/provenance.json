@@ -52200,6 +52200,46 @@
     "value": 9
   },
   {
+    "away": "Frosinone",
+    "date": "02/11/14",
+    "field": "AS",
+    "fixture_id": "lUSKJxDt",
+    "home": "Latina",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 11
+  },
+  {
+    "away": "Frosinone",
+    "date": "02/11/14",
+    "field": "AST",
+    "fixture_id": "lUSKJxDt",
+    "home": "Latina",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 9
+  },
+  {
+    "away": "Frosinone",
+    "date": "02/11/14",
+    "field": "HS",
+    "fixture_id": "lUSKJxDt",
+    "home": "Latina",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 10
+  },
+  {
+    "away": "Frosinone",
+    "date": "02/11/14",
+    "field": "HST",
+    "fixture_id": "lUSKJxDt",
+    "home": "Latina",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 5
+  },
+  {
     "away": "Modena",
     "date": "02/11/14",
     "field": "AS",
@@ -52238,6 +52278,166 @@
     "source": "flashscore",
     "target": "Italy/I2/2014-2015",
     "value": 8
+  },
+  {
+    "away": "Crotone",
+    "date": "07/11/14",
+    "field": "AS",
+    "fixture_id": "06iRQBQN",
+    "home": "Spezia",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 7
+  },
+  {
+    "away": "Crotone",
+    "date": "07/11/14",
+    "field": "AST",
+    "fixture_id": "06iRQBQN",
+    "home": "Spezia",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 3
+  },
+  {
+    "away": "Crotone",
+    "date": "07/11/14",
+    "field": "HS",
+    "fixture_id": "06iRQBQN",
+    "home": "Spezia",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 10
+  },
+  {
+    "away": "Crotone",
+    "date": "07/11/14",
+    "field": "HST",
+    "fixture_id": "06iRQBQN",
+    "home": "Spezia",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 3
+  },
+  {
+    "away": "Carpi",
+    "date": "08/11/14",
+    "field": "AS",
+    "fixture_id": "OO2cXest",
+    "home": "Bologna",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 6
+  },
+  {
+    "away": "Carpi",
+    "date": "08/11/14",
+    "field": "AST",
+    "fixture_id": "OO2cXest",
+    "home": "Bologna",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 3
+  },
+  {
+    "away": "Carpi",
+    "date": "08/11/14",
+    "field": "HS",
+    "fixture_id": "OO2cXest",
+    "home": "Bologna",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 11
+  },
+  {
+    "away": "Carpi",
+    "date": "08/11/14",
+    "field": "HST",
+    "fixture_id": "OO2cXest",
+    "home": "Bologna",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 7
+  },
+  {
+    "away": "Varese",
+    "date": "08/11/14",
+    "field": "AS",
+    "fixture_id": "INe6VZBh",
+    "home": "Catania",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 10
+  },
+  {
+    "away": "Varese",
+    "date": "08/11/14",
+    "field": "AST",
+    "fixture_id": "INe6VZBh",
+    "home": "Catania",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 5
+  },
+  {
+    "away": "Varese",
+    "date": "08/11/14",
+    "field": "HS",
+    "fixture_id": "INe6VZBh",
+    "home": "Catania",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 16
+  },
+  {
+    "away": "Varese",
+    "date": "08/11/14",
+    "field": "HST",
+    "fixture_id": "INe6VZBh",
+    "home": "Catania",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 11
+  },
+  {
+    "away": "Avellino",
+    "date": "08/11/14",
+    "field": "AS",
+    "fixture_id": "4vbISXeB",
+    "home": "Modena",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 10
+  },
+  {
+    "away": "Avellino",
+    "date": "08/11/14",
+    "field": "AST",
+    "fixture_id": "4vbISXeB",
+    "home": "Modena",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 7
+  },
+  {
+    "away": "Avellino",
+    "date": "08/11/14",
+    "field": "HS",
+    "fixture_id": "4vbISXeB",
+    "home": "Modena",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 11
+  },
+  {
+    "away": "Avellino",
+    "date": "08/11/14",
+    "field": "HST",
+    "fixture_id": "4vbISXeB",
+    "home": "Modena",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 4
   },
   {
     "away": "Brescia",
