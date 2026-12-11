@@ -6210,8 +6210,63 @@
     "home": "Bologna",
     "home_goals": 2,
     "id": "SCZUtqYI",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 16,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "13.12.2014",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bologna-0M9xNN8N/frosinone-pfo9H1Wp/summary/stats/?mid=SCZUtqYI",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bologna-0M9xNN8N/frosinone-pfo9H1Wp/?mid=SCZUtqYI"
   },
@@ -6222,8 +6277,63 @@
     "home": "Pescara",
     "home_goals": 0,
     "id": "SCe0dOX5",
+    "shots": {
+      "AS": 5,
+      "AST": 1,
+      "HS": 5,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "13.12.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/pescara-WW0i6v4C/summary/stats/?mid=SCe0dOX5",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/pescara-WW0i6v4C/?mid=SCe0dOX5"
   },
@@ -6574,8 +6684,63 @@
     "home": "Brescia",
     "home_goals": 0,
     "id": "UHDD5SAJ",
+    "shots": {
+      "AS": 10,
+      "AST": 8,
+      "HS": 7,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "13.12.2014",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/spezia-re6VD39b/summary/stats/?mid=UHDD5SAJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/spezia-re6VD39b/?mid=UHDD5SAJ"
   },
@@ -7374,8 +7539,63 @@
     "home": "Livorno",
     "home_goals": 4,
     "id": "Ykddc4Ia",
+    "shots": {
+      "AS": 13,
+      "AST": 3,
+      "HS": 11,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "13.12.2014",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "10",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "6",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "16",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/catania-4rwnnbnB/livorno-0zxhbdWT/summary/stats/?mid=Ykddc4Ia",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/catania-4rwnnbnB/livorno-0zxhbdWT/?mid=Ykddc4Ia"
   },
@@ -11066,8 +11286,63 @@
     "home": "Entella",
     "home_goals": 2,
     "id": "pdQZefPP",
+    "shots": {
+      "AS": 7,
+      "AST": 2,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "13.12.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "30",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "6",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "17",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/vicenza-plvm35Pu/summary/stats/?mid=pdQZefPP",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/vicenza-plvm35Pu/?mid=pdQZefPP"
   },
@@ -12213,8 +12488,63 @@
     "home": "Crotone",
     "home_goals": 0,
     "id": "vi3maQmm",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 5,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "13.12.2014",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "34",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/pro-vercelli-KjGeTD9G/summary/stats/?mid=vi3maQmm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/pro-vercelli-KjGeTD9G/?mid=vi3maQmm"
   },

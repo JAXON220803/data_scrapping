@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 2720,
-  "filled_cells_percent": 9.048,
-  "filled_percent": 9.0447,
+  "completed_missing_matches": 2725,
+  "filled_cells_percent": 9.0646,
+  "filled_percent": 9.0613,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 7064,
-  "provider_records_with_all_shots": 3447,
-  "provider_records_with_statistics": 3451,
-  "recovered_cells": 10884,
+  "provider_records_with_all_shots": 3453,
+  "provider_records_with_statistics": 3457,
+  "recovered_cells": 10904,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 27353,
+  "reference_matches_still_missing_shots": 27348,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -1836,24 +1836,24 @@
       }
     },
     {
-      "cells_recovered": 436,
-      "completed_missing_matches": 109,
-      "filled_percent": 23.5931,
+      "cells_recovered": 456,
+      "completed_missing_matches": 114,
+      "filled_percent": 24.6753,
       "id": "Italy/I2/2014-2015",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 353,
+      "remaining_missing_shots": 348,
       "sources": {
         "flashscore": {
-          "all_shot_values": 146,
+          "all_shot_values": 152,
           "fixtures": 426,
           "inventory_complete": true,
           "inventory_shortfall": 36,
           "last_error": null,
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 146,
-          "statistics_checked": 146
+          "statistics_available": 152,
+          "statistics_checked": 152
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-11T01:24:53.899006+00:00"
+  "updated_utc": "2026-12-11T01:31:07.367944+00:00"
 }

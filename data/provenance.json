@@ -53920,6 +53920,86 @@
     "value": 2
   },
   {
+    "away": "Frosinone",
+    "date": "13/12/14",
+    "field": "AS",
+    "fixture_id": "SCZUtqYI",
+    "home": "Bologna",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 9
+  },
+  {
+    "away": "Frosinone",
+    "date": "13/12/14",
+    "field": "AST",
+    "fixture_id": "SCZUtqYI",
+    "home": "Bologna",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 4
+  },
+  {
+    "away": "Frosinone",
+    "date": "13/12/14",
+    "field": "HS",
+    "fixture_id": "SCZUtqYI",
+    "home": "Bologna",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 16
+  },
+  {
+    "away": "Frosinone",
+    "date": "13/12/14",
+    "field": "HST",
+    "fixture_id": "SCZUtqYI",
+    "home": "Bologna",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 8
+  },
+  {
+    "away": "Spezia",
+    "date": "13/12/14",
+    "field": "AS",
+    "fixture_id": "UHDD5SAJ",
+    "home": "Brescia",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 10
+  },
+  {
+    "away": "Spezia",
+    "date": "13/12/14",
+    "field": "AST",
+    "fixture_id": "UHDD5SAJ",
+    "home": "Brescia",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 8
+  },
+  {
+    "away": "Spezia",
+    "date": "13/12/14",
+    "field": "HS",
+    "fixture_id": "UHDD5SAJ",
+    "home": "Brescia",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 7
+  },
+  {
+    "away": "Spezia",
+    "date": "13/12/14",
+    "field": "HST",
+    "fixture_id": "UHDD5SAJ",
+    "home": "Brescia",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 2
+  },
+  {
     "away": "Modena",
     "date": "13/12/14",
     "field": "AS",
@@ -53995,6 +54075,126 @@
     "field": "HST",
     "fixture_id": "004q06Yt",
     "home": "Cittadella",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 2
+  },
+  {
+    "away": "Pro Vercelli",
+    "date": "13/12/14",
+    "field": "AS",
+    "fixture_id": "vi3maQmm",
+    "home": "Crotone",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 6
+  },
+  {
+    "away": "Pro Vercelli",
+    "date": "13/12/14",
+    "field": "AST",
+    "fixture_id": "vi3maQmm",
+    "home": "Crotone",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 3
+  },
+  {
+    "away": "Pro Vercelli",
+    "date": "13/12/14",
+    "field": "HS",
+    "fixture_id": "vi3maQmm",
+    "home": "Crotone",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 5
+  },
+  {
+    "away": "Pro Vercelli",
+    "date": "13/12/14",
+    "field": "HST",
+    "fixture_id": "vi3maQmm",
+    "home": "Crotone",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 1
+  },
+  {
+    "away": "Catania",
+    "date": "13/12/14",
+    "field": "AS",
+    "fixture_id": "Ykddc4Ia",
+    "home": "Livorno",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 13
+  },
+  {
+    "away": "Catania",
+    "date": "13/12/14",
+    "field": "AST",
+    "fixture_id": "Ykddc4Ia",
+    "home": "Livorno",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 3
+  },
+  {
+    "away": "Catania",
+    "date": "13/12/14",
+    "field": "HS",
+    "fixture_id": "Ykddc4Ia",
+    "home": "Livorno",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 11
+  },
+  {
+    "away": "Catania",
+    "date": "13/12/14",
+    "field": "HST",
+    "fixture_id": "Ykddc4Ia",
+    "home": "Livorno",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 6
+  },
+  {
+    "away": "Avellino",
+    "date": "13/12/14",
+    "field": "AS",
+    "fixture_id": "SCe0dOX5",
+    "home": "Pescara",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 5
+  },
+  {
+    "away": "Avellino",
+    "date": "13/12/14",
+    "field": "AST",
+    "fixture_id": "SCe0dOX5",
+    "home": "Pescara",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 1
+  },
+  {
+    "away": "Avellino",
+    "date": "13/12/14",
+    "field": "HS",
+    "fixture_id": "SCe0dOX5",
+    "home": "Pescara",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 5
+  },
+  {
+    "away": "Avellino",
+    "date": "13/12/14",
+    "field": "HST",
+    "fixture_id": "SCe0dOX5",
+    "home": "Pescara",
     "source": "flashscore",
     "target": "Italy/I2/2014-2015",
     "value": 2
