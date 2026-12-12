@@ -353,8 +353,63 @@
     "home": "Ternana",
     "home_goals": 0,
     "id": "0YVIJgK9",
+    "shots": {
+      "AS": 12,
+      "AST": 7,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "21.02.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "10",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "29",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/ternana-zVUNUKkf/summary/stats/?mid=0YVIJgK9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/ternana-zVUNUKkf/?mid=0YVIJgK9"
   },
@@ -12506,8 +12561,63 @@
     "home": "Varese",
     "home_goals": 0,
     "id": "hhvm6zjA",
+    "shots": {
+      "AS": 11,
+      "AST": 2,
+      "HS": 3,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "14.02.2015",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "3",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "3",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "9",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "36",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/varese-vR5UXiHd/summary/stats/?mid=hhvm6zjA",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/varese-vR5UXiHd/?mid=hhvm6zjA"
   },
@@ -14205,8 +14315,63 @@
     "home": "Catania",
     "home_goals": 1,
     "id": "neyu8dLc",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 14,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "16.02.2015",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/catania-4rwnnbnB/crotone-d8H0SxkJ/summary/stats/?mid=neyu8dLc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/catania-4rwnnbnB/crotone-d8H0SxkJ/?mid=neyu8dLc"
   },
@@ -14873,8 +15038,63 @@
     "home": "Bologna",
     "home_goals": 0,
     "id": "pjJRbhrp",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "14.02.2015",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "9",
+        "home": "17",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bologna-0M9xNN8N/ternana-zVUNUKkf/summary/stats/?mid=pjJRbhrp",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bologna-0M9xNN8N/ternana-zVUNUKkf/?mid=pjJRbhrp"
   },
@@ -15615,8 +15835,63 @@
     "home": "Carpi",
     "home_goals": 0,
     "id": "rsXa3YZS",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 14,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "14.02.2015",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/spezia-re6VD39b/summary/stats/?mid=rsXa3YZS",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/spezia-re6VD39b/?mid=rsXa3YZS"
   },
@@ -15943,8 +16218,63 @@
     "home": "Avellino",
     "home_goals": 3,
     "id": "tIzq7Gz4",
+    "shots": {
+      "AS": 14,
+      "AST": 4,
+      "HS": 18,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "14.02.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "24",
+        "home": "13",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/frosinone-pfo9H1Wp/summary/stats/?mid=tIzq7Gz4",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/frosinone-pfo9H1Wp/?mid=tIzq7Gz4"
   },
