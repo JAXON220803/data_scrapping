@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 2790,
-  "filled_cells_percent": 9.2808,
-  "filled_percent": 9.2774,
+  "completed_missing_matches": 2793,
+  "filled_cells_percent": 9.2907,
+  "filled_percent": 9.2874,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 7064,
-  "provider_records_with_all_shots": 3543,
-  "provider_records_with_statistics": 3547,
-  "recovered_cells": 11164,
+  "provider_records_with_all_shots": 3549,
+  "provider_records_with_statistics": 3553,
+  "recovered_cells": 11176,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 27283,
+  "reference_matches_still_missing_shots": 27280,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -1836,24 +1836,24 @@
       }
     },
     {
-      "cells_recovered": 716,
-      "completed_missing_matches": 179,
-      "filled_percent": 38.7446,
+      "cells_recovered": 728,
+      "completed_missing_matches": 182,
+      "filled_percent": 39.3939,
       "id": "Italy/I2/2014-2015",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 283,
+      "remaining_missing_shots": 280,
       "sources": {
         "flashscore": {
-          "all_shot_values": 242,
+          "all_shot_values": 248,
           "fixtures": 426,
           "inventory_complete": true,
           "inventory_shortfall": 36,
           "last_error": null,
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 242,
-          "statistics_checked": 242
+          "statistics_available": 248,
+          "statistics_checked": 248
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-12T08:41:46.611919+00:00"
+  "updated_utc": "2026-12-12T08:47:51.236470+00:00"
 }
