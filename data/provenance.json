@@ -57760,6 +57760,86 @@
     "value": 0
   },
   {
+    "away": "Bari",
+    "date": "07/03/15",
+    "field": "AS",
+    "fixture_id": "xKSX5nDO",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 11
+  },
+  {
+    "away": "Bari",
+    "date": "07/03/15",
+    "field": "AST",
+    "fixture_id": "xKSX5nDO",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 6
+  },
+  {
+    "away": "Bari",
+    "date": "07/03/15",
+    "field": "HS",
+    "fixture_id": "xKSX5nDO",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 18
+  },
+  {
+    "away": "Bari",
+    "date": "07/03/15",
+    "field": "HST",
+    "fixture_id": "xKSX5nDO",
+    "home": "Avellino",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 11
+  },
+  {
+    "away": "Spezia",
+    "date": "07/03/15",
+    "field": "AS",
+    "fixture_id": "pQkaM7c5",
+    "home": "Catania",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 14
+  },
+  {
+    "away": "Spezia",
+    "date": "07/03/15",
+    "field": "AST",
+    "fixture_id": "pQkaM7c5",
+    "home": "Catania",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 6
+  },
+  {
+    "away": "Spezia",
+    "date": "07/03/15",
+    "field": "HS",
+    "fixture_id": "pQkaM7c5",
+    "home": "Catania",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 17
+  },
+  {
+    "away": "Spezia",
+    "date": "07/03/15",
+    "field": "HST",
+    "fixture_id": "pQkaM7c5",
+    "home": "Catania",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 14
+  },
+  {
     "away": "Trapani",
     "date": "07/03/15",
     "field": "AS",
@@ -57840,6 +57920,46 @@
     "value": 2
   },
   {
+    "away": "Ternana",
+    "date": "07/03/15",
+    "field": "AS",
+    "fixture_id": "vmk3LRCB",
+    "home": "Livorno",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 9
+  },
+  {
+    "away": "Ternana",
+    "date": "07/03/15",
+    "field": "AST",
+    "fixture_id": "vmk3LRCB",
+    "home": "Livorno",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 3
+  },
+  {
+    "away": "Ternana",
+    "date": "07/03/15",
+    "field": "HS",
+    "fixture_id": "vmk3LRCB",
+    "home": "Livorno",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 18
+  },
+  {
+    "away": "Ternana",
+    "date": "07/03/15",
+    "field": "HST",
+    "fixture_id": "vmk3LRCB",
+    "home": "Livorno",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 9
+  },
+  {
     "away": "Frosinone",
     "date": "07/03/15",
     "field": "AS",
@@ -57878,6 +57998,86 @@
     "source": "flashscore",
     "target": "Italy/I2/2014-2015",
     "value": 5
+  },
+  {
+    "away": "Brescia",
+    "date": "07/03/15",
+    "field": "AS",
+    "fixture_id": "tYhrQkbt",
+    "home": "Pro Vercelli",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 14
+  },
+  {
+    "away": "Brescia",
+    "date": "07/03/15",
+    "field": "AST",
+    "fixture_id": "tYhrQkbt",
+    "home": "Pro Vercelli",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 11
+  },
+  {
+    "away": "Brescia",
+    "date": "07/03/15",
+    "field": "HS",
+    "fixture_id": "tYhrQkbt",
+    "home": "Pro Vercelli",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 5
+  },
+  {
+    "away": "Brescia",
+    "date": "07/03/15",
+    "field": "HST",
+    "fixture_id": "tYhrQkbt",
+    "home": "Pro Vercelli",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 2
+  },
+  {
+    "away": "Bologna",
+    "date": "07/03/15",
+    "field": "AS",
+    "fixture_id": "vP6GUVkP",
+    "home": "Varese",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 20
+  },
+  {
+    "away": "Bologna",
+    "date": "07/03/15",
+    "field": "AST",
+    "fixture_id": "vP6GUVkP",
+    "home": "Varese",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 11
+  },
+  {
+    "away": "Bologna",
+    "date": "07/03/15",
+    "field": "HS",
+    "fixture_id": "vP6GUVkP",
+    "home": "Varese",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 3
+  },
+  {
+    "away": "Bologna",
+    "date": "07/03/15",
+    "field": "HST",
+    "fixture_id": "vP6GUVkP",
+    "home": "Varese",
+    "source": "flashscore",
+    "target": "Italy/I2/2014-2015",
+    "value": 1
   },
   {
     "away": "Brescia",
