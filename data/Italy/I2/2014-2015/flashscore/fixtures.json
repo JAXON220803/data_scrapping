@@ -7049,8 +7049,63 @@
     "home": "Livorno",
     "home_goals": 4,
     "id": "QqqGnkgK",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 15,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "24.01.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/livorno-0zxhbdWT/summary/stats/?mid=QqqGnkgK",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/livorno-0zxhbdWT/?mid=QqqGnkgK"
   },
@@ -8404,8 +8459,63 @@
     "home": "L.R. Vicenza",
     "home_goals": 3,
     "id": "WG4ImWW5",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 13,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "24.01.2015",
+    "statistics": [
+      {
+        "away": "35%",
+        "home": "65%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "18",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/trapani-WKvNghE4/vicenza-plvm35Pu/summary/stats/?mid=WG4ImWW5",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/trapani-WKvNghE4/vicenza-plvm35Pu/?mid=WG4ImWW5"
   },
@@ -9266,8 +9376,63 @@
     "home": "Frosinone",
     "home_goals": 1,
     "id": "bguhvR00",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 13,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "24.01.2015",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "37",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/spezia-re6VD39b/summary/stats/?mid=bguhvR00",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/spezia-re6VD39b/?mid=bguhvR00"
   },
@@ -9491,8 +9656,63 @@
     "home": "Perugia",
     "home_goals": 1,
     "id": "bwiUOo1D",
+    "shots": {
+      "AS": 8,
+      "AST": 2,
+      "HS": 11,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "24.01.2015",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/perugia-ht2m7Kl6/summary/stats/?mid=bwiUOo1D",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/perugia-ht2m7Kl6/?mid=bwiUOo1D"
   },
@@ -12842,8 +13062,63 @@
     "home": "Entella",
     "home_goals": 1,
     "id": "ngpCmVwE",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "24.01.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bologna-0M9xNN8N/entella-hUuJfYbb/summary/stats/?mid=ngpCmVwE",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bologna-0M9xNN8N/entella-hUuJfYbb/?mid=ngpCmVwE"
   },
@@ -13144,8 +13419,63 @@
     "home": "Avellino",
     "home_goals": 1,
     "id": "pUPnsTGs",
+    "shots": {
+      "AS": 9,
+      "AST": 6,
+      "HS": 16,
+      "HST": 11
+    },
     "source": "flashscore",
     "source_status": "24.01.2015",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/cittadella-C0yUqo8c/summary/stats/?mid=pUPnsTGs",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/cittadella-C0yUqo8c/?mid=pUPnsTGs"
   },
