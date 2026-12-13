@@ -4900,8 +4900,63 @@
     "home": "Bari",
     "home_goals": 1,
     "id": "CEC0ED0K",
+    "shots": {
+      "AS": 3,
+      "AST": 2,
+      "HS": 21,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "11.04.2015",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "11",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "7",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/crotone-d8H0SxkJ/summary/stats/?mid=CEC0ED0K",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/crotone-d8H0SxkJ/?mid=CEC0ED0K"
   },
@@ -6695,8 +6750,63 @@
     "home": "Pro Vercelli",
     "home_goals": 3,
     "id": "Gt8W8iOs",
+    "shots": {
+      "AS": 15,
+      "AST": 9,
+      "HS": 8,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "11.04.2015",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/pro-vercelli-KjGeTD9G/summary/stats/?mid=Gt8W8iOs",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/pro-vercelli-KjGeTD9G/?mid=Gt8W8iOs"
   },
@@ -12300,8 +12410,63 @@
     "home": "Cittadella",
     "home_goals": 0,
     "id": "YNDdFgoE",
+    "shots": {
+      "AS": 11,
+      "AST": 7,
+      "HS": 14,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "11.04.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/cittadella-C0yUqo8c/summary/stats/?mid=YNDdFgoE",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/cittadella-C0yUqo8c/?mid=YNDdFgoE"
   },
@@ -15124,8 +15289,63 @@
     "home": "Lanciano",
     "home_goals": 1,
     "id": "fw25DXFQ",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 17,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "11.04.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "27",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/latina-CrARgwBF/summary/stats/?mid=fw25DXFQ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/latina-CrARgwBF/?mid=fw25DXFQ"
   },
@@ -17194,8 +17414,63 @@
     "home": "Spezia",
     "home_goals": 0,
     "id": "lf6v7Vhf",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "11.04.2015",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "10",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/spezia-re6VD39b/ternana-zVUNUKkf/summary/stats/?mid=lf6v7Vhf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/spezia-re6VD39b/ternana-zVUNUKkf/?mid=lf6v7Vhf"
   },
@@ -18426,8 +18701,63 @@
     "home": "Brescia",
     "home_goals": 1,
     "id": "p8KEjA8D",
+    "shots": {
+      "AS": 8,
+      "AST": 5,
+      "HS": 12,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "11.04.2015",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bologna-0M9xNN8N/brescia-jci0qO9B/summary/stats/?mid=p8KEjA8D",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bologna-0M9xNN8N/brescia-jci0qO9B/?mid=p8KEjA8D"
   },
