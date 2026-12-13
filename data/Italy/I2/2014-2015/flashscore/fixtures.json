@@ -1815,8 +1815,53 @@
     "home": "Crotone",
     "home_goals": 0,
     "id": "2uHinAZH",
+    "shots": {
+      "AS": 4,
+      "AST": 2,
+      "HS": 6,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "22.05.2015",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Offsides"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/entella-hUuJfYbb/summary/stats/?mid=2uHinAZH",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/entella-hUuJfYbb/?mid=2uHinAZH"
   },
@@ -8764,8 +8809,63 @@
     "home": "Cittadella",
     "home_goals": 0,
     "id": "IiFukCka",
+    "shots": {
+      "AS": 17,
+      "AST": 10,
+      "HS": 18,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "22.05.2015",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "17",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "17",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "10",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/perugia-ht2m7Kl6/summary/stats/?mid=IiFukCka",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/perugia-ht2m7Kl6/?mid=IiFukCka"
   },
@@ -9123,8 +9223,63 @@
     "home": "Bologna",
     "home_goals": 1,
     "id": "KGBdoUlO",
+    "shots": {
+      "AS": 5,
+      "AST": 1,
+      "HS": 11,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "22.05.2015",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "11",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bologna-0M9xNN8N/lanciano-Aw4xC2ks/summary/stats/?mid=KGBdoUlO",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bologna-0M9xNN8N/lanciano-Aw4xC2ks/?mid=KGBdoUlO"
   },
@@ -19166,8 +19321,63 @@
     "home": "Bari",
     "home_goals": 3,
     "id": "jHNOd3i8",
+    "shots": {
+      "AS": 16,
+      "AST": 12,
+      "HS": 15,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "16.05.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "11",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/brescia-jci0qO9B/summary/stats/?mid=jHNOd3i8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/brescia-jci0qO9B/?mid=jHNOd3i8"
   },
@@ -25927,8 +26137,63 @@
     "home": "Lanciano",
     "home_goals": 0,
     "id": "xYg6zDz6",
+    "shots": {
+      "AS": 14,
+      "AST": 10,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "16.05.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/spezia-re6VD39b/summary/stats/?mid=xYg6zDz6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/spezia-re6VD39b/?mid=xYg6zDz6"
   },
@@ -26408,8 +26673,63 @@
     "home": "Livorno",
     "home_goals": 1,
     "id": "zDFy2MiG",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 5,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "16.05.2015",
+    "statistics": [
+      {
+        "away": "58%",
+        "home": "42%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "32",
+        "home": "10",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/vicenza-plvm35Pu/summary/stats/?mid=zDFy2MiG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/vicenza-plvm35Pu/?mid=zDFy2MiG"
   },
