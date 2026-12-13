@@ -274,8 +274,63 @@
     "home": "Lanciano",
     "home_goals": 0,
     "id": "0GK5JarH",
+    "shots": {
+      "AS": 4,
+      "AST": 1,
+      "HS": 16,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "25.04.2015",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/pescara-WW0i6v4C/summary/stats/?mid=0GK5JarH",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/pescara-WW0i6v4C/?mid=0GK5JarH"
   },
@@ -3105,8 +3160,63 @@
     "home": "L.R. Vicenza",
     "home_goals": 1,
     "id": "6XNK54hi",
+    "shots": {
+      "AS": 5,
+      "AST": 1,
+      "HS": 9,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "25.04.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "20",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/varese-vR5UXiHd/vicenza-plvm35Pu/summary/stats/?mid=6XNK54hi",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/varese-vR5UXiHd/vicenza-plvm35Pu/?mid=6XNK54hi"
   },
@@ -3117,8 +3227,63 @@
     "home": "Bari",
     "home_goals": 1,
     "id": "6cy3avio",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 15,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "24.04.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/bologna-0M9xNN8N/summary/stats/?mid=6cy3avio",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/bologna-0M9xNN8N/?mid=6cy3avio"
   },
@@ -12405,8 +12570,63 @@
     "home": "Entella",
     "home_goals": 0,
     "id": "Y5KQISi6",
+    "shots": {
+      "AS": 7,
+      "AST": 1,
+      "HS": 5,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "20.04.2015",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "11",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "33",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/pro-vercelli-KjGeTD9G/summary/stats/?mid=Y5KQISi6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/pro-vercelli-KjGeTD9G/?mid=Y5KQISi6"
   },
@@ -20225,8 +20445,63 @@
     "home": "Livorno",
     "home_goals": 0,
     "id": "rHRDLU7m",
+    "shots": {
+      "AS": 7,
+      "AST": 2,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "19.04.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "4",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/livorno-0zxhbdWT/summary/stats/?mid=rHRDLU7m",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/livorno-0zxhbdWT/?mid=rHRDLU7m"
   },
@@ -20907,8 +21182,63 @@
     "home": "Catania",
     "home_goals": 2,
     "id": "ruAAIJcN",
+    "shots": {
+      "AS": 15,
+      "AST": 6,
+      "HS": 7,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "24.04.2015",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "9",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "33",
+        "home": "14",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/catania-4rwnnbnB/ternana-zVUNUKkf/summary/stats/?mid=ruAAIJcN",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/catania-4rwnnbnB/ternana-zVUNUKkf/?mid=ruAAIJcN"
   },
