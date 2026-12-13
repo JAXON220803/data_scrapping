@@ -3346,8 +3346,63 @@
     "home": "Pescara",
     "home_goals": 1,
     "id": "6VWx9UIG",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 8,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "29.05.2015",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/vicenza-plvm35Pu/summary/stats/?mid=6VWx9UIG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/vicenza-plvm35Pu/?mid=6VWx9UIG"
   },
@@ -5636,8 +5691,63 @@
     "home": "Entella",
     "home_goals": 2,
     "id": "C0NK1kwf",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 6,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "30.05.2015",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "49",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/modena-MBn63swN/summary/stats/?mid=C0NK1kwf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/entella-hUuJfYbb/modena-MBn63swN/?mid=C0NK1kwf"
   },
@@ -7122,8 +7232,63 @@
     "home": "Avellino",
     "home_goals": 0,
     "id": "EeWt8lYM",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 12,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "29.05.2015",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "34",
+        "home": "41",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/bologna-0M9xNN8N/summary/stats/?mid=EeWt8lYM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/bologna-0M9xNN8N/?mid=EeWt8lYM"
   },
@@ -15580,8 +15745,63 @@
     "home": "Bologna",
     "home_goals": 2,
     "id": "bT7D2Sep",
+    "shots": {
+      "AS": 11,
+      "AST": 6,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "02.06.2015",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "28",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/bologna-0M9xNN8N/summary/stats/?mid=bT7D2Sep",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/bologna-0M9xNN8N/?mid=bT7D2Sep"
   },
@@ -20167,8 +20387,63 @@
     "home": "L.R. Vicenza",
     "home_goals": 2,
     "id": "lGJu1t7M",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 17,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "22.05.2015",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "9",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "14",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/vicenza-plvm35Pu/summary/stats/?mid=lGJu1t7M",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/frosinone-pfo9H1Wp/vicenza-plvm35Pu/?mid=lGJu1t7M"
   },
@@ -27519,8 +27794,53 @@
     "home": "Latina",
     "home_goals": 1,
     "id": "zTPzjhzg",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 6,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "22.05.2015",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/modena-MBn63swN/summary/stats/?mid=zTPzjhzg",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/modena-MBn63swN/?mid=zTPzjhzg"
   },
