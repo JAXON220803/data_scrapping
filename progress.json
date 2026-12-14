@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 2966,
-  "filled_cells_percent": 9.866,
-  "filled_percent": 9.8627,
+  "completed_missing_matches": 2972,
+  "filled_cells_percent": 9.8859,
+  "filled_percent": 9.8826,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 7492,
-  "provider_records_with_all_shots": 3777,
-  "provider_records_with_statistics": 3781,
-  "recovered_cells": 11868,
+  "provider_records_with_all_shots": 3783,
+  "provider_records_with_statistics": 3787,
+  "recovered_cells": 11892,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 27107,
+  "reference_matches_still_missing_shots": 27101,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -1803,24 +1803,24 @@
       }
     },
     {
-      "cells_recovered": 180,
-      "completed_missing_matches": 45,
-      "filled_percent": 9.7403,
+      "cells_recovered": 204,
+      "completed_missing_matches": 51,
+      "filled_percent": 11.039,
       "id": "Italy/I2/2013-2014",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 417,
+      "remaining_missing_shots": 411,
       "sources": {
         "flashscore": {
-          "all_shot_values": 50,
+          "all_shot_values": 56,
           "fixtures": 428,
           "inventory_complete": true,
           "inventory_shortfall": 34,
           "last_error": "Match AHpmIILD: Statistics were not rendered; source response needs another attempt",
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 50,
-          "statistics_checked": 51
+          "statistics_available": 56,
+          "statistics_checked": 57
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-14T23:24:55.796456+00:00"
+  "updated_utc": "2026-12-14T23:36:41.938507+00:00"
 }
