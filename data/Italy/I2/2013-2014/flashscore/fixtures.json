@@ -946,8 +946,58 @@
     "home": "Cittadella",
     "home_goals": 0,
     "id": "AFTZoWJk",
+    "shots": {
+      "AS": 12,
+      "AST": 8,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "21.09.2013",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "16",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/juve-stabia-hKSfjtsQ/summary/stats/?mid=AFTZoWJk",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/juve-stabia-hKSfjtsQ/?mid=AFTZoWJk"
   },
@@ -1270,8 +1320,58 @@
     "home": "Avellino",
     "home_goals": 1,
     "id": "E7lahYtM",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 13,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "21.09.2013",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "20",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/varese-vR5UXiHd/summary/stats/?mid=E7lahYtM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/varese-vR5UXiHd/?mid=E7lahYtM"
   },
@@ -1906,8 +2006,58 @@
     "home": "Modena",
     "home_goals": 3,
     "id": "KpBQ8gR2",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 6,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "21.09.2013",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "0",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "16",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/modena-MBn63swN/trapani-WKvNghE4/summary/stats/?mid=KpBQ8gR2",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/trapani-WKvNghE4/?mid=KpBQ8gR2"
   },
@@ -3238,8 +3388,58 @@
     "home": "Cesena",
     "home_goals": 4,
     "id": "buQVnC4q",
+    "shots": {
+      "AS": 14,
+      "AST": 5,
+      "HS": 12,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "21.09.2013",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "9",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "25",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/cesena-xddf1qfh/summary/stats/?mid=buQVnC4q",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/cesena-xddf1qfh/?mid=buQVnC4q"
   },
@@ -3250,8 +3450,58 @@
     "home": "Pescara",
     "home_goals": 0,
     "id": "byAU7Dt9",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 12,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "21.09.2013",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "25",
+        "name": "Free kicks"
+      },
+      {
+        "away": "17",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/pescara-WW0i6v4C/summary/stats/?mid=byAU7Dt9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/pescara-WW0i6v4C/?mid=byAU7Dt9"
   },
@@ -3742,8 +3992,58 @@
     "home": "Reggina",
     "home_goals": 1,
     "id": "hb9Y6XeF",
+    "shots": {
+      "AS": 9,
+      "AST": 3,
+      "HS": 15,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "21.09.2013",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/reggina-p0CtcHL7/summary/stats/?mid=hb9Y6XeF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/reggina-p0CtcHL7/?mid=hb9Y6XeF"
   },
