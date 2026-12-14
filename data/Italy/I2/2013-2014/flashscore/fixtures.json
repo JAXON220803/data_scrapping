@@ -852,8 +852,53 @@
     "home": "Lanciano",
     "home_goals": 1,
     "id": "8WQTeS4B",
+    "shots": {
+      "AS": 10,
+      "AST": 3,
+      "HS": 11,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "28.09.2013",
+    "statistics": [
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/lanciano-Aw4xC2ks/summary/stats/?mid=8WQTeS4B",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/lanciano-Aw4xC2ks/?mid=8WQTeS4B"
   },
@@ -1058,6 +1103,8 @@
     "home": "Modena",
     "home_goals": 3,
     "id": "AHpmIILD",
+    "last_error": "Statistics were not rendered; source response needs another attempt",
+    "retry_at": 1797375395.8392508,
     "source": "flashscore",
     "source_status": "28.09.2013",
     "status": "finished",
@@ -1432,8 +1479,53 @@
     "home": "Varese",
     "home_goals": 2,
     "id": "E9RPd8k5",
+    "shots": {
+      "AS": 2,
+      "AST": 1,
+      "HS": 11,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "28.09.2013",
+    "statistics": [
+      {
+        "away": "2",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "12",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ternana-zVUNUKkf/varese-vR5UXiHd/summary/stats/?mid=E9RPd8k5",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ternana-zVUNUKkf/varese-vR5UXiHd/?mid=E9RPd8k5"
   },
@@ -1600,8 +1692,58 @@
     "home": "Reggina",
     "home_goals": 0,
     "id": "GGCKaA5n",
+    "shots": {
+      "AS": 13,
+      "AST": 7,
+      "HS": 8,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "28.09.2013",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "23",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/reggina-p0CtcHL7/summary/stats/?mid=GGCKaA5n",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/reggina-p0CtcHL7/?mid=GGCKaA5n"
   },
@@ -2300,8 +2442,53 @@
     "home": "Palermo",
     "home_goals": 3,
     "id": "MgDG0jjt",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 14,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "28.09.2013",
+    "statistics": [
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/palermo-n38Nktmn/summary/stats/?mid=MgDG0jjt",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/palermo-n38Nktmn/?mid=MgDG0jjt"
   },
@@ -2856,8 +3043,58 @@
     "home": "Cittadella",
     "home_goals": 1,
     "id": "ShL2A627",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 5,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "28.09.2013",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "26",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "28",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/crotone-d8H0SxkJ/summary/stats/?mid=ShL2A627",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/crotone-d8H0SxkJ/?mid=ShL2A627"
   },
