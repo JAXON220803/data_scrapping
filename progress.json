@@ -6,24 +6,17 @@
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
-      "reason": "Run request budget reached (20/20)",
-      "requests": 20,
-      "status": "paused_by_budget",
-      "target": "Italy/I2/2014-2015"
-    },
-    "sofascore": {
-      "previous_status": "Blocked",
-      "reason": "HTTP 403: source denied access",
-      "requests": 0,
-      "retry_at": 1797254586.528661,
-      "status": "waiting_after_error",
-      "target": "Netherlands/N1/2016-2017"
+      "reason": "TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Show more matches\", exact=True)\n    - locator resolved to <button data-testid=\"wcl-bu",
+      "requests": 14,
+      "retry_at": 1797228753.343356,
+      "status": "adapter_error",
+      "target": "Italy/I2/2013-2014"
     }
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
-  "provider_fixture_records": 7064,
-  "provider_records_with_all_shots": 3723,
-  "provider_records_with_statistics": 3727,
+  "provider_fixture_records": 7073,
+  "provider_records_with_all_shots": 3727,
+  "provider_records_with_statistics": 3731,
   "recovered_cells": 11688,
   "reference_matches": 36942,
   "reference_matches_still_missing_shots": 27152,
@@ -1821,7 +1814,7 @@
       "sources": {
         "flashscore": {
           "all_shot_values": 0,
-          "fixtures": 0,
+          "fixtures": 9,
           "inventory_complete": false,
           "inventory_shortfall": null,
           "last_error": null,
@@ -1853,15 +1846,15 @@
       "remaining_missing_shots": 152,
       "sources": {
         "flashscore": {
-          "all_shot_values": 422,
+          "all_shot_values": 426,
           "fixtures": 426,
           "inventory_complete": true,
           "inventory_shortfall": 36,
           "last_error": null,
-          "phase": "statistics",
-          "reason": null,
-          "statistics_available": 422,
-          "statistics_checked": 422
+          "phase": "done",
+          "reason": "all_source_fixtures_checked",
+          "statistics_available": 426,
+          "statistics_checked": 426
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3824,9 +3817,9 @@
       }
     }
   ],
-  "source_tasks_done": 21,
+  "source_tasks_done": 22,
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-14T05:08:00.770350+00:00"
+  "updated_utc": "2026-12-14T05:13:10.502013+00:00"
 }
