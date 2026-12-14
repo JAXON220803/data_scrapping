@@ -1329,8 +1329,68 @@
     "home": "Ternana",
     "home_goals": 2,
     "id": "ABgnRA0D",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 13,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "26.10.2013",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "28",
+        "home": "22",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/ternana-zVUNUKkf/summary/stats/?mid=ABgnRA0D",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/ternana-zVUNUKkf/?mid=ABgnRA0D"
   },
@@ -1669,8 +1729,68 @@
     "home": "Spezia",
     "home_goals": 2,
     "id": "CQzqSjo7",
+    "shots": {
+      "AS": 7,
+      "AST": 1,
+      "HS": 6,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "26.10.2013",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "32",
+        "home": "23",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "16",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/modena-MBn63swN/spezia-re6VD39b/summary/stats/?mid=CQzqSjo7",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/spezia-re6VD39b/?mid=CQzqSjo7"
   },
@@ -2270,8 +2390,68 @@
     "home": "Bari",
     "home_goals": 1,
     "id": "GWSoj3Xd",
+    "shots": {
+      "AS": 12,
+      "AST": 7,
+      "HS": 15,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "26.10.2013",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "27",
+        "home": "25",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/trapani-WKvNghE4/summary/stats/?mid=GWSoj3Xd",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/trapani-WKvNghE4/?mid=GWSoj3Xd"
   },
@@ -3401,6 +3581,8 @@
     "home": "Lanciano",
     "home_goals": 1,
     "id": "OEsUkfwE",
+    "last_error": "Statistics were not rendered; source response needs another attempt",
+    "retry_at": 1797378528.6725476,
     "source": "flashscore",
     "source_status": "26.10.2013",
     "status": "finished",
@@ -4197,8 +4379,68 @@
     "home": "Reggina",
     "home_goals": 2,
     "id": "U1ovTWV0",
+    "shots": {
+      "AS": 13,
+      "AST": 6,
+      "HS": 9,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "25.10.2013",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "28",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "9",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/reggina-p0CtcHL7/summary/stats/?mid=U1ovTWV0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/reggina-p0CtcHL7/?mid=U1ovTWV0"
   },
@@ -7222,8 +7464,68 @@
     "home": "Siena",
     "home_goals": 2,
     "id": "rRO2TuQq",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "21.10.2013",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "31",
+        "home": "17",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/palermo-n38Nktmn/siena-2LOWL0b8/summary/stats/?mid=rRO2TuQq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/palermo-n38Nktmn/siena-2LOWL0b8/?mid=rRO2TuQq"
   },
