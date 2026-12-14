@@ -438,8 +438,68 @@
     "home": "Cittadella",
     "home_goals": 1,
     "id": "2mVcm1HF",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 15,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "29.10.2013",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "31",
+        "home": "24",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/cittadella-C0yUqo8c/summary/stats/?mid=2mVcm1HF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/cittadella-C0yUqo8c/?mid=2mVcm1HF"
   },
@@ -3533,8 +3593,68 @@
     "home": "Novara",
     "home_goals": 1,
     "id": "MyrWUh1l",
+    "shots": {
+      "AS": 5,
+      "AST": 1,
+      "HS": 20,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "28.10.2013",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "20",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "20",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "25",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "8",
+        "home": "19",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/novara-rPRQmc5D/summary/stats/?mid=MyrWUh1l",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/novara-rPRQmc5D/?mid=MyrWUh1l"
   },
@@ -6049,8 +6169,68 @@
     "home": "Brescia",
     "home_goals": 2,
     "id": "fNRkkNn3",
+    "shots": {
+      "AS": 14,
+      "AST": 9,
+      "HS": 11,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "26.10.2013",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "23",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/siena-2LOWL0b8/summary/stats/?mid=fNRkkNn3",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/siena-2LOWL0b8/?mid=fNRkkNn3"
   },
@@ -6521,8 +6701,68 @@
     "home": "Palermo",
     "home_goals": 0,
     "id": "jBnzUCGf",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "26.10.2013",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "34",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/palermo-n38Nktmn/varese-vR5UXiHd/summary/stats/?mid=jBnzUCGf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/palermo-n38Nktmn/varese-vR5UXiHd/?mid=jBnzUCGf"
   },
@@ -7018,8 +7258,68 @@
     "home": "Carpi",
     "home_goals": 1,
     "id": "lpRgls29",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "26.10.2013",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "27",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "14",
+        "home": "19",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/latina-CrARgwBF/summary/stats/?mid=lpRgls29",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/latina-CrARgwBF/?mid=lpRgls29"
   },
@@ -7840,8 +8140,68 @@
     "home": "Juve Stabia",
     "home_goals": 0,
     "id": "roqSVYor",
+    "shots": {
+      "AS": 11,
+      "AST": 5,
+      "HS": 10,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "26.10.2013",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "24",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "27",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/juve-stabia-hKSfjtsQ/summary/stats/?mid=roqSVYor",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/juve-stabia-hKSfjtsQ/?mid=roqSVYor"
   },
