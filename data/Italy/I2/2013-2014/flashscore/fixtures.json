@@ -1898,8 +1898,58 @@
     "home": "Empoli",
     "home_goals": 0,
     "id": "KExMcTI1",
+    "shots": {
+      "AS": 8,
+      "AST": 2,
+      "HS": 14,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "24.09.2013",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "30",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/siena-2LOWL0b8/summary/stats/?mid=KExMcTI1",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/siena-2LOWL0b8/?mid=KExMcTI1"
   },
@@ -2224,8 +2274,58 @@
     "home": "Ternana",
     "home_goals": 1,
     "id": "MwNKIUfR",
+    "shots": {
+      "AS": 11,
+      "AST": 7,
+      "HS": 13,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "24.09.2013",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "40",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/spezia-re6VD39b/ternana-zVUNUKkf/summary/stats/?mid=MwNKIUfR",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/spezia-re6VD39b/ternana-zVUNUKkf/?mid=MwNKIUfR"
   },
@@ -2488,8 +2588,58 @@
     "home": "Padova",
     "home_goals": 0,
     "id": "QBTBKjQE",
+    "shots": {
+      "AS": 4,
+      "AST": 1,
+      "HS": 9,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "24.09.2013",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "25",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/padova-2gUwEtrE/summary/stats/?mid=QBTBKjQE",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/padova-2gUwEtrE/?mid=QBTBKjQE"
   },
@@ -3112,8 +3262,58 @@
     "home": "Juve Stabia",
     "home_goals": 0,
     "id": "YHtQdmY7",
+    "shots": {
+      "AS": 13,
+      "AST": 7,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "24.09.2013",
+    "statistics": [
+      {
+        "away": "39%",
+        "home": "61%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "13",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "18",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/lanciano-Aw4xC2ks/summary/stats/?mid=YHtQdmY7",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/lanciano-Aw4xC2ks/?mid=YHtQdmY7"
   },
@@ -3316,8 +3516,58 @@
     "home": "Carpi",
     "home_goals": 0,
     "id": "balDaklk",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 16,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "24.09.2013",
+    "statistics": [
+      {
+        "away": "58%",
+        "home": "42%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "17",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/carpi-4Mj4hjbN/summary/stats/?mid=balDaklk",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/carpi-4Mj4hjbN/?mid=balDaklk"
   },
@@ -4054,8 +4304,58 @@
     "home": "Brescia",
     "home_goals": 1,
     "id": "hbm3ihdS",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 9,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "21.09.2013",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "11",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/crotone-d8H0SxkJ/summary/stats/?mid=hbm3ihdS",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/crotone-d8H0SxkJ/?mid=hbm3ihdS"
   },
@@ -4234,8 +4534,11 @@
     "home": "Bari",
     "home_goals": 2,
     "id": "jZl90VYr",
+    "shots": {},
     "source": "flashscore",
     "source_status": "24.09.2013",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/palermo-n38Nktmn/?mid=jZl90VYr"
   },
