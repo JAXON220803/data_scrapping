@@ -510,8 +510,68 @@
     "home": "Ternana",
     "home_goals": 1,
     "id": "2T6LAUEt",
+    "shots": {
+      "AS": 8,
+      "AST": 2,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "11.11.2013",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "33",
+        "home": "35",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/ternana-zVUNUKkf/summary/stats/?mid=2T6LAUEt",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/ternana-zVUNUKkf/?mid=2T6LAUEt"
   },
@@ -1545,8 +1605,68 @@
     "home": "Reggina",
     "home_goals": 0,
     "id": "A9biOmqt",
+    "shots": {
+      "AS": 12,
+      "AST": 7,
+      "HS": 10,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "16.11.2013",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "26",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "36",
+        "home": "35",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/palermo-n38Nktmn/reggina-p0CtcHL7/summary/stats/?mid=A9biOmqt",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/palermo-n38Nktmn/reggina-p0CtcHL7/?mid=A9biOmqt"
   },
@@ -5544,6 +5664,8 @@
     "home": "Padova",
     "home_goals": 0,
     "id": "WrTt4pbO",
+    "last_error": "Statistics were not rendered; source response needs another attempt",
+    "retry_at": 1797380417.913158,
     "source": "flashscore",
     "source_status": "16.11.2013",
     "status": "finished",
@@ -8384,8 +8506,68 @@
     "home": "Lanciano",
     "home_goals": 1,
     "id": "phdQ9lUn",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 9,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "09.11.2013",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "20",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/siena-2LOWL0b8/summary/stats/?mid=phdQ9lUn",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/siena-2LOWL0b8/?mid=phdQ9lUn"
   },
@@ -8396,8 +8578,68 @@
     "home": "Cittadella",
     "home_goals": 0,
     "id": "phzef9Ua",
+    "shots": {
+      "AS": 3,
+      "AST": 1,
+      "HS": 9,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "09.11.2013",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "14",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "27",
+        "home": "21",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/pescara-WW0i6v4C/summary/stats/?mid=phzef9Ua",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/pescara-WW0i6v4C/?mid=phzef9Ua"
   },
@@ -9288,8 +9530,68 @@
     "home": "Juve Stabia",
     "home_goals": 1,
     "id": "vFZbgTq6",
+    "shots": {
+      "AS": 13,
+      "AST": 8,
+      "HS": 14,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "09.11.2013",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "25",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "14",
+        "home": "9",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/modena-MBn63swN/summary/stats/?mid=vFZbgTq6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/modena-MBn63swN/?mid=vFZbgTq6"
   },

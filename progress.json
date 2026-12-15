@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 3003,
-  "filled_cells_percent": 9.989,
-  "filled_percent": 9.9857,
+  "completed_missing_matches": 3007,
+  "filled_cells_percent": 10.0023,
+  "filled_percent": 9.999,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 7492,
-  "provider_records_with_all_shots": 3816,
-  "provider_records_with_statistics": 3820,
-  "recovered_cells": 12016,
+  "provider_records_with_all_shots": 3821,
+  "provider_records_with_statistics": 3825,
+  "recovered_cells": 12032,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 27070,
+  "reference_matches_still_missing_shots": 27066,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -1803,24 +1803,24 @@
       }
     },
     {
-      "cells_recovered": 328,
-      "completed_missing_matches": 82,
-      "filled_percent": 17.7489,
+      "cells_recovered": 344,
+      "completed_missing_matches": 86,
+      "filled_percent": 18.6147,
       "id": "Italy/I2/2013-2014",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 380,
+      "remaining_missing_shots": 376,
       "sources": {
         "flashscore": {
-          "all_shot_values": 89,
+          "all_shot_values": 94,
           "fixtures": 428,
           "inventory_complete": true,
           "inventory_shortfall": 34,
-          "last_error": "Match C4RBjRTO: Statistics were not rendered; source response needs another attempt",
+          "last_error": "Match WrTt4pbO: Statistics were not rendered; source response needs another attempt",
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 89,
-          "statistics_checked": 90
+          "statistics_available": 94,
+          "statistics_checked": 95
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-15T00:14:29.816638+00:00"
+  "updated_utc": "2026-12-15T00:20:49.037192+00:00"
 }
