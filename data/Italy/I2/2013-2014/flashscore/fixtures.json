@@ -54,8 +54,68 @@
     "home": "Spezia",
     "home_goals": 2,
     "id": "0KKgFA6P",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "08.11.2013",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "26",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "17",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/spezia-re6VD39b/summary/stats/?mid=0KKgFA6P",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/spezia-re6VD39b/?mid=0KKgFA6P"
   },
@@ -198,8 +258,68 @@
     "home": "Avellino",
     "home_goals": 0,
     "id": "25tYlEhK",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 4,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "03.11.2013",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "28",
+        "home": "45",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "16",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/palermo-n38Nktmn/summary/stats/?mid=25tYlEhK",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/palermo-n38Nktmn/?mid=25tYlEhK"
   },
@@ -6955,8 +7075,58 @@
     "home": "Varese",
     "home_goals": 2,
     "id": "hfeG1ixQ",
+    "shots": {
+      "AS": 13,
+      "AST": 6,
+      "HS": 14,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "01.11.2013",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "5",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/varese-vR5UXiHd/summary/stats/?mid=hfeG1ixQ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/varese-vR5UXiHd/?mid=hfeG1ixQ"
   },
@@ -7219,6 +7389,8 @@
     "home": "Padova",
     "home_goals": 1,
     "id": "jVELuAF6",
+    "last_error": "Statistics were not rendered; source response needs another attempt",
+    "retry_at": 1797379469.4305165,
     "source": "flashscore",
     "source_status": "01.11.2013",
     "status": "finished",
@@ -8912,8 +9084,68 @@
     "home": "Trapani",
     "home_goals": 0,
     "id": "viiC2XMJ",
+    "shots": {
+      "AS": 12,
+      "AST": 11,
+      "HS": 10,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "01.11.2013",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "27",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "19",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "12",
+        "home": "8",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/trapani-WKvNghE4/summary/stats/?mid=viiC2XMJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/trapani-WKvNghE4/?mid=viiC2XMJ"
   },
@@ -9360,8 +9592,58 @@
     "home": "Siena",
     "home_goals": 1,
     "id": "xnDTwlpJ",
+    "shots": {
+      "AS": 7,
+      "AST": 1,
+      "HS": 12,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "02.11.2013",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/siena-2LOWL0b8/summary/stats/?mid=xnDTwlpJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/siena-2LOWL0b8/?mid=xnDTwlpJ"
   },
