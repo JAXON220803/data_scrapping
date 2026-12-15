@@ -2558,8 +2558,63 @@
     "home": "Spezia",
     "home_goals": 0,
     "id": "CbvUPLyr",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 11,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "09.12.2013",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "27",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/spezia-re6VD39b/summary/stats/?mid=CbvUPLyr",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/spezia-re6VD39b/?mid=CbvUPLyr"
   },
@@ -7721,8 +7776,63 @@
     "home": "Crotone",
     "home_goals": 1,
     "id": "dQxcX3q8",
+    "shots": {
+      "AS": 11,
+      "AST": 6,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "07.12.2013",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/empoli-0ESCnI1H/summary/stats/?mid=dQxcX3q8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/empoli-0ESCnI1H/?mid=dQxcX3q8"
   },
@@ -8078,8 +8188,63 @@
     "home": "Siena",
     "home_goals": 1,
     "id": "fJi2U1TQ",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "07.12.2013",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/siena-2LOWL0b8/summary/stats/?mid=fJi2U1TQ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/siena-2LOWL0b8/?mid=fJi2U1TQ"
   },
@@ -9859,8 +10024,63 @@
     "home": "Carpi",
     "home_goals": 1,
     "id": "nee6Atxe",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "07.12.2013",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/varese-vR5UXiHd/summary/stats/?mid=nee6Atxe",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/varese-vR5UXiHd/?mid=nee6Atxe"
   },
@@ -10487,8 +10707,63 @@
     "home": "Cittadella",
     "home_goals": 2,
     "id": "rNlF8K67",
+    "shots": {
+      "AS": 8,
+      "AST": 6,
+      "HS": 17,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "07.12.2013",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "12",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/trapani-WKvNghE4/summary/stats/?mid=rNlF8K67",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/trapani-WKvNghE4/?mid=rNlF8K67"
   },
@@ -12207,8 +12482,63 @@
     "home": "Juve Stabia",
     "home_goals": 1,
     "id": "zHy1WNbE",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "07.12.2013",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "31",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/juve-stabia-hKSfjtsQ/summary/stats/?mid=zHy1WNbE",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/juve-stabia-hKSfjtsQ/?mid=zHy1WNbE"
   },
