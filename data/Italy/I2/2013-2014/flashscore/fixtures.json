@@ -608,8 +608,63 @@
     "home": "Modena",
     "home_goals": 0,
     "id": "2PWXk9e4",
+    "shots": {
+      "AS": 8,
+      "AST": 7,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "26.12.2013",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "17",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/modena-MBn63swN/pescara-WW0i6v4C/summary/stats/?mid=2PWXk9e4",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/pescara-WW0i6v4C/?mid=2PWXk9e4"
   },
@@ -3134,8 +3189,63 @@
     "home": "Bari",
     "home_goals": 1,
     "id": "E3jwURYp",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 15,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "26.12.2013",
+    "statistics": [
+      {
+        "away": "59%",
+        "home": "41%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "33",
+        "home": "20",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/spezia-re6VD39b/summary/stats/?mid=E3jwURYp",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/spezia-re6VD39b/?mid=E3jwURYp"
   },
@@ -6802,8 +6912,63 @@
     "home": "Brescia",
     "home_goals": 4,
     "id": "UalXXzzJ",
+    "shots": {
+      "AS": 11,
+      "AST": 6,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "21.12.2013",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "15",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/varese-vR5UXiHd/summary/stats/?mid=UalXXzzJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/varese-vR5UXiHd/?mid=UalXXzzJ"
   },
@@ -9779,8 +9944,58 @@
     "home": "Avellino",
     "home_goals": 2,
     "id": "j9kTYGKC",
+    "shots": {
+      "AS": 11,
+      "AST": 6,
+      "HS": 14,
+      "HST": 11
+    },
     "source": "flashscore",
     "source_status": "22.12.2013",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/modena-MBn63swN/summary/stats/?mid=j9kTYGKC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/modena-MBn63swN/?mid=j9kTYGKC"
   },
@@ -11275,8 +11490,63 @@
     "home": "Spezia",
     "home_goals": 2,
     "id": "pl07ZmBN",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "21.12.2013",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "30",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/spezia-re6VD39b/summary/stats/?mid=pl07ZmBN",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/spezia-re6VD39b/?mid=pl07ZmBN"
   },
@@ -12231,8 +12501,63 @@
     "home": "Carpi",
     "home_goals": 1,
     "id": "tjGwtYRu",
+    "shots": {
+      "AS": 3,
+      "AST": 1,
+      "HS": 9,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "21.12.2013",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/palermo-n38Nktmn/summary/stats/?mid=tjGwtYRu",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/palermo-n38Nktmn/?mid=tjGwtYRu"
   },
