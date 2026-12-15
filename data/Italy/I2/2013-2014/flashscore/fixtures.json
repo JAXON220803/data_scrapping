@@ -1933,8 +1933,58 @@
     "home": "Modena",
     "home_goals": 1,
     "id": "CvGHtj00",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "01.11.2013",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/modena-MBn63swN/summary/stats/?mid=CvGHtj00",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/modena-MBn63swN/?mid=CvGHtj00"
   },
@@ -2220,8 +2270,68 @@
     "home": "Empoli",
     "home_goals": 1,
     "id": "GCM8rCVm",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 9,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "01.11.2013",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "37",
+        "home": "25",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/empoli-0ESCnI1H/summary/stats/?mid=GCM8rCVm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/empoli-0ESCnI1H/?mid=GCM8rCVm"
   },
@@ -3222,8 +3332,68 @@
     "home": "Cesena",
     "home_goals": 1,
     "id": "KtywlY7Q",
+    "shots": {
+      "AS": 10,
+      "AST": 7,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "01.11.2013",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "28",
+        "home": "22",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "16",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/ternana-zVUNUKkf/summary/stats/?mid=KtywlY7Q",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/ternana-zVUNUKkf/?mid=KtywlY7Q"
   },
@@ -3519,8 +3689,68 @@
     "home": "Crotone",
     "home_goals": 2,
     "id": "MkN4qhGs",
+    "shots": {
+      "AS": 3,
+      "AST": 2,
+      "HS": 10,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "01.11.2013",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "25",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "6",
+        "home": "1",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/novara-rPRQmc5D/summary/stats/?mid=MkN4qhGs",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/novara-rPRQmc5D/?mid=MkN4qhGs"
   },
@@ -4607,8 +4837,68 @@
     "home": "Latina",
     "home_goals": 1,
     "id": "UFQCsWpf",
+    "shots": {
+      "AS": 3,
+      "AST": 0,
+      "HS": 12,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "01.11.2013",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "10",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "28",
+        "home": "41",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/reggina-p0CtcHL7/summary/stats/?mid=UFQCsWpf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/reggina-p0CtcHL7/?mid=UFQCsWpf"
   },
@@ -5556,8 +5846,68 @@
     "home": "Pescara",
     "home_goals": 3,
     "id": "beEPvUUC",
+    "shots": {
+      "AS": 7,
+      "AST": 6,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "01.11.2013",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "14",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "18",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/pescara-WW0i6v4C/summary/stats/?mid=beEPvUUC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/pescara-WW0i6v4C/?mid=beEPvUUC"
   },
