@@ -922,8 +922,68 @@
     "home": "Carpi",
     "home_goals": 1,
     "id": "61yiekFg",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 25,
+      "HST": 14
+    },
     "source": "flashscore",
     "source_status": "09.11.2013",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "25",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "25",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "14",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "28",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "28",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "14",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/crotone-d8H0SxkJ/summary/stats/?mid=61yiekFg",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/crotone-d8H0SxkJ/?mid=61yiekFg"
   },
@@ -1729,8 +1789,68 @@
     "home": "Bari",
     "home_goals": 2,
     "id": "AZsrcBps",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 13,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "09.11.2013",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "17",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/varese-vR5UXiHd/summary/stats/?mid=AZsrcBps",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/varese-vR5UXiHd/?mid=AZsrcBps"
   },
@@ -1873,6 +1993,8 @@
     "home": "Reggina",
     "home_goals": 2,
     "id": "C4RBjRTO",
+    "last_error": "Statistics were not rendered; source response needs another attempt",
+    "retry_at": 1797379886.5018435,
     "source": "flashscore",
     "source_status": "09.11.2013",
     "status": "finished",
@@ -5482,8 +5604,68 @@
     "home": "Palermo",
     "home_goals": 3,
     "id": "YDS7i7EI",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "09.11.2013",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "15",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "17",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/palermo-n38Nktmn/trapani-WKvNghE4/summary/stats/?mid=YDS7i7EI",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/palermo-n38Nktmn/trapani-WKvNghE4/?mid=YDS7i7EI"
   },
@@ -7502,8 +7684,68 @@
     "home": "Novara",
     "home_goals": 2,
     "id": "jkw3hmaC",
+    "shots": {
+      "AS": 4,
+      "AST": 2,
+      "HS": 17,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "09.11.2013",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "24",
+        "home": "33",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "17",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/novara-rPRQmc5D/summary/stats/?mid=jkw3hmaC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/novara-rPRQmc5D/?mid=jkw3hmaC"
   },
@@ -7732,8 +7974,68 @@
     "home": "Brescia",
     "home_goals": 0,
     "id": "lQtndVam",
+    "shots": {
+      "AS": 10,
+      "AST": 6,
+      "HS": 13,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "09.11.2013",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "32",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/brescia-jci0qO9B/summary/stats/?mid=lQtndVam",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/brescia-jci0qO9B/?mid=lQtndVam"
   },
