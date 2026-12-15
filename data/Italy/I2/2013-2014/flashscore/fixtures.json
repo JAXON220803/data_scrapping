@@ -6001,8 +6001,63 @@
     "home": "Ternana",
     "home_goals": 2,
     "id": "O8lwIRvc",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 10,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "29.12.2013",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "26",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "28",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/reggina-p0CtcHL7/ternana-zVUNUKkf/summary/stats/?mid=O8lwIRvc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/reggina-p0CtcHL7/ternana-zVUNUKkf/?mid=O8lwIRvc"
   },
@@ -6240,8 +6295,63 @@
     "home": "Carpi",
     "home_goals": 1,
     "id": "Of943SP3",
+    "shots": {
+      "AS": 4,
+      "AST": 1,
+      "HS": 13,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "29.12.2013",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "14",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/juve-stabia-hKSfjtsQ/summary/stats/?mid=Of943SP3",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/juve-stabia-hKSfjtsQ/?mid=Of943SP3"
   },
@@ -6765,8 +6875,63 @@
     "home": "Avellino",
     "home_goals": 2,
     "id": "SSFe5lei",
+    "shots": {
+      "AS": 12,
+      "AST": 3,
+      "HS": 14,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "29.12.2013",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/padova-2gUwEtrE/summary/stats/?mid=SSFe5lei",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/padova-2gUwEtrE/?mid=SSFe5lei"
   },
@@ -7635,8 +7800,63 @@
     "home": "Cittadella",
     "home_goals": 1,
     "id": "WKCC16fG",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "29.12.2013",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/lanciano-Aw4xC2ks/summary/stats/?mid=WKCC16fG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/lanciano-Aw4xC2ks/?mid=WKCC16fG"
   },
@@ -10525,8 +10745,63 @@
     "home": "Novara",
     "home_goals": 0,
     "id": "hz1LapPS",
+    "shots": {
+      "AS": 5,
+      "AST": 4,
+      "HS": 13,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "29.12.2013",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "25",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "35",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/novara-rPRQmc5D/summary/stats/?mid=hz1LapPS",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/novara-rPRQmc5D/?mid=hz1LapPS"
   },
@@ -11740,8 +12015,63 @@
     "home": "Spezia",
     "home_goals": 1,
     "id": "ni5fgr2d",
+    "shots": {
+      "AS": 15,
+      "AST": 8,
+      "HS": 8,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "29.12.2013",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "28",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/spezia-re6VD39b/summary/stats/?mid=ni5fgr2d",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/spezia-re6VD39b/?mid=ni5fgr2d"
   },
