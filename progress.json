@@ -10,13 +10,6 @@
       "requests": 20,
       "status": "paused_by_budget",
       "target": "Italy/I2/2013-2014"
-    },
-    "sofascore": {
-      "reason": "HTTP 403: source denied access",
-      "requests": 1,
-      "retry_at": 1797494530.270369,
-      "status": "Blocked",
-      "target": "Netherlands/N1/2016-2017"
     }
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
@@ -1823,7 +1816,7 @@
           "fixtures": 428,
           "inventory_complete": true,
           "inventory_shortfall": 34,
-          "last_error": "Match lM6byAtB: Statistics were not rendered; source response needs another attempt",
+          "last_error": "Match WrTt4pbO: Statistics were not rendered; source response needs another attempt",
           "phase": "statistics",
           "reason": null,
           "statistics_available": 189,
@@ -3827,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-16T08:07:58.288352+00:00"
+  "updated_utc": "2026-12-16T08:14:07.420659+00:00"
 }
