@@ -1143,7 +1143,7 @@
     "home_goals": 1,
     "id": "2qHurLcQ",
     "last_error": "Statistics were not rendered; source response needs another attempt",
-    "retry_at": 1797383254.3024158,
+    "retry_at": 1797495471.8467426,
     "source": "flashscore",
     "source_status": "14.12.2013",
     "status": "finished",
@@ -3827,8 +3827,63 @@
     "home": "Modena",
     "home_goals": 4,
     "id": "EL18TFqQ",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 14,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "01.02.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "24",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "17",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/modena-MBn63swN/varese-vR5UXiHd/summary/stats/?mid=EL18TFqQ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/varese-vR5UXiHd/?mid=EL18TFqQ"
   },
@@ -6557,7 +6612,7 @@
     "home_goals": 0,
     "id": "ObaGKQa2",
     "last_error": "Statistics were not rendered; source response needs another attempt",
-    "retry_at": 1797381921.1596615,
+    "retry_at": 1797495381.8419666,
     "source": "flashscore",
     "source_status": "30.11.2013",
     "status": "finished",
@@ -7666,7 +7721,7 @@
     "home_goals": 0,
     "id": "UJpB90i1",
     "last_error": "Statistics were not rendered; source response needs another attempt",
-    "retry_at": 1797382462.1235392,
+    "retry_at": 1797495426.8760362,
     "source": "flashscore",
     "source_status": "06.12.2013",
     "status": "finished",
@@ -12159,7 +12214,7 @@
     "home_goals": 1,
     "id": "lM6byAtB",
     "last_error": "Statistics were not rendered; source response needs another attempt",
-    "retry_at": 1797383776.1325626,
+    "retry_at": 1797495516.8500311,
     "source": "flashscore",
     "source_status": "20.12.2013",
     "status": "finished",
@@ -14724,7 +14779,7 @@
     "home_goals": 2,
     "id": "vkj8K5r5",
     "last_error": "Statistics were not rendered; source response needs another attempt",
-    "retry_at": 1797381522.3006492,
+    "retry_at": 1797495336.8546398,
     "source": "flashscore",
     "source_status": "23.11.2013",
     "status": "finished",
