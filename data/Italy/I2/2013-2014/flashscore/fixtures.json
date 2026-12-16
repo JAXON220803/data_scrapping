@@ -670,8 +670,63 @@
     "home": "Bari",
     "home_goals": 1,
     "id": "2Jixl2r7",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 14,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "15.03.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/bari-xIkUr2vO/summary/stats/?mid=2Jixl2r7",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/bari-xIkUr2vO/?mid=2Jixl2r7"
   },
@@ -2683,8 +2738,11 @@
     "home": "Carpi",
     "home_goals": 1,
     "id": "8ltjVnws",
+    "shots": {},
     "source": "flashscore",
     "source_status": "11.03.2014",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/padova-2gUwEtrE/?mid=8ltjVnws"
   },
@@ -3188,8 +3246,63 @@
     "home": "Lanciano",
     "home_goals": 2,
     "id": "APE34NSm",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "15.03.2014",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "36",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/novara-rPRQmc5D/summary/stats/?mid=APE34NSm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/novara-rPRQmc5D/?mid=APE34NSm"
   },
@@ -12015,8 +12128,63 @@
     "home": "Siena",
     "home_goals": 1,
     "id": "dIYSAPkK",
+    "shots": {
+      "AS": 8,
+      "AST": 6,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "15.03.2014",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/siena-2LOWL0b8/summary/stats/?mid=dIYSAPkK",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/siena-2LOWL0b8/?mid=dIYSAPkK"
   },
@@ -17051,8 +17219,63 @@
     "home": "Spezia",
     "home_goals": 0,
     "id": "rwDB21c0",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "14.03.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/spezia-re6VD39b/summary/stats/?mid=rwDB21c0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/spezia-re6VD39b/?mid=rwDB21c0"
   },
@@ -17166,8 +17389,63 @@
     "home": "Brescia",
     "home_goals": 0,
     "id": "tS5saSj8",
+    "shots": {
+      "AS": 8,
+      "AST": 5,
+      "HS": 9,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "08.03.2014",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "8",
+        "home": "27",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "15",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/latina-CrARgwBF/summary/stats/?mid=tS5saSj8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/latina-CrARgwBF/?mid=tS5saSj8"
   },
@@ -18471,8 +18749,63 @@
     "home": "Juve Stabia",
     "home_goals": 0,
     "id": "xfajc6LK",
+    "shots": {
+      "AS": 8,
+      "AST": 6,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "10.03.2014",
+    "statistics": [
+      {
+        "away": "62%",
+        "home": "38%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "24",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/palermo-n38Nktmn/summary/stats/?mid=xfajc6LK",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/palermo-n38Nktmn/?mid=xfajc6LK"
   },
