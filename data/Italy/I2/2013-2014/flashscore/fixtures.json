@@ -2262,8 +2262,63 @@
     "home": "Palermo",
     "home_goals": 2,
     "id": "82ZCQ7pq",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "01.03.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "28",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/palermo-n38Nktmn/summary/stats/?mid=82ZCQ7pq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/palermo-n38Nktmn/?mid=82ZCQ7pq"
   },
@@ -8233,8 +8288,63 @@
     "home": "Latina",
     "home_goals": 3,
     "id": "SOu8pTyF",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 12,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "28.02.2014",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "38",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/padova-2gUwEtrE/summary/stats/?mid=SOu8pTyF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/padova-2gUwEtrE/?mid=SOu8pTyF"
   },
@@ -13887,8 +13997,63 @@
     "home": "Ternana",
     "home_goals": 2,
     "id": "lEMvqG0A",
+    "shots": {
+      "AS": 14,
+      "AST": 7,
+      "HS": 11,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "22.02.2014",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "7",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "32",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/siena-2LOWL0b8/ternana-zVUNUKkf/summary/stats/?mid=lEMvqG0A",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/siena-2LOWL0b8/ternana-zVUNUKkf/?mid=lEMvqG0A"
   },
@@ -14557,8 +14722,63 @@
     "home": "Padova",
     "home_goals": 0,
     "id": "nyNtOEOp",
+    "shots": {
+      "AS": 18,
+      "AST": 11,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "22.02.2014",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "18",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "18",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "9",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/padova-2gUwEtrE/summary/stats/?mid=nyNtOEOp",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/padova-2gUwEtrE/?mid=nyNtOEOp"
   },
@@ -14648,8 +14868,63 @@
     "home": "Juve Stabia",
     "home_goals": 1,
     "id": "pSzFSfGT",
+    "shots": {
+      "AS": 11,
+      "AST": 4,
+      "HS": 13,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "22.02.2014",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "28",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "18",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/juve-stabia-hKSfjtsQ/summary/stats/?mid=pSzFSfGT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/juve-stabia-hKSfjtsQ/?mid=pSzFSfGT"
   },
@@ -16198,8 +16473,63 @@
     "home": "Bari",
     "home_goals": 1,
     "id": "tlJWpxWc",
+    "shots": {
+      "AS": 10,
+      "AST": 4,
+      "HS": 12,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "22.02.2014",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/pescara-WW0i6v4C/summary/stats/?mid=tlJWpxWc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/pescara-WW0i6v4C/?mid=tlJWpxWc"
   },
