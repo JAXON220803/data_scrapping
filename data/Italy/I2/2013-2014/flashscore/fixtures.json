@@ -5122,8 +5122,63 @@
     "home": "Modena",
     "home_goals": 2,
     "id": "GSxLOoFe",
+    "shots": {
+      "AS": 16,
+      "AST": 8,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "01.03.2014",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "30",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/modena-MBn63swN/summary/stats/?mid=GSxLOoFe",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/modena-MBn63swN/?mid=GSxLOoFe"
   },
@@ -6562,8 +6617,63 @@
     "home": "Brescia",
     "home_goals": 0,
     "id": "M5wHPRak",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "01.03.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/carpi-4Mj4hjbN/summary/stats/?mid=M5wHPRak",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/carpi-4Mj4hjbN/?mid=M5wHPRak"
   },
@@ -7627,8 +7737,63 @@
     "home": "Spezia",
     "home_goals": 2,
     "id": "OjZGr76R",
+    "shots": {
+      "AS": 10,
+      "AST": 3,
+      "HS": 12,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "01.03.2014",
+    "statistics": [
+      {
+        "away": "38%",
+        "home": "62%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "12",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "25",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/spezia-re6VD39b/ternana-zVUNUKkf/summary/stats/?mid=OjZGr76R",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/spezia-re6VD39b/ternana-zVUNUKkf/?mid=OjZGr76R"
   },
@@ -8017,8 +8182,63 @@
     "home": "Cesena",
     "home_goals": 2,
     "id": "QaLrvREr",
+    "shots": {
+      "AS": 16,
+      "AST": 8,
+      "HS": 15,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "01.03.2014",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/trapani-WKvNghE4/summary/stats/?mid=QaLrvREr",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/trapani-WKvNghE4/?mid=QaLrvREr"
   },
@@ -9868,8 +10088,63 @@
     "home": "Cittadella",
     "home_goals": 2,
     "id": "Y1t4o9M8",
+    "shots": {
+      "AS": 6,
+      "AST": 5,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "01.03.2014",
+    "statistics": [
+      {
+        "away": "59%",
+        "home": "41%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "33",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "41",
+        "home": "35",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/novara-rPRQmc5D/summary/stats/?mid=Y1t4o9M8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/novara-rPRQmc5D/?mid=Y1t4o9M8"
   },
@@ -11906,8 +12181,63 @@
     "home": "Lanciano",
     "home_goals": 1,
     "id": "fBs0nk72",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "01.03.2014",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "31",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/lanciano-Aw4xC2ks/summary/stats/?mid=fBs0nk72",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/lanciano-Aw4xC2ks/?mid=fBs0nk72"
   },
