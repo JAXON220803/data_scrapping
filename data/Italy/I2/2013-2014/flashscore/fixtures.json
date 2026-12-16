@@ -12856,8 +12856,63 @@
     "home": "Juve Stabia",
     "home_goals": 2,
     "id": "fDGF1LC6",
+    "shots": {
+      "AS": 9,
+      "AST": 6,
+      "HS": 22,
+      "HST": 11
+    },
     "source": "flashscore",
     "source_status": "15.03.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "22",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "22",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "27",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/ternana-zVUNUKkf/summary/stats/?mid=fDGF1LC6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/ternana-zVUNUKkf/?mid=fDGF1LC6"
   },
@@ -14055,8 +14110,63 @@
     "home": "Modena",
     "home_goals": 0,
     "id": "hlKb53Ds",
+    "shots": {
+      "AS": 4,
+      "AST": 2,
+      "HS": 9,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "15.03.2014",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "34",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/modena-MBn63swN/summary/stats/?mid=hlKb53Ds",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/modena-MBn63swN/?mid=hlKb53Ds"
   },
@@ -14846,8 +14956,63 @@
     "home": "Reggina",
     "home_goals": 1,
     "id": "juYW9q5Q",
+    "shots": {
+      "AS": 13,
+      "AST": 6,
+      "HS": 13,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "15.03.2014",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/reggina-p0CtcHL7/summary/stats/?mid=juYW9q5Q",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/reggina-p0CtcHL7/?mid=juYW9q5Q"
   },
@@ -15112,8 +15277,63 @@
     "home": "Varese",
     "home_goals": 0,
     "id": "lGD73srf",
+    "shots": {
+      "AS": 9,
+      "AST": 7,
+      "HS": 11,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "15.03.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "25",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/padova-2gUwEtrE/varese-vR5UXiHd/summary/stats/?mid=lGD73srf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/padova-2gUwEtrE/varese-vR5UXiHd/?mid=lGD73srf"
   },
@@ -16692,8 +16912,63 @@
     "home": "Cittadella",
     "home_goals": 1,
     "id": "rFUOB5zE",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 6,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "15.03.2014",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "30",
+        "home": "29",
+        "name": "Free kicks"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "17",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/cittadella-C0yUqo8c/summary/stats/?mid=rFUOB5zE",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/cittadella-C0yUqo8c/?mid=rFUOB5zE"
   },
@@ -17298,8 +17573,63 @@
     "home": "Palermo",
     "home_goals": 2,
     "id": "tAjtmMcD",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 9,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "15.03.2014",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/palermo-n38Nktmn/summary/stats/?mid=tAjtmMcD",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/palermo-n38Nktmn/?mid=tAjtmMcD"
   },
