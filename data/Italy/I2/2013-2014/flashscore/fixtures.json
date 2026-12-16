@@ -1865,8 +1865,63 @@
     "home": "Cittadella",
     "home_goals": 0,
     "id": "6gBiJVLI",
+    "shots": {
+      "AS": 6,
+      "AST": 5,
+      "HS": 4,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "08.02.2014",
+    "statistics": [
+      {
+        "away": "59%",
+        "home": "41%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "57",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/modena-MBn63swN/summary/stats/?mid=6gBiJVLI",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/modena-MBn63swN/?mid=6gBiJVLI"
   },
@@ -2937,8 +2992,63 @@
     "home": "Trapani",
     "home_goals": 0,
     "id": "ARHrLii6",
+    "shots": {
+      "AS": 12,
+      "AST": 6,
+      "HS": 11,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "08.02.2014",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "24",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/trapani-WKvNghE4/summary/stats/?mid=ARHrLii6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/trapani-WKvNghE4/?mid=ARHrLii6"
   },
@@ -3088,8 +3198,63 @@
     "home": "Ternana",
     "home_goals": 1,
     "id": "AimvOg7m",
+    "shots": {
+      "AS": 15,
+      "AST": 9,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "08.02.2014",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "27",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "28",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/ternana-zVUNUKkf/summary/stats/?mid=AimvOg7m",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/ternana-zVUNUKkf/?mid=AimvOg7m"
   },
@@ -4148,8 +4313,63 @@
     "home": "Lanciano",
     "home_goals": 1,
     "id": "G4IvMXy0",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "07.02.2014",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "40",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/lanciano-Aw4xC2ks/summary/stats/?mid=G4IvMXy0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/lanciano-Aw4xC2ks/?mid=G4IvMXy0"
   },
@@ -5066,8 +5286,63 @@
     "home": "Bari",
     "home_goals": 2,
     "id": "IXvAyDym",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "08.02.2014",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "31",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/siena-2LOWL0b8/summary/stats/?mid=IXvAyDym",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/siena-2LOWL0b8/?mid=IXvAyDym"
   },
@@ -9185,8 +9460,68 @@
     "home": "Empoli",
     "home_goals": 1,
     "id": "bDJL5CiJ",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 15,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "03.02.2014",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "28",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "24",
+        "home": "30",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "21",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/palermo-n38Nktmn/summary/stats/?mid=bDJL5CiJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/palermo-n38Nktmn/?mid=bDJL5CiJ"
   },
