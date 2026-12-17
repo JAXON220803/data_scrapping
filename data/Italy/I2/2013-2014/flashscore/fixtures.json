@@ -18,8 +18,63 @@
     "home": "Juve Stabia",
     "home_goals": 2,
     "id": "08CQYpeg",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "17.04.2014",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "26",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/juve-stabia-hKSfjtsQ/summary/stats/?mid=08CQYpeg",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/juve-stabia-hKSfjtsQ/?mid=08CQYpeg"
   },
@@ -30,8 +85,63 @@
     "home": "Padova",
     "home_goals": 2,
     "id": "0AipgFt8",
+    "shots": {
+      "AS": 10,
+      "AST": 4,
+      "HS": 18,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "13.04.2014",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/padova-2gUwEtrE/reggina-p0CtcHL7/summary/stats/?mid=0AipgFt8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/padova-2gUwEtrE/reggina-p0CtcHL7/?mid=0AipgFt8"
   },
@@ -3327,8 +3437,63 @@
     "home": "Brescia",
     "home_goals": 1,
     "id": "8v3oUM9O",
+    "shots": {
+      "AS": 11,
+      "AST": 4,
+      "HS": 12,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "17.04.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "36",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/padova-2gUwEtrE/summary/stats/?mid=8v3oUM9O",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/padova-2gUwEtrE/?mid=8v3oUM9O"
   },
@@ -7516,8 +7681,63 @@
     "home": "Spezia",
     "home_goals": 1,
     "id": "KISampAn",
+    "shots": {
+      "AS": 10,
+      "AST": 7,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "17.04.2014",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "24",
+        "home": "15",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/siena-2LOWL0b8/spezia-re6VD39b/summary/stats/?mid=KISampAn",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/siena-2LOWL0b8/spezia-re6VD39b/?mid=KISampAn"
   },
@@ -10625,8 +10845,63 @@
     "home": "Crotone",
     "home_goals": 3,
     "id": "SrW7oOva",
+    "shots": {
+      "AS": 4,
+      "AST": 4,
+      "HS": 18,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "17.04.2014",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "0",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "27",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/varese-vR5UXiHd/summary/stats/?mid=SrW7oOva",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/varese-vR5UXiHd/?mid=SrW7oOva"
   },
@@ -19904,8 +20179,63 @@
     "home": "Siena",
     "home_goals": 1,
     "id": "rXHLZQum",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "12.04.2014",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "27",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "16",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/siena-2LOWL0b8/summary/stats/?mid=rXHLZQum",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/siena-2LOWL0b8/?mid=rXHLZQum"
   },
