@@ -3606,8 +3606,63 @@
     "home": "Reggina",
     "home_goals": 1,
     "id": "8Ysx8xhT",
+    "shots": {
+      "AS": 19,
+      "AST": 4,
+      "HS": 6,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "10.05.2014",
+    "statistics": [
+      {
+        "away": "58%",
+        "home": "42%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "19",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "19",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "15",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "13",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/reggina-p0CtcHL7/summary/stats/?mid=8Ysx8xhT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/reggina-p0CtcHL7/?mid=8Ysx8xhT"
   },
@@ -3834,8 +3889,63 @@
     "home": "Pescara",
     "home_goals": 1,
     "id": "A147NHiG",
+    "shots": {
+      "AS": 10,
+      "AST": 3,
+      "HS": 6,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "10.05.2014",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "27",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/siena-2LOWL0b8/summary/stats/?mid=A147NHiG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/pescara-WW0i6v4C/siena-2LOWL0b8/?mid=A147NHiG"
   },
@@ -5961,8 +6071,63 @@
     "home": "Bari",
     "home_goals": 3,
     "id": "EZAbPwN3",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 15,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "10.05.2014",
+    "statistics": [
+      {
+        "away": "39%",
+        "home": "61%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "14",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/juve-stabia-hKSfjtsQ/summary/stats/?mid=EZAbPwN3",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/juve-stabia-hKSfjtsQ/?mid=EZAbPwN3"
   },
@@ -8035,8 +8200,63 @@
     "home": "Empoli",
     "home_goals": 3,
     "id": "KCBfQJ7c",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 17,
+      "HST": 11
+    },
     "source": "flashscore",
     "source_status": "09.05.2014",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "11",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "27",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "24",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/empoli-0ESCnI1H/summary/stats/?mid=KCBfQJ7c",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/empoli-0ESCnI1H/?mid=KCBfQJ7c"
   },
@@ -8583,8 +8803,63 @@
     "home": "Palermo",
     "home_goals": 1,
     "id": "Khur4Tje",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 17,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "10.05.2014",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/palermo-n38Nktmn/summary/stats/?mid=Khur4Tje",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/palermo-n38Nktmn/?mid=Khur4Tje"
   },
@@ -10648,8 +10923,63 @@
     "home": "Varese",
     "home_goals": 0,
     "id": "QDU33d0p",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 14,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "10.05.2014",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "30",
+        "home": "30",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "27",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/varese-vR5UXiHd/summary/stats/?mid=QDU33d0p",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/varese-vR5UXiHd/?mid=QDU33d0p"
   },
