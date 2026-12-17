@@ -63200,6 +63200,86 @@
     "value": 3
   },
   {
+    "away": "Novara",
+    "date": "17/05/14",
+    "field": "AS",
+    "fixture_id": "YHthV5kf",
+    "home": "Empoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 12
+  },
+  {
+    "away": "Novara",
+    "date": "17/05/14",
+    "field": "AST",
+    "fixture_id": "YHthV5kf",
+    "home": "Empoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 7
+  },
+  {
+    "away": "Novara",
+    "date": "17/05/14",
+    "field": "HS",
+    "fixture_id": "YHthV5kf",
+    "home": "Empoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 15
+  },
+  {
+    "away": "Novara",
+    "date": "17/05/14",
+    "field": "HST",
+    "fixture_id": "YHthV5kf",
+    "home": "Empoli",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 11
+  },
+  {
+    "away": "Crotone",
+    "date": "17/05/14",
+    "field": "AS",
+    "fixture_id": "fRslWozl",
+    "home": "Juve Stabia",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 17
+  },
+  {
+    "away": "Crotone",
+    "date": "17/05/14",
+    "field": "AST",
+    "fixture_id": "fRslWozl",
+    "home": "Juve Stabia",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 11
+  },
+  {
+    "away": "Crotone",
+    "date": "17/05/14",
+    "field": "HS",
+    "fixture_id": "fRslWozl",
+    "home": "Juve Stabia",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 5
+  },
+  {
+    "away": "Crotone",
+    "date": "17/05/14",
+    "field": "HST",
+    "fixture_id": "fRslWozl",
+    "home": "Juve Stabia",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 4
+  },
+  {
     "away": "Avellino",
     "date": "17/05/14",
     "field": "AS",
@@ -63238,6 +63318,126 @@
     "source": "flashscore",
     "target": "Italy/I2/2013-2014",
     "value": 4
+  },
+  {
+    "away": "Pescara",
+    "date": "17/05/14",
+    "field": "AS",
+    "fixture_id": "SvtdUP40",
+    "home": "Padova",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 16
+  },
+  {
+    "away": "Pescara",
+    "date": "17/05/14",
+    "field": "AST",
+    "fixture_id": "SvtdUP40",
+    "home": "Padova",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 8
+  },
+  {
+    "away": "Pescara",
+    "date": "17/05/14",
+    "field": "HS",
+    "fixture_id": "SvtdUP40",
+    "home": "Padova",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 10
+  },
+  {
+    "away": "Pescara",
+    "date": "17/05/14",
+    "field": "HST",
+    "fixture_id": "SvtdUP40",
+    "home": "Padova",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 5
+  },
+  {
+    "away": "Carpi",
+    "date": "17/05/14",
+    "field": "AS",
+    "fixture_id": "IquLxlcK",
+    "home": "Palermo",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 10
+  },
+  {
+    "away": "Carpi",
+    "date": "17/05/14",
+    "field": "AST",
+    "fixture_id": "IquLxlcK",
+    "home": "Palermo",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 4
+  },
+  {
+    "away": "Carpi",
+    "date": "17/05/14",
+    "field": "HS",
+    "fixture_id": "IquLxlcK",
+    "home": "Palermo",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 15
+  },
+  {
+    "away": "Carpi",
+    "date": "17/05/14",
+    "field": "HST",
+    "fixture_id": "IquLxlcK",
+    "home": "Palermo",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 5
+  },
+  {
+    "away": "Cesena",
+    "date": "17/05/14",
+    "field": "AS",
+    "fixture_id": "C6vPy8CQ",
+    "home": "Reggina",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 6
+  },
+  {
+    "away": "Cesena",
+    "date": "17/05/14",
+    "field": "AST",
+    "fixture_id": "C6vPy8CQ",
+    "home": "Reggina",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 5
+  },
+  {
+    "away": "Cesena",
+    "date": "17/05/14",
+    "field": "HS",
+    "fixture_id": "C6vPy8CQ",
+    "home": "Reggina",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 8
+  },
+  {
+    "away": "Cesena",
+    "date": "17/05/14",
+    "field": "HST",
+    "fixture_id": "C6vPy8CQ",
+    "home": "Reggina",
+    "source": "flashscore",
+    "target": "Italy/I2/2013-2014",
+    "value": 5
   },
   {
     "away": "Ternana",
