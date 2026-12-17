@@ -10927,8 +10927,63 @@
     "home": "Ternana",
     "home_goals": 1,
     "id": "OKEws3l6",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 7,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "25.05.2014",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "24",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Offsides"
+      },
+      {
+        "away": "24",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/palermo-n38Nktmn/ternana-zVUNUKkf/summary/stats/?mid=OKEws3l6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/palermo-n38Nktmn/ternana-zVUNUKkf/?mid=OKEws3l6"
   },
@@ -12846,8 +12901,63 @@
     "home": "Pescara",
     "home_goals": 2,
     "id": "ShLUrPJg",
+    "shots": {
+      "AS": 16,
+      "AST": 4,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "25.05.2014",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "12",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "18",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/modena-MBn63swN/pescara-WW0i6v4C/summary/stats/?mid=ShLUrPJg",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/pescara-WW0i6v4C/?mid=ShLUrPJg"
   },
@@ -13337,8 +13447,58 @@
     "home": "Cittadella",
     "home_goals": 2,
     "id": "U3QfkRtQ",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 9,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "25.05.2014",
+    "statistics": [
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "10",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/empoli-0ESCnI1H/summary/stats/?mid=U3QfkRtQ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/empoli-0ESCnI1H/?mid=U3QfkRtQ"
   },
@@ -15486,8 +15646,63 @@
     "home": "Cesena",
     "home_goals": 1,
     "id": "YVLQq54m",
+    "shots": {
+      "AS": 11,
+      "AST": 5,
+      "HS": 13,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "25.05.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "8",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/latina-CrARgwBF/summary/stats/?mid=YVLQq54m",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/latina-CrARgwBF/?mid=YVLQq54m"
   },
@@ -17188,8 +17403,63 @@
     "home": "Crotone",
     "home_goals": 2,
     "id": "dYCousJI",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 14,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "25.05.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/trapani-WKvNghE4/summary/stats/?mid=dYCousJI",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/trapani-WKvNghE4/?mid=dYCousJI"
   },
@@ -19861,8 +20131,63 @@
     "home": "Spezia",
     "home_goals": 2,
     "id": "jDRjj7RJ",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 12,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "25.05.2014",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "26",
+        "home": "16",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/spezia-re6VD39b/summary/stats/?mid=jDRjj7RJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/spezia-re6VD39b/?mid=jDRjj7RJ"
   },
