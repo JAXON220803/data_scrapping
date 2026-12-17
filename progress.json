@@ -6,7 +6,7 @@
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
-      "reason": "Run request budget reached (20/20)",
+      "reason": "Daily request budget reached (400/400); resumes next UTC day",
       "requests": 20,
       "status": "paused_by_budget",
       "target": "Italy/I2/2013-2014"
@@ -14,8 +14,8 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 7492,
-  "provider_records_with_all_shots": 4133,
-  "provider_records_with_statistics": 4137,
+  "provider_records_with_all_shots": 4139,
+  "provider_records_with_statistics": 4143,
   "recovered_cells": 13164,
   "reference_matches": 36942,
   "reference_matches_still_missing_shots": 26783,
@@ -1812,15 +1812,15 @@
       "remaining_missing_shots": 93,
       "sources": {
         "flashscore": {
-          "all_shot_values": 406,
+          "all_shot_values": 412,
           "fixtures": 428,
           "inventory_complete": true,
           "inventory_shortfall": 34,
           "last_error": "Match lM6byAtB: Statistics were not rendered; source response needs another attempt",
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 406,
-          "statistics_checked": 408
+          "statistics_available": 412,
+          "statistics_checked": 414
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-17T02:52:52.334044+00:00"
+  "updated_utc": "2026-12-17T02:58:55.349900+00:00"
 }
