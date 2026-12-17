@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 3230,
-  "filled_cells_percent": 10.7439,
-  "filled_percent": 10.7405,
+  "completed_missing_matches": 3235,
+  "filled_cells_percent": 10.7605,
+  "filled_percent": 10.7572,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 7492,
-  "provider_records_with_all_shots": 4067,
-  "provider_records_with_statistics": 4071,
-  "recovered_cells": 12924,
+  "provider_records_with_all_shots": 4073,
+  "provider_records_with_statistics": 4077,
+  "recovered_cells": 12944,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 26843,
+  "reference_matches_still_missing_shots": 26838,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -1803,24 +1803,24 @@
       }
     },
     {
-      "cells_recovered": 1236,
-      "completed_missing_matches": 309,
-      "filled_percent": 66.8831,
+      "cells_recovered": 1256,
+      "completed_missing_matches": 314,
+      "filled_percent": 67.9654,
       "id": "Italy/I2/2013-2014",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 153,
+      "remaining_missing_shots": 148,
       "sources": {
         "flashscore": {
-          "all_shot_values": 340,
+          "all_shot_values": 346,
           "fixtures": 428,
           "inventory_complete": true,
           "inventory_shortfall": 34,
           "last_error": "Match lM6byAtB: Statistics were not rendered; source response needs another attempt",
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 340,
-          "statistics_checked": 342
+          "statistics_available": 346,
+          "statistics_checked": 348
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-17T01:44:21.748394+00:00"
+  "updated_utc": "2026-12-17T01:51:05.864436+00:00"
 }
