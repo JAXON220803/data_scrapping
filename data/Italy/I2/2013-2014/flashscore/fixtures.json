@@ -842,8 +842,63 @@
     "home": "Avellino",
     "home_goals": 3,
     "id": "2BDstN3C",
+    "shots": {
+      "AS": 11,
+      "AST": 4,
+      "HS": 18,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "25.05.2014",
+    "statistics": [
+      {
+        "away": "33%",
+        "home": "67%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "12",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "8",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/avellino-A332L1f5/reggina-p0CtcHL7/summary/stats/?mid=2BDstN3C",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/avellino-A332L1f5/reggina-p0CtcHL7/?mid=2BDstN3C"
   },
@@ -3381,8 +3436,53 @@
     "home": "Siena",
     "home_goals": 2,
     "id": "6qKYsqZa",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 9,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "25.05.2014",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/padova-2gUwEtrE/siena-2LOWL0b8/summary/stats/?mid=6qKYsqZa",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/padova-2gUwEtrE/siena-2LOWL0b8/?mid=6qKYsqZa"
   },
@@ -5399,8 +5499,63 @@
     "home": "Novara",
     "home_goals": 0,
     "id": "AyHkv1YO",
+    "shots": {
+      "AS": 9,
+      "AST": 3,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "24.05.2014",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "31",
+        "name": "Free kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "32",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/varese-vR5UXiHd/summary/stats/?mid=AyHkv1YO",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/novara-rPRQmc5D/varese-vR5UXiHd/?mid=AyHkv1YO"
   },
@@ -5978,8 +6133,63 @@
     "home": "Carpi",
     "home_goals": 2,
     "id": "CteY2pBP",
+    "shots": {
+      "AS": 9,
+      "AST": 3,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "25.05.2014",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "33",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "28",
+        "home": "18",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/lanciano-Aw4xC2ks/summary/stats/?mid=CteY2pBP",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/carpi-4Mj4hjbN/lanciano-Aw4xC2ks/?mid=CteY2pBP"
   },
@@ -6238,8 +6448,63 @@
     "home": "Bari",
     "home_goals": 1,
     "id": "EFQjXRKs",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 14,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "19.05.2014",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "29",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "18",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/cittadella-C0yUqo8c/summary/stats/?mid=EFQjXRKs",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/cittadella-C0yUqo8c/?mid=EFQjXRKs"
   },
@@ -24243,8 +24508,63 @@
     "home": "Latina",
     "home_goals": 0,
     "id": "trp0TqK6",
+    "shots": {
+      "AS": 11,
+      "AST": 5,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "19.05.2014",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "18",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/latina-CrARgwBF/siena-2LOWL0b8/summary/stats/?mid=trp0TqK6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/latina-CrARgwBF/siena-2LOWL0b8/?mid=trp0TqK6"
   },
