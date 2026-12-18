@@ -14,8 +14,8 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 7492,
-  "provider_records_with_all_shots": 4139,
-  "provider_records_with_statistics": 4143,
+  "provider_records_with_all_shots": 4140,
+  "provider_records_with_statistics": 4144,
   "recovered_cells": 13164,
   "reference_matches": 36942,
   "reference_matches_still_missing_shots": 26783,
@@ -1812,15 +1812,15 @@
       "remaining_missing_shots": 93,
       "sources": {
         "flashscore": {
-          "all_shot_values": 412,
+          "all_shot_values": 413,
           "fixtures": 428,
           "inventory_complete": true,
           "inventory_shortfall": 34,
-          "last_error": "Match WrTt4pbO: Statistics were not rendered; source response needs another attempt",
+          "last_error": "Match lM6byAtB: Statistics were not rendered; source response needs another attempt",
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 412,
-          "statistics_checked": 414
+          "statistics_available": 413,
+          "statistics_checked": 415
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-18T05:27:54.489016+00:00"
+  "updated_utc": "2026-12-18T05:33:36.550095+00:00"
 }
