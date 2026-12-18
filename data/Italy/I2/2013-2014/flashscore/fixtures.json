@@ -3615,8 +3615,63 @@
     "home": "Cesena",
     "home_goals": 2,
     "id": "80KKA0oU",
+    "shots": {
+      "AS": 16,
+      "AST": 6,
+      "HS": 14,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "15.06.2014",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "10",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "25",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/latina-CrARgwBF/summary/stats/?mid=80KKA0oU",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/latina-CrARgwBF/?mid=80KKA0oU"
   },
@@ -4508,8 +4563,63 @@
     "home": "Latina",
     "home_goals": 1,
     "id": "A96n6Kgo",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 13,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "18.06.2014",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "28",
+        "home": "43",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/latina-CrARgwBF/summary/stats/?mid=A96n6Kgo",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cesena-xddf1qfh/latina-CrARgwBF/?mid=A96n6Kgo"
   },
