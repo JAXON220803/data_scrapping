@@ -6,10 +6,10 @@
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
-      "reason": "Daily request budget reached (400/400); resumes next UTC day",
-      "requests": 0,
+      "reason": "Run request budget reached (20/20)",
+      "requests": 20,
       "status": "paused_by_budget",
-      "target": "France/F2/2013-2014"
+      "target": "Italy/I2/2013-2014"
     },
     "sofascore": {
       "previous_status": "Blocked",
@@ -3828,5 +3828,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-17T23:37:42.308792+00:00"
+  "updated_utc": "2026-12-18T05:21:37.587383+00:00"
 }
