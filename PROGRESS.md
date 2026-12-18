@@ -4,7 +4,7 @@
 
 A match counts as filled only when all four shot values are present. The denominator is the originally incomplete reference matches, without counting provider duplicates.
 
-Updated: 2026-12-18T05:51:51.573166+00:00
+Updated: 2026-12-18T05:57:32.937411+00:00
 
 - Whole league-seasons selected: 115
 - Provider season tasks completed: 22/230
@@ -68,7 +68,7 @@ Updated: 2026-12-18T05:51:51.573166+00:00
 | Italy/I2/2010-2011 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
 | Italy/I2/2011-2012 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
 | Italy/I1/2012-2013 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
-| Italy/I2/2012-2013 | 0 / 0 / 0 | 424 / 52 / 0 | 462 | 0.00% |
+| Italy/I2/2012-2013 | 0 / 0 / 0 | 424 / 72 / 0 | 462 | 0.00% |
 | Italy/I2/2013-2014 | 0 / 0 / 0 | 428 / 417 / 415 | 93 | 79.87% |
 | Italy/I2/2014-2015 | 0 / 0 / 0 | 426 / 426 / 426 | 152 | 67.10% |
 | Italy/I2/2015-2016 | 0 / 0 / 0 | 427 / 427 / 427 | 154 | 66.67% |
