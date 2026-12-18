@@ -1783,11 +1783,11 @@
           "fixtures": 424,
           "inventory_complete": true,
           "inventory_shortfall": 38,
-          "last_error": null,
+          "last_error": "Match Wd6mRD4o: Statistics were not rendered; source response needs another attempt",
           "phase": "statistics",
           "reason": null,
           "statistics_available": 0,
-          "statistics_checked": 232
+          "statistics_checked": 248
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-18T06:45:53.239045+00:00"
+  "updated_utc": "2026-12-18T06:51:37.466470+00:00"
 }
