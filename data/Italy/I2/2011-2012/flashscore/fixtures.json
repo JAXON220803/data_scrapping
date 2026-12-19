@@ -348,8 +348,203 @@
     "home": "Brescia",
     "home_goals": 0,
     "id": "4WtukY3D",
+    "shots": {
+      "AS": 0,
+      "AST": 0,
+      "HS": 0,
+      "HST": 0
+    },
     "source": "flashscore",
     "source_status": "07.11.2011",
+    "statistics": [
+      {
+        "away": "0.00",
+        "home": "0.00",
+        "name": "Expected goals (xG)"
+      },
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Big chances"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Touches in opposition box"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Total shots"
+      },
+      {
+        "away": "0.00",
+        "home": "0.00",
+        "name": "Expected goals (xG)"
+      },
+      {
+        "away": "0.00",
+        "home": "0.00",
+        "name": "xG on target (xGOT)"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Shots on target"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Shots inside the box"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Shots outside the box"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Hit the woodwork"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Headed goals"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Touches in opposition box"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Passes"
+      },
+      {
+        "away": "(0%) 0",
+        "home": "0 (0%)",
+        "name": "Accurate passes"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Long passes"
+      },
+      {
+        "away": "(0%) 0",
+        "home": "0 (0%)",
+        "name": "Accurate long passes"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Passes in final third"
+      },
+      {
+        "away": "(0%) 0",
+        "home": "0 (0%)",
+        "name": "Accurate passes in final third"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Crosses"
+      },
+      {
+        "away": "(0%) 0",
+        "home": "0 (0%)",
+        "name": "Accurate crosses"
+      },
+      {
+        "away": "0.00",
+        "home": "0.00",
+        "name": "Expected assists (xA)"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Fouls"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Duels won"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Tackles"
+      },
+      {
+        "away": "(0%) 0",
+        "home": "0 (0%)",
+        "name": "Tackles won"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Interceptions"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Clearances"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Errors leading to shot"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Errors leading to goal"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/sampdoria-nJbCGx2U/summary/stats/?mid=4WtukY3D",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/sampdoria-nJbCGx2U/?mid=4WtukY3D"
   },
@@ -636,8 +831,11 @@
     "home": "Juve Stabia",
     "home_goals": 2,
     "id": "8SHhLYms",
+    "shots": {},
     "source": "flashscore",
     "source_status": "13.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albinoleffe-rVfjdq9o/juve-stabia-hKSfjtsQ/?mid=8SHhLYms"
   },
@@ -648,8 +846,11 @@
     "home": "Brescia",
     "home_goals": 0,
     "id": "8Yrz3iYC",
+    "shots": {},
     "source": "flashscore",
     "source_status": "13.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/brescia-jci0qO9B/?mid=8Yrz3iYC"
   },
@@ -1377,8 +1578,11 @@
     "home": "Livorno",
     "home_goals": 3,
     "id": "IJnvCeBQ",
+    "shots": {},
     "source": "flashscore",
     "source_status": "05.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/pescara-WW0i6v4C/?mid=IJnvCeBQ"
   },
@@ -1425,8 +1629,11 @@
     "home": "Gubbio",
     "home_goals": 0,
     "id": "ImbYPEuQ",
+    "shots": {},
     "source": "flashscore",
     "source_status": "13.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gubbio-nV1kjOZR/sassuolo-QDdvI0zl/?mid=ImbYPEuQ"
   },
@@ -1437,8 +1644,11 @@
     "home": "Sassuolo",
     "home_goals": 0,
     "id": "IqjN5glf",
+    "shots": {},
     "source": "flashscore",
     "source_status": "05.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/sassuolo-QDdvI0zl/torino-MZFZnvX4/?mid=IqjN5glf"
   },
@@ -1953,8 +2163,11 @@
     "home": "Empoli",
     "home_goals": 0,
     "id": "OdmzDydK",
+    "shots": {},
     "source": "flashscore",
     "source_status": "05.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albinoleffe-rVfjdq9o/empoli-0ESCnI1H/?mid=OdmzDydK"
   },
@@ -2037,8 +2250,11 @@
     "home": "L.R. Vicenza",
     "home_goals": 3,
     "id": "Q9gV3XI6",
+    "shots": {},
     "source": "flashscore",
     "source_status": "05.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gubbio-nV1kjOZR/vicenza-plvm35Pu/?mid=Q9gV3XI6"
   },
@@ -2187,8 +2403,11 @@
     "home": "Bari",
     "home_goals": 0,
     "id": "QuryjEl7",
+    "shots": {},
     "source": "flashscore",
     "source_status": "07.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/verona-rJVAIaHo/?mid=QuryjEl7"
   },
@@ -2649,8 +2868,11 @@
     "home": "Ascoli",
     "home_goals": 0,
     "id": "WIrXjfZ0",
+    "shots": {},
     "source": "flashscore",
     "source_status": "05.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/cittadella-C0yUqo8c/?mid=WIrXjfZ0"
   },
@@ -3588,8 +3810,11 @@
     "home": "Nocerina",
     "home_goals": 1,
     "id": "hCw67FJs",
+    "shots": {},
     "source": "flashscore",
     "source_status": "05.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/grosseto-AmqIPPO4/nocerina-8YHKEM9K/?mid=hCw67FJs"
   },
@@ -4137,8 +4362,11 @@
     "home": "Varese",
     "home_goals": 0,
     "id": "nJfR4D30",
+    "shots": {},
     "source": "flashscore",
     "source_status": "05.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/varese-vR5UXiHd/?mid=nJfR4D30"
   },
@@ -4287,8 +4515,11 @@
     "home": "Crotone",
     "home_goals": 1,
     "id": "p6lWDHtE",
+    "shots": {},
     "source": "flashscore",
     "source_status": "05.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/reggina-p0CtcHL7/?mid=p6lWDHtE"
   },
@@ -4431,8 +4662,11 @@
     "home": "Padova",
     "home_goals": 1,
     "id": "r9ttaIRK",
+    "shots": {},
     "source": "flashscore",
     "source_status": "01.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/padova-2gUwEtrE/?mid=r9ttaIRK"
   },
@@ -4785,8 +5019,11 @@
     "home": "Pescara",
     "home_goals": 1,
     "id": "ttG0JCIg",
+    "shots": {},
     "source": "flashscore",
     "source_status": "12.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/padova-2gUwEtrE/pescara-WW0i6v4C/?mid=ttG0JCIg"
   },
@@ -5319,8 +5556,11 @@
     "home": "Sampdoria",
     "home_goals": 2,
     "id": "zikOhG4l",
+    "shots": {},
     "source": "flashscore",
     "source_status": "01.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/sampdoria-nJbCGx2U/?mid=zikOhG4l"
   },
@@ -5367,8 +5607,11 @@
     "home": "Padova",
     "home_goals": 2,
     "id": "zyTA6ZYm",
+    "shots": {},
     "source": "flashscore",
     "source_status": "05.11.2011",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/juve-stabia-hKSfjtsQ/padova-2gUwEtrE/?mid=zyTA6ZYm"
   }

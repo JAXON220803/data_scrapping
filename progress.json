@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 3290,
-  "filled_cells_percent": 10.9434,
-  "filled_percent": 10.94,
+  "completed_missing_matches": 3291,
+  "filled_cells_percent": 10.9467,
+  "filled_percent": 10.9434,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 8340,
-  "provider_records_with_all_shots": 4145,
-  "provider_records_with_statistics": 4149,
-  "recovered_cells": 13164,
+  "provider_records_with_all_shots": 4146,
+  "provider_records_with_statistics": 4150,
+  "recovered_cells": 13168,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 26783,
+  "reference_matches_still_missing_shots": 26782,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -1704,24 +1704,24 @@
       }
     },
     {
-      "cells_recovered": 0,
-      "completed_missing_matches": 0,
-      "filled_percent": 0.0,
+      "cells_recovered": 4,
+      "completed_missing_matches": 1,
+      "filled_percent": 0.2165,
       "id": "Italy/I2/2011-2012",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 462,
+      "remaining_missing_shots": 461,
       "sources": {
         "flashscore": {
-          "all_shot_values": 0,
+          "all_shot_values": 1,
           "fixtures": 424,
           "inventory_complete": true,
           "inventory_shortfall": 38,
           "last_error": null,
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 0,
-          "statistics_checked": 95
+          "statistics_available": 1,
+          "statistics_checked": 112
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-19T02:15:45.214469+00:00"
+  "updated_utc": "2026-12-19T02:21:34.800630+00:00"
 }
