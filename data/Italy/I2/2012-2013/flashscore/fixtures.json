@@ -876,8 +876,11 @@
     "home": "Novara",
     "home_goals": 1,
     "id": "8nocs0EP",
+    "shots": {},
     "source": "flashscore",
     "source_status": "18.05.2013",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lanciano-Aw4xC2ks/novara-rPRQmc5D/?mid=8nocs0EP"
   },
@@ -1338,8 +1341,11 @@
     "home": "Sassuolo",
     "home_goals": 1,
     "id": "ET1fNvNg",
+    "shots": {},
     "source": "flashscore",
     "source_status": "18.05.2013",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/livorno-0zxhbdWT/sassuolo-QDdvI0zl/?mid=ET1fNvNg"
   },
@@ -1635,8 +1641,11 @@
     "home": "Verona",
     "home_goals": 0,
     "id": "I18oP0hs",
+    "shots": {},
     "source": "flashscore",
     "source_status": "18.05.2013",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/verona-rJVAIaHo/?mid=I18oP0hs"
   },
@@ -1812,8 +1821,33 @@
     "home": "Brescia",
     "home_goals": 1,
     "id": "KIb6WIRc",
+    "shots": {
+      "AS": 1,
+      "AST": 1,
+      "HS": 1,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "22.05.2013",
+    "statistics": [
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Shots on target"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/livorno-0zxhbdWT/summary/stats/?mid=KIb6WIRc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/livorno-0zxhbdWT/?mid=KIb6WIRc"
   },
@@ -2091,8 +2125,11 @@
     "home": "Cittadella",
     "home_goals": 1,
     "id": "MVMFUMUJ",
+    "shots": {},
     "source": "flashscore",
     "source_status": "18.05.2013",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/cittadella-C0yUqo8c/?mid=MVMFUMUJ"
   },
@@ -2133,8 +2170,11 @@
     "home": "Ternana",
     "home_goals": 2,
     "id": "Mg52LIi6",
+    "shots": {},
     "source": "flashscore",
     "source_status": "18.05.2013",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/padova-2gUwEtrE/ternana-zVUNUKkf/?mid=Mg52LIi6"
   },
@@ -3075,8 +3115,11 @@
     "home": "Crotone",
     "home_goals": 3,
     "id": "W4CkOK7m",
+    "shots": {},
     "source": "flashscore",
     "source_status": "19.05.2013",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/juve-stabia-hKSfjtsQ/?mid=W4CkOK7m"
   },
@@ -3491,8 +3534,11 @@
     "home": "Novara",
     "home_goals": 1,
     "id": "b9cAVxs4",
+    "shots": {},
     "source": "flashscore",
     "source_status": "22.05.2013",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/novara-rPRQmc5D/?mid=b9cAVxs4"
   },
@@ -3968,8 +4014,11 @@
     "home": "Brescia",
     "home_goals": 2,
     "id": "fqcFIGyP",
+    "shots": {},
     "source": "flashscore",
     "source_status": "18.05.2013",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/varese-vR5UXiHd/?mid=fqcFIGyP"
   },
@@ -4025,8 +4074,11 @@
     "home": "Empoli",
     "home_goals": 4,
     "id": "fyiJTGBG",
+    "shots": {},
     "source": "flashscore",
     "source_status": "26.05.2013",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/novara-rPRQmc5D/?mid=fyiJTGBG"
   },
@@ -4142,8 +4194,11 @@
     "home": "Spezia",
     "home_goals": 1,
     "id": "hK0bMbx0",
+    "shots": {},
     "source": "flashscore",
     "source_status": "18.05.2013",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/spezia-re6VD39b/?mid=hK0bMbx0"
   },
@@ -5159,8 +5214,11 @@
     "home": "L.R. Vicenza",
     "home_goals": 0,
     "id": "r9gBJdMI",
+    "shots": {},
     "source": "flashscore",
     "source_status": "18.05.2013",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/reggina-p0CtcHL7/vicenza-plvm35Pu/?mid=r9gBJdMI"
   },
@@ -5186,8 +5244,33 @@
     "home": "Empoli",
     "home_goals": 1,
     "id": "rD5Vdr6i",
+    "shots": {
+      "AS": 1,
+      "AST": 1,
+      "HS": 1,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "29.05.2013",
+    "statistics": [
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Shots on target"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/livorno-0zxhbdWT/summary/stats/?mid=rD5Vdr6i",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/livorno-0zxhbdWT/?mid=rD5Vdr6i"
   },
@@ -5528,8 +5611,11 @@
     "home": "Livorno",
     "home_goals": 1,
     "id": "tYnFUddA",
+    "shots": {},
     "source": "flashscore",
     "source_status": "26.05.2013",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/livorno-0zxhbdWT/?mid=tYnFUddA"
   },
