@@ -9,13 +9,13 @@
       "reason": "Run request budget reached (20/20)",
       "requests": 20,
       "status": "paused_by_budget",
-      "target": "Italy/I2/2012-2013"
+      "target": "Italy/I2/2011-2012"
     }
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
-  "provider_fixture_records": 7916,
-  "provider_records_with_all_shots": 4144,
-  "provider_records_with_statistics": 4148,
+  "provider_fixture_records": 8340,
+  "provider_records_with_all_shots": 4145,
+  "provider_records_with_statistics": 4149,
   "recovered_cells": 13164,
   "reference_matches": 36942,
   "reference_matches_still_missing_shots": 26783,
@@ -1714,14 +1714,14 @@
       "sources": {
         "flashscore": {
           "all_shot_values": 0,
-          "fixtures": 0,
-          "inventory_complete": false,
-          "inventory_shortfall": null,
+          "fixtures": 424,
+          "inventory_complete": true,
+          "inventory_shortfall": 38,
           "last_error": null,
-          "phase": "inventory",
+          "phase": "statistics",
           "reason": null,
           "statistics_available": 0,
-          "statistics_checked": 0
+          "statistics_checked": 15
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -1779,15 +1779,15 @@
       "remaining_missing_shots": 462,
       "sources": {
         "flashscore": {
-          "all_shot_values": 2,
+          "all_shot_values": 3,
           "fixtures": 424,
           "inventory_complete": true,
           "inventory_shortfall": 38,
           "last_error": "Match Wd6mRD4o: Statistics were not rendered; source response needs another attempt",
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 2,
-          "statistics_checked": 422
+          "statistics_available": 3,
+          "statistics_checked": 423
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-19T01:45:56.499707+00:00"
+  "updated_utc": "2026-12-19T01:51:41.752900+00:00"
 }

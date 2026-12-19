@@ -2053,8 +2053,33 @@
     "home": "Livorno",
     "home_goals": 1,
     "id": "M34Ze2Lc",
+    "shots": {
+      "AS": 0,
+      "AST": 0,
+      "HS": 1,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "02.06.2013",
+    "statistics": [
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Shots on target"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/livorno-0zxhbdWT/summary/stats/?mid=M34Ze2Lc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/livorno-0zxhbdWT/?mid=M34Ze2Lc"
   },
