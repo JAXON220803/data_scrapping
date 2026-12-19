@@ -6,7 +6,7 @@
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
-      "reason": "Run request budget reached (20/20)",
+      "reason": "Daily request budget reached (400/400); resumes next UTC day",
       "requests": 20,
       "status": "paused_by_budget",
       "target": "Italy/I2/2011-2012"
@@ -1721,7 +1721,7 @@
           "phase": "statistics",
           "reason": null,
           "statistics_available": 1,
-          "statistics_checked": 272
+          "statistics_checked": 292
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-19T03:10:07.459393+00:00"
+  "updated_utc": "2026-12-19T03:16:08.626465+00:00"
 }
