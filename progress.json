@@ -9,7 +9,7 @@
       "reason": "Run request budget reached (20/20)",
       "requests": 20,
       "status": "paused_by_budget",
-      "target": "Italy/I2/2013-2014"
+      "target": "Italy/I2/2011-2012"
     }
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
@@ -1721,7 +1721,7 @@
           "phase": "statistics",
           "reason": null,
           "statistics_available": 1,
-          "statistics_checked": 292
+          "statistics_checked": 293
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -1816,7 +1816,7 @@
           "fixtures": 428,
           "inventory_complete": true,
           "inventory_shortfall": 34,
-          "last_error": "Match WrTt4pbO: Statistics were not rendered; source response needs another attempt",
+          "last_error": "Match lM6byAtB: Statistics were not rendered; source response needs another attempt",
           "phase": "statistics",
           "reason": null,
           "statistics_available": 415,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-20T02:05:34.765729+00:00"
+  "updated_utc": "2026-12-20T02:11:54.074839+00:00"
 }
