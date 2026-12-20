@@ -162,8 +162,11 @@
     "home": "AlbinoLeffe",
     "home_goals": 1,
     "id": "0vQ4oBas",
+    "shots": {},
     "source": "flashscore",
     "source_status": "21.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albinoleffe-rVfjdq9o/juve-stabia-hKSfjtsQ/?mid=0vQ4oBas"
   },
@@ -312,8 +315,11 @@
     "home": "Sampdoria",
     "home_goals": 2,
     "id": "46uX3ALP",
+    "shots": {},
     "source": "flashscore",
     "source_status": "28.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/sampdoria-nJbCGx2U/?mid=46uX3ALP"
   },
@@ -828,8 +834,11 @@
     "home": "Ascoli",
     "home_goals": 3,
     "id": "82ttqLID",
+    "shots": {},
     "source": "flashscore",
     "source_status": "21.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ascoli-hd6UOqvB/brescia-jci0qO9B/?mid=82ttqLID"
   },
@@ -945,8 +954,11 @@
     "home": "Crotone",
     "home_goals": 3,
     "id": "8fUxt7TI",
+    "shots": {},
     "source": "flashscore",
     "source_status": "21.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/crotone-d8H0SxkJ/verona-rJVAIaHo/?mid=8fUxt7TI"
   },
@@ -1260,8 +1272,11 @@
     "home": "L.R. Vicenza",
     "home_goals": 1,
     "id": "CSzUsTb6",
+    "shots": {},
     "source": "flashscore",
     "source_status": "21.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/sampdoria-nJbCGx2U/vicenza-plvm35Pu/?mid=CSzUsTb6"
   },
@@ -1383,8 +1398,11 @@
     "home": "Brescia",
     "home_goals": 1,
     "id": "EJNMipDO",
+    "shots": {},
     "source": "flashscore",
     "source_status": "27.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/brescia-jci0qO9B/sassuolo-QDdvI0zl/?mid=EJNMipDO"
   },
@@ -2304,8 +2322,11 @@
     "home": "Sassuolo",
     "home_goals": 0,
     "id": "OIYxjiiQ",
+    "shots": {},
     "source": "flashscore",
     "source_status": "21.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gubbio-nV1kjOZR/sassuolo-QDdvI0zl/?mid=OIYxjiiQ"
   },
@@ -2415,8 +2436,11 @@
     "home": "Verona",
     "home_goals": 0,
     "id": "OjM3blqm",
+    "shots": {},
     "source": "flashscore",
     "source_status": "27.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/verona-rJVAIaHo/?mid=OjM3blqm"
   },
@@ -2517,8 +2541,11 @@
     "home": "Padova",
     "home_goals": 0,
     "id": "QBxMqkUg",
+    "shots": {},
     "source": "flashscore",
     "source_status": "20.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/padova-2gUwEtrE/pescara-WW0i6v4C/?mid=QBxMqkUg"
   },
@@ -3066,8 +3093,11 @@
     "home": "Varese",
     "home_goals": 1,
     "id": "UeZYjXyK",
+    "shots": {},
     "source": "flashscore",
     "source_status": "23.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/grosseto-AmqIPPO4/varese-vR5UXiHd/?mid=UeZYjXyK"
   },
@@ -3579,8 +3609,11 @@
     "home": "Nocerina",
     "home_goals": 0,
     "id": "YyxQr9q0",
+    "shots": {},
     "source": "flashscore",
     "source_status": "21.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/nocerina-8YHKEM9K/reggina-p0CtcHL7/?mid=YyxQr9q0"
   },
@@ -4107,8 +4140,203 @@
     "home": "Bari",
     "home_goals": 0,
     "id": "fiQYtmEC",
+    "shots": {
+      "AS": 0,
+      "AST": 0,
+      "HS": 0,
+      "HST": 0
+    },
     "source": "flashscore",
     "source_status": "21.04.2012",
+    "statistics": [
+      {
+        "away": "0.00",
+        "home": "0.00",
+        "name": "Expected goals (xG)"
+      },
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Big chances"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Touches in opposition box"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Total shots"
+      },
+      {
+        "away": "0.00",
+        "home": "0.00",
+        "name": "Expected goals (xG)"
+      },
+      {
+        "away": "0.00",
+        "home": "0.00",
+        "name": "xG on target (xGOT)"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Shots on target"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Shots inside the box"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Shots outside the box"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Hit the woodwork"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Headed goals"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Touches in opposition box"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Free kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Passes"
+      },
+      {
+        "away": "(0%) 0",
+        "home": "0 (0%)",
+        "name": "Accurate passes"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Long passes"
+      },
+      {
+        "away": "(0%) 0",
+        "home": "0 (0%)",
+        "name": "Accurate long passes"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Passes in final third"
+      },
+      {
+        "away": "(0%) 0",
+        "home": "0 (0%)",
+        "name": "Accurate passes in final third"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Crosses"
+      },
+      {
+        "away": "(0%) 0",
+        "home": "0 (0%)",
+        "name": "Accurate crosses"
+      },
+      {
+        "away": "0.00",
+        "home": "0.00",
+        "name": "Expected assists (xA)"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Fouls"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Duels won"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Tackles"
+      },
+      {
+        "away": "(0%) 0",
+        "home": "0 (0%)",
+        "name": "Tackles won"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Interceptions"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Clearances"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Errors leading to shot"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Errors leading to goal"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/torino-MZFZnvX4/summary/stats/?mid=fiQYtmEC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/torino-MZFZnvX4/?mid=fiQYtmEC"
   },
@@ -4344,8 +4572,11 @@
     "home": "Livorno",
     "home_goals": 1,
     "id": "j5zViDMD",
+    "shots": {},
     "source": "flashscore",
     "source_status": "24.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cittadella-C0yUqo8c/livorno-0zxhbdWT/?mid=j5zViDMD"
   },
@@ -5166,8 +5397,11 @@
     "home": "Empoli",
     "home_goals": 1,
     "id": "r3F9pVEm",
+    "shots": {},
     "source": "flashscore",
     "source_status": "21.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/empoli-0ESCnI1H/modena-MBn63swN/?mid=r3F9pVEm"
   },
@@ -5793,8 +6027,11 @@
     "home": "Verona",
     "home_goals": 4,
     "id": "veftqUCd",
+    "shots": {},
     "source": "flashscore",
     "source_status": "14.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/bari-xIkUr2vO/verona-rJVAIaHo/?mid=veftqUCd"
   },
@@ -5892,8 +6129,11 @@
     "home": "Torino",
     "home_goals": 1,
     "id": "xCwAjCKM",
+    "shots": {},
     "source": "flashscore",
     "source_status": "25.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/reggina-p0CtcHL7/torino-MZFZnvX4/?mid=xCwAjCKM"
   },
@@ -6243,8 +6483,11 @@
     "home": "Modena",
     "home_goals": 2,
     "id": "zkrYpsl1",
+    "shots": {},
     "source": "flashscore",
     "source_status": "14.04.2012",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/modena-MBn63swN/varese-vR5UXiHd/?mid=zkrYpsl1"
   },
