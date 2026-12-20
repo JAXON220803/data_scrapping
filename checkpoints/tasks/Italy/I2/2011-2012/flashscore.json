@@ -1,6 +1,7 @@
 {
   "inventory_complete": true,
   "next_page": 0,
-  "phase": "statistics",
+  "phase": "done",
+  "reason": "all_source_fixtures_checked",
   "signature": "cda5727461a8bad2249cc44be625ef1af5214dcdaabfa368dfe092d961e0b673"
 }

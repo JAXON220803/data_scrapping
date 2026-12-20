@@ -4,11 +4,11 @@
 
 A match counts as filled only when all four shot values are present. The denominator is the originally incomplete reference matches, without counting provider duplicates.
 
-Updated: 2026-12-20T02:47:04.830568+00:00
+Updated: 2026-12-20T02:53:27.758833+00:00
 
 - Whole league-seasons selected: 115
-- Provider season tasks completed: 22/230
-- Provider match records downloaded: 8340
+- Provider season tasks completed: 23/230
+- Provider match records downloaded: 8667
 - Provider records with all four shot values: 4147
 - Previously empty reference cells recovered: 13172
 - Reference matches still missing shot values: 26781
@@ -65,8 +65,8 @@ Updated: 2026-12-20T02:47:04.830568+00:00
 | Greece/G1/2017-2018 | 0 / 0 / 0 | 0 / 0 / 0 | 2 | 0.00% |
 | Greece/G1/2018-2019 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
 | Greece/G1/2023-2024 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
-| Italy/I2/2010-2011 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
-| Italy/I2/2011-2012 | 0 / 0 / 0 | 424 / 410 / 2 | 460 | 0.43% |
+| Italy/I2/2010-2011 | 0 / 0 / 0 | 327 / 0 / 0 | 462 | 0.00% |
+| Italy/I2/2011-2012 | 0 / 0 / 0 | 424 / 424 / 2 | 460 | 0.43% |
 | Italy/I1/2012-2013 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
 | Italy/I2/2012-2013 | 0 / 0 / 0 | 424 / 423 / 3 | 462 | 0.00% |
 | Italy/I2/2013-2014 | 0 / 0 / 0 | 428 / 417 / 415 | 93 | 79.87% |
