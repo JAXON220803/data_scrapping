@@ -4,7 +4,7 @@
 
 A match counts as filled only when all four shot values are present. The denominator is the originally incomplete reference matches, without counting provider duplicates.
 
-Updated: 2026-12-20T02:59:30.989608+00:00
+Updated: 2026-12-20T03:05:50.024092+00:00
 
 - Whole league-seasons selected: 115
 - Provider season tasks completed: 23/230
@@ -65,7 +65,7 @@ Updated: 2026-12-20T02:59:30.989608+00:00
 | Greece/G1/2017-2018 | 0 / 0 / 0 | 0 / 0 / 0 | 2 | 0.00% |
 | Greece/G1/2018-2019 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
 | Greece/G1/2023-2024 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
-| Italy/I2/2010-2011 | 0 / 0 / 0 | 426 / 14 / 0 | 462 | 0.00% |
+| Italy/I2/2010-2011 | 0 / 0 / 0 | 426 / 34 / 0 | 462 | 0.00% |
 | Italy/I2/2011-2012 | 0 / 0 / 0 | 424 / 424 / 2 | 460 | 0.43% |
 | Italy/I1/2012-2013 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
 | Italy/I2/2012-2013 | 0 / 0 / 0 | 424 / 423 / 3 | 462 | 0.00% |
