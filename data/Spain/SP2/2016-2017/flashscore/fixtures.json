@@ -107,6 +107,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/tenerife-IHv6nz80/?mid=0U7WCXJt"
   },
+  "0foVxCKJ": {
+    "away": "Mirandes",
+    "away_goals": 1,
+    "date": "2016-09-22",
+    "home": "Girona",
+    "home_goals": 1,
+    "id": "0foVxCKJ",
+    "source": "flashscore",
+    "source_status": "22.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/mirandes-48Z7G1Sf/?mid=0foVxCKJ"
+  },
   "0nRN9yS6": {
     "away": "Alcorcon",
     "away_goals": 0,
@@ -130,6 +142,18 @@
     "source_status": "06.05.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/mallorca-4jDQxrbf/?mid=0tYWy9Tk"
+  },
+  "0z1Np0Ic": {
+    "away": "Reus FCR",
+    "away_goals": 0,
+    "date": "2016-10-02",
+    "home": "Girona",
+    "home_goals": 1,
+    "id": "0z1Np0Ic",
+    "source": "flashscore",
+    "source_status": "02.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/reus-fc-reddis-IDGLjl6p/?mid=0z1Np0Ic"
   },
   "25hdrBjM": {
     "away": "Zaragoza",
@@ -179,6 +203,42 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/tenerife-IHv6nz80/zaragoza-za7D2lO5/?mid=2Jm9E5Cr"
   },
+  "2ZDm8fGL": {
+    "away": "Cadiz CF",
+    "away_goals": 1,
+    "date": "2016-10-16",
+    "home": "Tenerife",
+    "home_goals": 1,
+    "id": "2ZDm8fGL",
+    "source": "flashscore",
+    "source_status": "16.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/tenerife-IHv6nz80/?mid=2ZDm8fGL"
+  },
+  "2acvsIHM": {
+    "away": "Almeria",
+    "away_goals": 0,
+    "date": "2016-10-01",
+    "home": "Huesca",
+    "home_goals": 2,
+    "id": "2acvsIHM",
+    "source": "flashscore",
+    "source_status": "01.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/huesca-UytPaaEP/?mid=2acvsIHM"
+  },
+  "2cdzajw8": {
+    "away": "Valladolid",
+    "away_goals": 2,
+    "date": "2016-10-16",
+    "home": "Gimnastic",
+    "home_goals": 1,
+    "id": "2cdzajw8",
+    "source": "flashscore",
+    "source_status": "16.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/valladolid-zkpajjvm/?mid=2cdzajw8"
+  },
   "2kUUKMi5": {
     "away": "Lugo",
     "away_goals": 1,
@@ -190,6 +250,97 @@
     "source_status": "11.03.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/mallorca-4jDQxrbf/?mid=2kUUKMi5"
+  },
+  "2sK04iEf": {
+    "away": "Cadiz CF",
+    "away_goals": 0,
+    "date": "2016-09-17",
+    "home": "Reus FCR",
+    "home_goals": 1,
+    "id": "2sK04iEf",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 9,
+      "HST": 2
+    },
+    "source": "flashscore",
+    "source_status": "17.09.2016",
+    "statistics": [
+      {
+        "away": "35%",
+        "home": "65%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/reus-fc-reddis-IDGLjl6p/summary/stats/?mid=2sK04iEf",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/reus-fc-reddis-IDGLjl6p/?mid=2sK04iEf"
+  },
+  "2uZdUvYG": {
+    "away": "Levante",
+    "away_goals": 1,
+    "date": "2016-09-24",
+    "home": "Elche",
+    "home_goals": 0,
+    "id": "2uZdUvYG",
+    "source": "flashscore",
+    "source_status": "24.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/levante-G8FL0ShI/?mid=2uZdUvYG"
+  },
+  "2wUlmgvd": {
+    "away": "Gimnastic",
+    "away_goals": 4,
+    "date": "2016-10-08",
+    "home": "Elche",
+    "home_goals": 4,
+    "id": "2wUlmgvd",
+    "source": "flashscore",
+    "source_status": "08.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/gimnastic-de-tarragona-WSv960Hk/?mid=2wUlmgvd"
   },
   "4A0j4XOG": {
     "away": "UCAM Murcia",
@@ -263,6 +414,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/valladolid-zkpajjvm/?mid=4OLrbpS1"
   },
+  "4SJ9dcH9": {
+    "away": "Tenerife",
+    "away_goals": 0,
+    "date": "2016-10-08",
+    "home": "Reus FCR",
+    "home_goals": 0,
+    "id": "4SJ9dcH9",
+    "source": "flashscore",
+    "source_status": "08.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/tenerife-IHv6nz80/?mid=4SJ9dcH9"
+  },
   "4bvzfYVi": {
     "away": "Sevilla FC B",
     "away_goals": 0,
@@ -334,6 +497,18 @@
     "source_status": "03.12.2016",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/zaragoza-za7D2lO5/?mid=67ncbY4m"
+  },
+  "6BztkF9q": {
+    "away": "Levante",
+    "away_goals": 2,
+    "date": "2016-10-09",
+    "home": "Almeria",
+    "home_goals": 2,
+    "id": "6BztkF9q",
+    "source": "flashscore",
+    "source_status": "09.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/levante-G8FL0ShI/?mid=6BztkF9q"
   },
   "6Hoo7Zvb": {
     "away": "Mallorca",
@@ -407,6 +582,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/rayo-vallecano-8bcjFy6O/?mid=6RAvBBlg"
   },
+  "6VMG7rs8": {
+    "away": "Elche",
+    "away_goals": 3,
+    "date": "2016-10-16",
+    "home": "Zaragoza",
+    "home_goals": 1,
+    "id": "6VMG7rs8",
+    "source": "flashscore",
+    "source_status": "16.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/zaragoza-za7D2lO5/?mid=6VMG7rs8"
+  },
   "6XVmXe6l": {
     "away": "Elche",
     "away_goals": 1,
@@ -454,6 +641,42 @@
     "source_status": "14.06.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/huesca-UytPaaEP/?mid=6eS5MnNI"
+  },
+  "6eUDUmSa": {
+    "away": "Sevilla FC B",
+    "away_goals": 0,
+    "date": "2016-09-21",
+    "home": "Levante",
+    "home_goals": 1,
+    "id": "6eUDUmSa",
+    "source": "flashscore",
+    "source_status": "21.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/sevilla-dY03Jvn2/?mid=6eUDUmSa"
+  },
+  "6iGeP78A": {
+    "away": "Elche",
+    "away_goals": 2,
+    "date": "2016-11-06",
+    "home": "Numancia",
+    "home_goals": 2,
+    "id": "6iGeP78A",
+    "source": "flashscore",
+    "source_status": "06.11.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/numancia-I7HizxOs/?mid=6iGeP78A"
+  },
+  "6ifQ9S8N": {
+    "away": "Huesca",
+    "away_goals": 0,
+    "date": "2016-11-05",
+    "home": "Cadiz CF",
+    "home_goals": 1,
+    "id": "6ifQ9S8N",
+    "source": "flashscore",
+    "source_status": "05.11.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/huesca-UytPaaEP/?mid=6ifQ9S8N"
   },
   "6m2wKRlL": {
     "away": "Alcorcon",
@@ -527,6 +750,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/gimnastic-de-tarragona-WSv960Hk/?mid=6y2PKGhb"
   },
+  "80bqF8SC": {
+    "away": "Reus FCR",
+    "away_goals": 1,
+    "date": "2016-09-22",
+    "home": "Oviedo",
+    "home_goals": 0,
+    "id": "80bqF8SC",
+    "source": "flashscore",
+    "source_status": "22.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/reus-fc-reddis-IDGLjl6p/?mid=80bqF8SC"
+  },
   "8CYdI8E9": {
     "away": "Valladolid",
     "away_goals": 3,
@@ -538,6 +773,18 @@
     "source_status": "18.02.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ucam-murcia-G2F5XzYm/valladolid-zkpajjvm/?mid=8CYdI8E9"
+  },
+  "8MHa7ZnP": {
+    "away": "Zaragoza",
+    "away_goals": 0,
+    "date": "2016-10-23",
+    "home": "Valladolid",
+    "home_goals": 0,
+    "id": "8MHa7ZnP",
+    "source": "flashscore",
+    "source_status": "23.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/valladolid-zkpajjvm/zaragoza-za7D2lO5/?mid=8MHa7ZnP"
   },
   "8W6M4zSJ": {
     "away": "Levante",
@@ -611,6 +858,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/gimnastic-de-tarragona-WSv960Hk/?mid=8rghqiyG"
   },
+  "8tEyNdQj": {
+    "away": "Numancia",
+    "away_goals": 2,
+    "date": "2016-10-02",
+    "home": "Oviedo",
+    "home_goals": 2,
+    "id": "8tEyNdQj",
+    "source": "flashscore",
+    "source_status": "02.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/real-oviedo-SzYzw34K/?mid=8tEyNdQj"
+  },
   "8x0JHG61": {
     "away": "Huesca",
     "away_goals": 2,
@@ -623,6 +882,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/rayo-vallecano-8bcjFy6O/?mid=8x0JHG61"
   },
+  "8zLvAGo9": {
+    "away": "Numancia",
+    "away_goals": 3,
+    "date": "2016-10-16",
+    "home": "Rayo Vallecano",
+    "home_goals": 3,
+    "id": "8zLvAGo9",
+    "source": "flashscore",
+    "source_status": "16.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/rayo-vallecano-8bcjFy6O/?mid=8zLvAGo9"
+  },
   "A1pIxIrR": {
     "away": "Cordoba",
     "away_goals": 1,
@@ -634,6 +905,30 @@
     "source_status": "20.11.2016",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/mirandes-48Z7G1Sf/?mid=A1pIxIrR"
+  },
+  "A5K5cw23": {
+    "away": "Girona",
+    "away_goals": 0,
+    "date": "2016-10-09",
+    "home": "Cadiz CF",
+    "home_goals": 0,
+    "id": "A5K5cw23",
+    "source": "flashscore",
+    "source_status": "09.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/girona-nNNpcUSL/?mid=A5K5cw23"
+  },
+  "A5Y0TbmN": {
+    "away": "Alcorcon",
+    "away_goals": 1,
+    "date": "2016-09-24",
+    "home": "Sevilla FC B",
+    "home_goals": 1,
+    "id": "A5Y0TbmN",
+    "source": "flashscore",
+    "source_status": "24.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/sevilla-dY03Jvn2/?mid=A5Y0TbmN"
   },
   "A9SNoP8k": {
     "away": "Girona",
@@ -731,6 +1026,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/ucam-murcia-G2F5XzYm/?mid=Ae90tUJr"
   },
+  "AukAfynM": {
+    "away": "Lugo",
+    "away_goals": 2,
+    "date": "2016-10-09",
+    "home": "Mirandes",
+    "home_goals": 2,
+    "id": "AukAfynM",
+    "source": "flashscore",
+    "source_status": "09.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/mirandes-48Z7G1Sf/?mid=AukAfynM"
+  },
   "C0wWQlKe": {
     "away": "Levante",
     "away_goals": 1,
@@ -803,6 +1110,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/zaragoza-za7D2lO5/?mid=CQt45SZR"
   },
+  "CUGiQmg4": {
+    "away": "Sevilla FC B",
+    "away_goals": 0,
+    "date": "2016-11-05",
+    "home": "Valladolid",
+    "home_goals": 2,
+    "id": "CUGiQmg4",
+    "source": "flashscore",
+    "source_status": "05.11.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/sevilla-dY03Jvn2/valladolid-zkpajjvm/?mid=CUGiQmg4"
+  },
   "Cfns8FPi": {
     "away": "Almeria",
     "away_goals": 0,
@@ -814,6 +1133,18 @@
     "source_status": "04.06.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/getafe-dboeiWOt/?mid=Cfns8FPi"
+  },
+  "ClDV1DAn": {
+    "away": "Sevilla FC B",
+    "away_goals": 2,
+    "date": "2016-10-22",
+    "home": "Numancia",
+    "home_goals": 1,
+    "id": "ClDV1DAn",
+    "source": "flashscore",
+    "source_status": "22.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/sevilla-dY03Jvn2/?mid=ClDV1DAn"
   },
   "CnzqNi1U": {
     "away": "Girona",
@@ -862,6 +1193,18 @@
     "source_status": "13.05.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/rayo-vallecano-8bcjFy6O/?mid=CvGuZlTE"
+  },
+  "CzYdmEeg": {
+    "away": "UCAM Murcia",
+    "away_goals": 2,
+    "date": "2016-10-23",
+    "home": "Cadiz CF",
+    "home_goals": 2,
+    "id": "CzYdmEeg",
+    "source": "flashscore",
+    "source_status": "23.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/ucam-murcia-G2F5XzYm/?mid=CzYdmEeg"
   },
   "E7hpGh7T": {
     "away": "Tenerife",
@@ -971,6 +1314,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/reus-fc-reddis-IDGLjl6p/?mid=EZj9vvEE"
   },
+  "EckZyWZP": {
+    "away": "Mallorca",
+    "away_goals": 0,
+    "date": "2016-09-22",
+    "home": "Tenerife",
+    "home_goals": 0,
+    "id": "EckZyWZP",
+    "source": "flashscore",
+    "source_status": "22.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/tenerife-IHv6nz80/?mid=EckZyWZP"
+  },
   "EeSqiHcK": {
     "away": "Oviedo",
     "away_goals": 1,
@@ -1019,6 +1374,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/tenerife-IHv6nz80/ucam-murcia-G2F5XzYm/?mid=Ew7AJxxk"
   },
+  "G2NrS9Oi": {
+    "away": "Zaragoza",
+    "away_goals": 2,
+    "date": "2016-11-05",
+    "home": "Mallorca",
+    "home_goals": 2,
+    "id": "G2NrS9Oi",
+    "source": "flashscore",
+    "source_status": "05.11.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/zaragoza-za7D2lO5/?mid=G2NrS9Oi"
+  },
   "G4GPk1Ip": {
     "away": "Mirandes",
     "away_goals": 0,
@@ -1030,6 +1397,18 @@
     "source_status": "11.12.2016",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/valladolid-zkpajjvm/?mid=G4GPk1Ip"
+  },
+  "G6wFzGfj": {
+    "away": "Sevilla FC B",
+    "away_goals": 1,
+    "date": "2016-10-01",
+    "home": "Gimnastic",
+    "home_goals": 1,
+    "id": "G6wFzGfj",
+    "source": "flashscore",
+    "source_status": "01.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/sevilla-dY03Jvn2/?mid=G6wFzGfj"
   },
   "GEDaextn": {
     "away": "Numancia",
@@ -1054,6 +1433,18 @@
     "source_status": "08.04.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/lugo-IJTeVFYq/?mid=GEmqioY0"
+  },
+  "GSUDqWfI": {
+    "away": "Alcorcon",
+    "away_goals": 0,
+    "date": "2016-10-23",
+    "home": "Mallorca",
+    "home_goals": 1,
+    "id": "GSUDqWfI",
+    "source": "flashscore",
+    "source_status": "23.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/mallorca-4jDQxrbf/?mid=GSUDqWfI"
   },
   "Gbme7l5F": {
     "away": "UCAM Murcia",
@@ -1091,6 +1482,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/tenerife-IHv6nz80/?mid=Ghf4ZL6b"
   },
+  "GtfO1hgk": {
+    "away": "Mirandes",
+    "away_goals": 0,
+    "date": "2016-10-15",
+    "home": "Huesca",
+    "home_goals": 3,
+    "id": "GtfO1hgk",
+    "source": "flashscore",
+    "source_status": "15.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/mirandes-48Z7G1Sf/?mid=GtfO1hgk"
+  },
   "GxKzsXZC": {
     "away": "Lugo",
     "away_goals": 2,
@@ -1114,6 +1517,18 @@
     "source_status": "18.12.2016",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/sevilla-dY03Jvn2/?mid=I3VS70vT"
+  },
+  "IBeSqKX3": {
+    "away": "Getafe",
+    "away_goals": 0,
+    "date": "2016-10-02",
+    "home": "Tenerife",
+    "home_goals": 0,
+    "id": "IBeSqKX3",
+    "source": "flashscore",
+    "source_status": "02.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/tenerife-IHv6nz80/?mid=IBeSqKX3"
   },
   "IJ5d0kBE": {
     "away": "Valladolid",
@@ -1199,6 +1614,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/zaragoza-za7D2lO5/?mid=IgvAWDiA"
   },
+  "IiagAJto": {
+    "away": "Rayo Vallecano",
+    "away_goals": 1,
+    "date": "2016-09-25",
+    "home": "Reus FCR",
+    "home_goals": 1,
+    "id": "IiagAJto",
+    "source": "flashscore",
+    "source_status": "25.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/rayo-vallecano-8bcjFy6O/reus-fc-reddis-IDGLjl6p/?mid=IiagAJto"
+  },
   "IqVPDvc6": {
     "away": "Mirandes",
     "away_goals": 1,
@@ -1223,6 +1650,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/real-oviedo-SzYzw34K/?mid=IqkmZCCF"
   },
+  "K0y5ohQ5": {
+    "away": "Huesca",
+    "away_goals": 1,
+    "date": "2016-10-22",
+    "home": "Getafe",
+    "home_goals": 1,
+    "id": "K0y5ohQ5",
+    "source": "flashscore",
+    "source_status": "22.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/huesca-UytPaaEP/?mid=K0y5ohQ5"
+  },
   "KAQRrg50": {
     "away": "Mallorca",
     "away_goals": 0,
@@ -1246,6 +1685,30 @@
     "source_status": "16.12.2016",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/reus-fc-reddis-IDGLjl6p/?mid=KCHf3Knp"
+  },
+  "KEGw0iua": {
+    "away": "Rayo Vallecano",
+    "away_goals": 2,
+    "date": "2016-10-29",
+    "home": "Tenerife",
+    "home_goals": 3,
+    "id": "KEGw0iua",
+    "source": "flashscore",
+    "source_status": "29.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/rayo-vallecano-8bcjFy6O/tenerife-IHv6nz80/?mid=KEGw0iua"
+  },
+  "KEvplZOk": {
+    "away": "Alcorcon",
+    "away_goals": 0,
+    "date": "2016-10-08",
+    "home": "Valladolid",
+    "home_goals": 2,
+    "id": "KEvplZOk",
+    "source": "flashscore",
+    "source_status": "08.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/valladolid-zkpajjvm/?mid=KEvplZOk"
   },
   "KG76KIMr": {
     "away": "Valladolid",
@@ -1355,6 +1818,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/valladolid-zkpajjvm/?mid=KvAE8nG2"
   },
+  "KvS1Xkrs": {
+    "away": "Almeria",
+    "away_goals": 0,
+    "date": "2016-09-21",
+    "home": "UCAM Murcia",
+    "home_goals": 4,
+    "id": "KvS1Xkrs",
+    "source": "flashscore",
+    "source_status": "21.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/ucam-murcia-G2F5XzYm/?mid=KvS1Xkrs"
+  },
+  "KzhECUO4": {
+    "away": "Tenerife",
+    "away_goals": 1,
+    "date": "2016-11-05",
+    "home": "Girona",
+    "home_goals": 1,
+    "id": "KzhECUO4",
+    "source": "flashscore",
+    "source_status": "05.11.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/tenerife-IHv6nz80/?mid=KzhECUO4"
+  },
   "M17FCOPc": {
     "away": "Levante",
     "away_goals": 2,
@@ -1463,6 +1950,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/sevilla-dY03Jvn2/?mid=MkZSxkEq"
   },
+  "Mq2Jot3i": {
+    "away": "Cadiz CF",
+    "away_goals": 0,
+    "date": "2016-10-02",
+    "home": "Rayo Vallecano",
+    "home_goals": 3,
+    "id": "Mq2Jot3i",
+    "source": "flashscore",
+    "source_status": "02.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/rayo-vallecano-8bcjFy6O/?mid=Mq2Jot3i"
+  },
   "MyxK9M9G": {
     "away": "Zaragoza",
     "away_goals": 2,
@@ -1474,6 +1973,30 @@
     "source_status": "18.12.2016",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/rayo-vallecano-8bcjFy6O/zaragoza-za7D2lO5/?mid=MyxK9M9G"
+  },
+  "O8b5Ejfh": {
+    "away": "Valladolid",
+    "away_goals": 1,
+    "date": "2016-10-29",
+    "home": "Cordoba",
+    "home_goals": 1,
+    "id": "O8b5Ejfh",
+    "source": "flashscore",
+    "source_status": "29.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/valladolid-zkpajjvm/?mid=O8b5Ejfh"
+  },
+  "O8zc46Wp": {
+    "away": "Alcorcon",
+    "away_goals": 0,
+    "date": "2016-11-06",
+    "home": "Getafe",
+    "home_goals": 1,
+    "id": "O8zc46Wp",
+    "source": "flashscore",
+    "source_status": "06.11.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/getafe-dboeiWOt/?mid=O8zc46Wp"
   },
   "OIcCXayB": {
     "away": "Mirandes",
@@ -1534,6 +2057,18 @@
     "source_status": "13.05.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/numancia-I7HizxOs/?mid=Od0QBIRI"
+  },
+  "OlzgVKIA": {
+    "away": "Huesca",
+    "away_goals": 2,
+    "date": "2016-09-24",
+    "home": "Valladolid",
+    "home_goals": 1,
+    "id": "OlzgVKIA",
+    "source": "flashscore",
+    "source_status": "24.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/valladolid-zkpajjvm/?mid=OlzgVKIA"
   },
   "Q3DOkY9N": {
     "away": "Cordoba",
@@ -1715,6 +2250,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/real-oviedo-SzYzw34K/?mid=QqowvyBB"
   },
+  "Qwx1nYAa": {
+    "away": "Lugo",
+    "away_goals": 1,
+    "date": "2016-10-22",
+    "home": "Reus FCR",
+    "home_goals": 2,
+    "id": "Qwx1nYAa",
+    "source": "flashscore",
+    "source_status": "22.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/reus-fc-reddis-IDGLjl6p/?mid=Qwx1nYAa"
+  },
+  "S0eMA8gH": {
+    "away": "Lugo",
+    "away_goals": 1,
+    "date": "2016-11-06",
+    "home": "Oviedo",
+    "home_goals": 1,
+    "id": "S0eMA8gH",
+    "source": "flashscore",
+    "source_status": "06.11.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/real-oviedo-SzYzw34K/?mid=S0eMA8gH"
+  },
   "S28KpFzl": {
     "away": "Getafe",
     "away_goals": 3,
@@ -1726,6 +2285,18 @@
     "source_status": "27.11.2016",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/getafe-dboeiWOt/?mid=S28KpFzl"
+  },
+  "S4V9VTCg": {
+    "away": "Elche",
+    "away_goals": 3,
+    "date": "2016-09-21",
+    "home": "Huesca",
+    "home_goals": 0,
+    "id": "S4V9VTCg",
+    "source": "flashscore",
+    "source_status": "21.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/huesca-UytPaaEP/?mid=S4V9VTCg"
   },
   "SExGA2fA": {
     "away": "Gimnastic",
@@ -1750,6 +2321,85 @@
     "source_status": "04.12.2016",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/real-oviedo-SzYzw34K/?mid=SGmgaEks"
+  },
+  "SMtpXtlb": {
+    "away": "UCAM Murcia",
+    "away_goals": 0,
+    "date": "2016-09-25",
+    "home": "Mallorca",
+    "home_goals": 0,
+    "id": "SMtpXtlb",
+    "source": "flashscore",
+    "source_status": "25.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/ucam-murcia-G2F5XzYm/?mid=SMtpXtlb"
+  },
+  "SQbaPhjK": {
+    "away": "UCAM Murcia",
+    "away_goals": 1,
+    "date": "2016-09-17",
+    "home": "Valladolid",
+    "home_goals": 0,
+    "id": "SQbaPhjK",
+    "shots": {
+      "AS": 12,
+      "AST": 1,
+      "HS": 8,
+      "HST": 4
+    },
+    "source": "flashscore",
+    "source_status": "17.09.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ucam-murcia-G2F5XzYm/valladolid-zkpajjvm/summary/stats/?mid=SQbaPhjK",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/ucam-murcia-G2F5XzYm/valladolid-zkpajjvm/?mid=SQbaPhjK"
   },
   "SSDgOkaj": {
     "away": "UCAM Murcia",
@@ -1847,6 +2497,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/huesca-UytPaaEP/?mid=ShDN39aG"
   },
+  "SlsnGlD6": {
+    "away": "Numancia",
+    "away_goals": 0,
+    "date": "2016-09-20",
+    "home": "Cadiz CF",
+    "home_goals": 1,
+    "id": "SlsnGlD6",
+    "source": "flashscore",
+    "source_status": "20.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/numancia-I7HizxOs/?mid=SlsnGlD6"
+  },
+  "Sp7beTgU": {
+    "away": "Mirandes",
+    "away_goals": 0,
+    "date": "2016-10-30",
+    "home": "Alcorcon",
+    "home_goals": 1,
+    "id": "Sp7beTgU",
+    "source": "flashscore",
+    "source_status": "30.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/mirandes-48Z7G1Sf/?mid=Sp7beTgU"
+  },
   "StXqYyir": {
     "away": "Sevilla FC B",
     "away_goals": 2,
@@ -1919,6 +2593,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/mallorca-4jDQxrbf/?mid=U7KTlLXj"
   },
+  "UBrhlftm": {
+    "away": "Tenerife",
+    "away_goals": 0,
+    "date": "2016-10-23",
+    "home": "Oviedo",
+    "home_goals": 2,
+    "id": "UBrhlftm",
+    "source": "flashscore",
+    "source_status": "23.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/tenerife-IHv6nz80/?mid=UBrhlftm"
+  },
   "UN8hDVkd": {
     "away": "Elche",
     "away_goals": 3,
@@ -1930,6 +2616,18 @@
     "source_status": "17.03.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/gimnastic-de-tarragona-WSv960Hk/?mid=UN8hDVkd"
+  },
+  "UPNQ2get": {
+    "away": "Cordoba",
+    "away_goals": 1,
+    "date": "2016-10-22",
+    "home": "Elche",
+    "home_goals": 1,
+    "id": "UPNQ2get",
+    "source": "flashscore",
+    "source_status": "22.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/elche-4jl02tPF/?mid=UPNQ2get"
   },
   "UcP1v8le": {
     "away": "Getafe",
@@ -1954,6 +2652,30 @@
     "source_status": "25.02.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/tenerife-IHv6nz80/?mid=UcmuIaKQ"
+  },
+  "Uoa1FWvn": {
+    "away": "Almeria",
+    "away_goals": 1,
+    "date": "2016-10-29",
+    "home": "Zaragoza",
+    "home_goals": 2,
+    "id": "Uoa1FWvn",
+    "source": "flashscore",
+    "source_status": "29.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/zaragoza-za7D2lO5/?mid=Uoa1FWvn"
+  },
+  "UqMzBdW2": {
+    "away": "Cordoba",
+    "away_goals": 1,
+    "date": "2016-10-08",
+    "home": "Numancia",
+    "home_goals": 1,
+    "id": "UqMzBdW2",
+    "source": "flashscore",
+    "source_status": "08.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/numancia-I7HizxOs/?mid=UqMzBdW2"
   },
   "UylRRU4k": {
     "away": "Huesca",
@@ -2219,6 +2941,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/huesca-UytPaaEP/?mid=YakcTD5D"
   },
+  "YastYMYi": {
+    "away": "Tenerife",
+    "away_goals": 2,
+    "date": "2016-09-25",
+    "home": "Mirandes",
+    "home_goals": 3,
+    "id": "YastYMYi",
+    "source": "flashscore",
+    "source_status": "25.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/tenerife-IHv6nz80/?mid=YastYMYi"
+  },
   "YeyuOXoO": {
     "away": "Rayo Vallecano",
     "away_goals": 1,
@@ -2267,6 +3001,18 @@
     "status": "special_result",
     "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/tenerife-IHv6nz80/?mid=Ys6JuANt"
   },
+  "YwImRTwb": {
+    "away": "Cordoba",
+    "away_goals": 1,
+    "date": "2016-11-06",
+    "home": "Almeria",
+    "home_goals": 3,
+    "id": "YwImRTwb",
+    "source": "flashscore",
+    "source_status": "06.11.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/cordoba-CWuejruc/?mid=YwImRTwb"
+  },
   "b1PVsDK6": {
     "away": "Almeria",
     "away_goals": 0,
@@ -2290,6 +3036,42 @@
     "source_status": "12.11.2016",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/real-oviedo-SzYzw34K/?mid=b3AZHP0p"
+  },
+  "b5FsaBf5": {
+    "away": "Oviedo",
+    "away_goals": 1,
+    "date": "2016-10-30",
+    "home": "UCAM Murcia",
+    "home_goals": 0,
+    "id": "b5FsaBf5",
+    "source": "flashscore",
+    "source_status": "30.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/ucam-murcia-G2F5XzYm/?mid=b5FsaBf5"
+  },
+  "b5aJ2Ywq": {
+    "away": "Getafe",
+    "away_goals": 1,
+    "date": "2016-10-15",
+    "home": "Lugo",
+    "home_goals": 0,
+    "id": "b5aJ2Ywq",
+    "source": "flashscore",
+    "source_status": "15.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/lugo-IJTeVFYq/?mid=b5aJ2Ywq"
+  },
+  "b9kVJWDs": {
+    "away": "Huesca",
+    "away_goals": 0,
+    "date": "2016-09-18",
+    "home": "Sevilla FC B",
+    "home_goals": 2,
+    "id": "b9kVJWDs",
+    "source": "flashscore",
+    "source_status": "18.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/sevilla-dY03Jvn2/?mid=b9kVJWDs"
   },
   "bJtGTyIn": {
     "away": "Alcorcon",
@@ -2327,6 +3109,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/ucam-murcia-G2F5XzYm/?mid=bLL4HDBP"
   },
+  "bRjIBlvB": {
+    "away": "UCAM Murcia",
+    "away_goals": 1,
+    "date": "2016-11-05",
+    "home": "Rayo Vallecano",
+    "home_goals": 0,
+    "id": "bRjIBlvB",
+    "source": "flashscore",
+    "source_status": "05.11.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/rayo-vallecano-8bcjFy6O/ucam-murcia-G2F5XzYm/?mid=bRjIBlvB"
+  },
   "bV8I76V8": {
     "away": "Reus FCR",
     "away_goals": 0,
@@ -2338,6 +3132,18 @@
     "source_status": "10.06.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/reus-fc-reddis-IDGLjl6p/?mid=bV8I76V8"
+  },
+  "bVQ5W9cm": {
+    "away": "Valladolid",
+    "away_goals": 0,
+    "date": "2016-09-20",
+    "home": "Lugo",
+    "home_goals": 1,
+    "id": "bVQ5W9cm",
+    "source": "flashscore",
+    "source_status": "20.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/valladolid-zkpajjvm/?mid=bVQ5W9cm"
   },
   "baMjRrdl": {
     "away": "Almeria",
@@ -2375,6 +3181,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/valladolid-zkpajjvm/?mid=birw9eAo"
   },
+  "biz9pCuC": {
+    "away": "Levante",
+    "away_goals": 3,
+    "date": "2016-10-23",
+    "home": "Mirandes",
+    "home_goals": 0,
+    "id": "biz9pCuC",
+    "source": "flashscore",
+    "source_status": "23.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/mirandes-48Z7G1Sf/?mid=biz9pCuC"
+  },
   "bosICqse": {
     "away": "Sevilla FC B",
     "away_goals": 1,
@@ -2410,6 +3228,97 @@
     "source_status": "28.01.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/huesca-UytPaaEP/?mid=bw91uZGb"
+  },
+  "d033OC5Q": {
+    "away": "Lugo",
+    "away_goals": 3,
+    "date": "2016-09-17",
+    "home": "Elche",
+    "home_goals": 0,
+    "id": "d033OC5Q",
+    "shots": {
+      "AS": 16,
+      "AST": 6,
+      "HS": 12,
+      "HST": 4
+    },
+    "source": "flashscore",
+    "source_status": "17.09.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "4",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/lugo-IJTeVFYq/summary/stats/?mid=d033OC5Q",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/lugo-IJTeVFYq/?mid=d033OC5Q"
+  },
+  "d2G1bJnc": {
+    "away": "Rayo Vallecano",
+    "away_goals": 0,
+    "date": "2016-10-09",
+    "home": "Oviedo",
+    "home_goals": 2,
+    "id": "d2G1bJnc",
+    "source": "flashscore",
+    "source_status": "09.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/rayo-vallecano-8bcjFy6O/real-oviedo-SzYzw34K/?mid=d2G1bJnc"
+  },
+  "d2fWrvmA": {
+    "away": "Mirandes",
+    "away_goals": 2,
+    "date": "2016-10-02",
+    "home": "UCAM Murcia",
+    "home_goals": 2,
+    "id": "d2fWrvmA",
+    "source": "flashscore",
+    "source_status": "02.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/ucam-murcia-G2F5XzYm/?mid=d2fWrvmA"
   },
   "d4cQtwRh": {
     "away": "Tenerife",
@@ -2495,6 +3404,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/zaragoza-za7D2lO5/?mid=dbtEwbTK"
   },
+  "ddDi7EVR": {
+    "away": "Reus FCR",
+    "away_goals": 2,
+    "date": "2016-10-16",
+    "home": "UCAM Murcia",
+    "home_goals": 0,
+    "id": "ddDi7EVR",
+    "source": "flashscore",
+    "source_status": "16.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/ucam-murcia-G2F5XzYm/?mid=ddDi7EVR"
+  },
   "dn4fpCXp": {
     "away": "Elche",
     "away_goals": 1,
@@ -2543,6 +3464,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/valladolid-zkpajjvm/?mid=f3XzyTrd"
   },
+  "f9rxZ2Jo": {
+    "away": "Girona",
+    "away_goals": 2,
+    "date": "2016-09-25",
+    "home": "Getafe",
+    "home_goals": 0,
+    "id": "f9rxZ2Jo",
+    "source": "flashscore",
+    "source_status": "25.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/girona-nNNpcUSL/?mid=f9rxZ2Jo"
+  },
+  "fJTHrjAO": {
+    "away": "Gimnastic",
+    "away_goals": 0,
+    "date": "2016-10-23",
+    "home": "Almeria",
+    "home_goals": 3,
+    "id": "fJTHrjAO",
+    "source": "flashscore",
+    "source_status": "23.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/gimnastic-de-tarragona-WSv960Hk/?mid=fJTHrjAO"
+  },
   "fL8xbvTf": {
     "away": "Zaragoza",
     "away_goals": 1,
@@ -2566,6 +3511,42 @@
     "source_status": "04.12.2016",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/tenerife-IHv6nz80/?mid=fTIvtikJ"
+  },
+  "fX8jckPH": {
+    "away": "Reus FCR",
+    "away_goals": 1,
+    "date": "2016-10-29",
+    "home": "Huesca",
+    "home_goals": 2,
+    "id": "fX8jckPH",
+    "source": "flashscore",
+    "source_status": "29.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/reus-fc-reddis-IDGLjl6p/?mid=fX8jckPH"
+  },
+  "fXhS0C8e": {
+    "away": "Mallorca",
+    "away_goals": 1,
+    "date": "2016-10-15",
+    "home": "Levante",
+    "home_goals": 2,
+    "id": "fXhS0C8e",
+    "source": "flashscore",
+    "source_status": "15.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/mallorca-4jDQxrbf/?mid=fXhS0C8e"
+  },
+  "fcxJZZ9d": {
+    "away": "Cordoba",
+    "away_goals": 1,
+    "date": "2016-10-01",
+    "home": "Zaragoza",
+    "home_goals": 1,
+    "id": "fcxJZZ9d",
+    "source": "flashscore",
+    "source_status": "01.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/zaragoza-za7D2lO5/?mid=fcxJZZ9d"
   },
   "fi7zCiZn": {
     "away": "Girona",
@@ -2603,6 +3584,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/real-oviedo-SzYzw34K/?mid=fuklpXL9"
   },
+  "fwAXNxBp": {
+    "away": "Zaragoza",
+    "away_goals": 1,
+    "date": "2016-09-25",
+    "home": "Numancia",
+    "home_goals": 2,
+    "id": "fwAXNxBp",
+    "source": "flashscore",
+    "source_status": "25.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/zaragoza-za7D2lO5/?mid=fwAXNxBp"
+  },
   "fwISlhPT": {
     "away": "Sevilla FC B",
     "away_goals": 0,
@@ -2614,6 +3607,73 @@
     "source_status": "04.06.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/sevilla-dY03Jvn2/?mid=fwISlhPT"
+  },
+  "fyqvIArf": {
+    "away": "Alcorcon",
+    "away_goals": 0,
+    "date": "2016-09-17",
+    "home": "Zaragoza",
+    "home_goals": 2,
+    "id": "fyqvIArf",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 8,
+      "HST": 4
+    },
+    "source": "flashscore",
+    "source_status": "17.09.2016",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/zaragoza-za7D2lO5/summary/stats/?mid=fyqvIArf",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/zaragoza-za7D2lO5/?mid=fyqvIArf"
   },
   "h2iQvm8c": {
     "away": "Getafe",
@@ -2807,6 +3867,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/tenerife-IHv6nz80/?mid=jFz0N0eD"
   },
+  "jLqlkzRt": {
+    "away": "Girona",
+    "away_goals": 0,
+    "date": "2016-10-22",
+    "home": "Rayo Vallecano",
+    "home_goals": 1,
+    "id": "jLqlkzRt",
+    "source": "flashscore",
+    "source_status": "22.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/rayo-vallecano-8bcjFy6O/?mid=jLqlkzRt"
+  },
+  "jPgzrb2G": {
+    "away": "Mallorca",
+    "away_goals": 1,
+    "date": "2016-10-01",
+    "home": "Lugo",
+    "home_goals": 3,
+    "id": "jPgzrb2G",
+    "source": "flashscore",
+    "source_status": "01.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/mallorca-4jDQxrbf/?mid=jPgzrb2G"
+  },
   "jX9lEBzj": {
     "away": "Valladolid",
     "away_goals": 2,
@@ -2818,6 +3902,30 @@
     "source_status": "19.03.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/valladolid-zkpajjvm/?mid=jX9lEBzj"
+  },
+  "jaAq9z1F": {
+    "away": "Oviedo",
+    "away_goals": 0,
+    "date": "2016-10-15",
+    "home": "Girona",
+    "home_goals": 0,
+    "id": "jaAq9z1F",
+    "source": "flashscore",
+    "source_status": "15.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/real-oviedo-SzYzw34K/?mid=jaAq9z1F"
+  },
+  "je0cGCPu": {
+    "away": "Mallorca",
+    "away_goals": 2,
+    "date": "2016-10-30",
+    "home": "Gimnastic",
+    "home_goals": 2,
+    "id": "je0cGCPu",
+    "source": "flashscore",
+    "source_status": "30.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/mallorca-4jDQxrbf/?mid=je0cGCPu"
   },
   "jgaPANB7": {
     "away": "Valladolid",
@@ -2843,6 +3951,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/almeria-nF2Vy2D0/?mid=jixzQ8Z1"
   },
+  "juCZ0XPh": {
+    "away": "Numancia",
+    "away_goals": 0,
+    "date": "2016-10-30",
+    "home": "Girona",
+    "home_goals": 3,
+    "id": "juCZ0XPh",
+    "source": "flashscore",
+    "source_status": "30.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/numancia-I7HizxOs/?mid=juCZ0XPh"
+  },
   "l4w9HMcs": {
     "away": "Oviedo",
     "away_goals": 2,
@@ -2855,6 +3975,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/real-oviedo-SzYzw34K/?mid=l4w9HMcs"
   },
+  "lGqV8nOT": {
+    "away": "Levante",
+    "away_goals": 1,
+    "date": "2016-11-06",
+    "home": "Reus FCR",
+    "home_goals": 0,
+    "id": "lGqV8nOT",
+    "source": "flashscore",
+    "source_status": "06.11.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/reus-fc-reddis-IDGLjl6p/?mid=lGqV8nOT"
+  },
+  "lKJIT7s6": {
+    "away": "Cordoba",
+    "away_goals": 1,
+    "date": "2016-09-20",
+    "home": "Alcorcon",
+    "home_goals": 0,
+    "id": "lKJIT7s6",
+    "source": "flashscore",
+    "source_status": "20.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/cordoba-CWuejruc/?mid=lKJIT7s6"
+  },
   "lOwCBru4": {
     "away": "Alcorcon",
     "away_goals": 0,
@@ -2866,6 +4010,66 @@
     "source_status": "17.12.2016",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/tenerife-IHv6nz80/?mid=lOwCBru4"
+  },
+  "lWmEge1S": {
+    "away": "Huesca",
+    "away_goals": 0,
+    "date": "2016-10-09",
+    "home": "Mallorca",
+    "home_goals": 3,
+    "id": "lWmEge1S",
+    "source": "flashscore",
+    "source_status": "09.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/mallorca-4jDQxrbf/?mid=lWmEge1S"
+  },
+  "lbrrHUc0": {
+    "away": "Gimnastic",
+    "away_goals": 0,
+    "date": "2016-09-17",
+    "home": "Numancia",
+    "home_goals": 1,
+    "id": "lbrrHUc0",
+    "source": "flashscore",
+    "source_status": "17.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/numancia-I7HizxOs/?mid=lbrrHUc0"
+  },
+  "ldX4SI2T": {
+    "away": "Gimnastic",
+    "away_goals": 0,
+    "date": "2016-09-24",
+    "home": "Cordoba",
+    "home_goals": 2,
+    "id": "ldX4SI2T",
+    "source": "flashscore",
+    "source_status": "24.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/gimnastic-de-tarragona-WSv960Hk/?mid=ldX4SI2T"
+  },
+  "lf8fd9vO": {
+    "away": "Getafe",
+    "away_goals": 1,
+    "date": "2016-10-30",
+    "home": "Levante",
+    "home_goals": 1,
+    "id": "lf8fd9vO",
+    "source": "flashscore",
+    "source_status": "30.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/levante-G8FL0ShI/?mid=lf8fd9vO"
+  },
+  "lfhWaWN1": {
+    "away": "Almeria",
+    "away_goals": 0,
+    "date": "2016-10-15",
+    "home": "Alcorcon",
+    "home_goals": 0,
+    "id": "lfhWaWN1",
+    "source": "flashscore",
+    "source_status": "15.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/almeria-nF2Vy2D0/?mid=lfhWaWN1"
   },
   "lj0qAV3a": {
     "away": "Oviedo",
@@ -2927,6 +4131,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/lugo-IJTeVFYq/?mid=lvfIradt"
   },
+  "lz0eQYzE": {
+    "away": "Tenerife",
+    "away_goals": 1,
+    "date": "2016-09-18",
+    "home": "Almeria",
+    "home_goals": 0,
+    "id": "lz0eQYzE",
+    "source": "flashscore",
+    "source_status": "18.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/tenerife-IHv6nz80/?mid=lz0eQYzE"
+  },
+  "n5xMSRdC": {
+    "away": "Zaragoza",
+    "away_goals": 0,
+    "date": "2016-09-20",
+    "home": "Gimnastic",
+    "home_goals": 0,
+    "id": "n5xMSRdC",
+    "source": "flashscore",
+    "source_status": "20.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/zaragoza-za7D2lO5/?mid=n5xMSRdC"
+  },
   "nDEKjEfH": {
     "away": "Zaragoza",
     "away_goals": 0,
@@ -2974,6 +4202,30 @@
     "source_status": "20.05.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/mallorca-4jDQxrbf/?mid=nV7jmulP"
+  },
+  "nVLC1kbD": {
+    "away": "Girona",
+    "away_goals": 0,
+    "date": "2016-09-18",
+    "home": "Mallorca",
+    "home_goals": 1,
+    "id": "nVLC1kbD",
+    "source": "flashscore",
+    "source_status": "18.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/mallorca-4jDQxrbf/?mid=nVLC1kbD"
+  },
+  "nXYAydup": {
+    "away": "Elche",
+    "away_goals": 0,
+    "date": "2016-10-01",
+    "home": "Alcorcon",
+    "home_goals": 1,
+    "id": "nXYAydup",
+    "source": "flashscore",
+    "source_status": "01.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/elche-4jl02tPF/?mid=nXYAydup"
   },
   "nZoOMxOo": {
     "away": "Levante",
@@ -3034,6 +4286,18 @@
     "source_status": "02.04.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/elche-4jl02tPF/?mid=ngA0a9QK"
+  },
+  "nicmESsJ": {
+    "away": "Getafe",
+    "away_goals": 0,
+    "date": "2016-09-22",
+    "home": "Rayo Vallecano",
+    "home_goals": 2,
+    "id": "nicmESsJ",
+    "source": "flashscore",
+    "source_status": "22.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/rayo-vallecano-8bcjFy6O/?mid=nicmESsJ"
   },
   "nqmoWFLf": {
     "away": "Valladolid",
@@ -3118,6 +4382,30 @@
     "source_status": "10.06.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/levante-G8FL0ShI/?mid=p8pk6gf4"
+  },
+  "pMLK62dE": {
+    "away": "Sevilla FC B",
+    "away_goals": 1,
+    "date": "2016-10-16",
+    "home": "Cordoba",
+    "home_goals": 0,
+    "id": "pMLK62dE",
+    "source": "flashscore",
+    "source_status": "16.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/sevilla-dY03Jvn2/?mid=pMLK62dE"
+  },
+  "pOnqtxXS": {
+    "away": "Valladolid",
+    "away_goals": 2,
+    "date": "2016-10-02",
+    "home": "Levante",
+    "home_goals": 3,
+    "id": "pOnqtxXS",
+    "source": "flashscore",
+    "source_status": "02.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/valladolid-zkpajjvm/?mid=pOnqtxXS"
   },
   "pS0TJz84": {
     "away": "Zaragoza",
@@ -3323,6 +4611,18 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/numancia-I7HizxOs/?mid=rDwIgAJI"
   },
+  "rJIDeHWF": {
+    "away": "UCAM Murcia",
+    "away_goals": 0,
+    "date": "2016-10-08",
+    "home": "Getafe",
+    "home_goals": 2,
+    "id": "rJIDeHWF",
+    "source": "flashscore",
+    "source_status": "08.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/ucam-murcia-G2F5XzYm/?mid=rJIDeHWF"
+  },
   "rVWmjyDQ": {
     "away": "Cadiz CF",
     "away_goals": 0,
@@ -3406,6 +4706,78 @@
     "source_status": "13.11.2016",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/rayo-vallecano-8bcjFy6O/?mid=tA88M5hT"
+  },
+  "tQplW034": {
+    "away": "Lugo",
+    "away_goals": 0,
+    "date": "2016-09-24",
+    "home": "Almeria",
+    "home_goals": 0,
+    "id": "tQplW034",
+    "source": "flashscore",
+    "source_status": "24.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/lugo-IJTeVFYq/?mid=tQplW034"
+  },
+  "tSyQRoCI": {
+    "away": "Oviedo",
+    "away_goals": 2,
+    "date": "2016-09-25",
+    "home": "Cadiz CF",
+    "home_goals": 0,
+    "id": "tSyQRoCI",
+    "source": "flashscore",
+    "source_status": "25.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/real-oviedo-SzYzw34K/?mid=tSyQRoCI"
+  },
+  "tU4nbV9B": {
+    "away": "Cadiz CF",
+    "away_goals": 1,
+    "date": "2016-10-30",
+    "home": "Lugo",
+    "home_goals": 0,
+    "id": "tU4nbV9B",
+    "source": "flashscore",
+    "source_status": "30.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/lugo-IJTeVFYq/?mid=tU4nbV9B"
+  },
+  "tUShnDg2": {
+    "away": "Zaragoza",
+    "away_goals": 1,
+    "date": "2016-10-08",
+    "home": "Sevilla FC B",
+    "home_goals": 2,
+    "id": "tUShnDg2",
+    "source": "flashscore",
+    "source_status": "08.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/sevilla-dY03Jvn2/zaragoza-za7D2lO5/?mid=tUShnDg2"
+  },
+  "tYI43BT0": {
+    "away": "Oviedo",
+    "away_goals": 1,
+    "date": "2016-09-18",
+    "home": "Getafe",
+    "home_goals": 2,
+    "id": "tYI43BT0",
+    "source": "flashscore",
+    "source_status": "18.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/real-oviedo-SzYzw34K/?mid=tYI43BT0"
+  },
+  "tYvzJjTm": {
+    "away": "Levante",
+    "away_goals": 0,
+    "date": "2016-09-17",
+    "home": "Cordoba",
+    "home_goals": 1,
+    "id": "tYvzJjTm",
+    "source": "flashscore",
+    "source_status": "17.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/levante-G8FL0ShI/?mid=tYvzJjTm"
   },
   "tdi0sV5S": {
     "away": "Cordoba",
@@ -3683,6 +5055,30 @@
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/numancia-I7HizxOs/?mid=xAuKSeXh"
   },
+  "xC29DA9b": {
+    "away": "Elche",
+    "away_goals": 0,
+    "date": "2016-10-30",
+    "home": "Sevilla FC B",
+    "home_goals": 2,
+    "id": "xC29DA9b",
+    "source": "flashscore",
+    "source_status": "30.10.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/sevilla-dY03Jvn2/?mid=xC29DA9b"
+  },
+  "xCOvTk9o": {
+    "away": "Gimnastic",
+    "away_goals": 1,
+    "date": "2016-11-06",
+    "home": "Mirandes",
+    "home_goals": 0,
+    "id": "xCOvTk9o",
+    "source": "flashscore",
+    "source_status": "06.11.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/mirandes-48Z7G1Sf/?mid=xCOvTk9o"
+  },
   "xOEedIQu": {
     "away": "Mirandes",
     "away_goals": 0,
@@ -3838,6 +5234,18 @@
     "source_status": "23.04.2017",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/tenerife-IHv6nz80/?mid=zeI54e8H"
+  },
+  "zeI82Vr7": {
+    "away": "Rayo Vallecano",
+    "away_goals": 1,
+    "date": "2016-09-18",
+    "home": "Mirandes",
+    "home_goals": 2,
+    "id": "zeI82Vr7",
+    "source": "flashscore",
+    "source_status": "18.09.2016",
+    "status": "finished",
+    "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/rayo-vallecano-8bcjFy6O/?mid=zeI82Vr7"
   },
   "zmzAeWl6": {
     "away": "Elche",
