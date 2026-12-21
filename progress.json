@@ -9,11 +9,11 @@
       "reason": "Run request budget reached (20/20)",
       "requests": 20,
       "status": "paused_by_budget",
-      "target": "Italy/I2/2010-2011"
+      "target": "Spain/SP2/2016-2017"
     }
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
-  "provider_fixture_records": 8766,
+  "provider_fixture_records": 9091,
   "provider_records_with_all_shots": 4148,
   "provider_records_with_statistics": 4152,
   "recovered_cells": 13176,
@@ -1685,10 +1685,10 @@
           "inventory_complete": true,
           "inventory_shortfall": 36,
           "last_error": null,
-          "phase": "statistics",
-          "reason": null,
+          "phase": "done",
+          "reason": "all_source_fixtures_checked",
           "statistics_available": 1,
-          "statistics_checked": 412
+          "statistics_checked": 426
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3430,7 +3430,7 @@
       "sources": {
         "flashscore": {
           "all_shot_values": 0,
-          "fixtures": 0,
+          "fixtures": 325,
           "inventory_complete": false,
           "inventory_shortfall": null,
           "last_error": null,
@@ -3816,9 +3816,9 @@
       }
     }
   ],
-  "source_tasks_done": 23,
+  "source_tasks_done": 24,
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-21T06:57:41.169886+00:00"
+  "updated_utc": "2026-12-21T07:03:56.304152+00:00"
 }

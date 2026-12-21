@@ -4,11 +4,11 @@
 
 A match counts as filled only when all four shot values are present. The denominator is the originally incomplete reference matches, without counting provider duplicates.
 
-Updated: 2026-12-21T06:57:41.169886+00:00
+Updated: 2026-12-21T07:03:56.304152+00:00
 
 - Whole league-seasons selected: 115
-- Provider season tasks completed: 23/230
-- Provider match records downloaded: 8766
+- Provider season tasks completed: 24/230
+- Provider match records downloaded: 9091
 - Provider records with all four shot values: 4148
 - Previously empty reference cells recovered: 13176
 - Reference matches still missing shot values: 26780
@@ -65,7 +65,7 @@ Updated: 2026-12-21T06:57:41.169886+00:00
 | Greece/G1/2017-2018 | 0 / 0 / 0 | 0 / 0 / 0 | 2 | 0.00% |
 | Greece/G1/2018-2019 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
 | Greece/G1/2023-2024 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
-| Italy/I2/2010-2011 | 0 / 0 / 0 | 426 / 412 / 1 | 461 | 0.22% |
+| Italy/I2/2010-2011 | 0 / 0 / 0 | 426 / 426 / 1 | 461 | 0.22% |
 | Italy/I2/2011-2012 | 0 / 0 / 0 | 424 / 424 / 2 | 460 | 0.43% |
 | Italy/I1/2012-2013 | 0 / 0 / 0 | 0 / 0 / 0 | 1 | 0.00% |
 | Italy/I2/2012-2013 | 0 / 0 / 0 | 424 / 423 / 3 | 462 | 0.00% |
@@ -118,7 +118,7 @@ Updated: 2026-12-21T06:57:41.169886+00:00
 | Spain/SP2/2013-2014 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
 | Spain/SP2/2014-2015 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
 | Spain/SP2/2015-2016 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
-| Spain/SP2/2016-2017 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
+| Spain/SP2/2016-2017 | 0 / 0 / 0 | 325 / 0 / 0 | 462 | 0.00% |
 | Spain/SP2/2018-2019 | 0 / 0 / 0 | 0 / 0 / 0 | 21 | 0.00% |
 | Turkey/T1/2010-2011 | 0 / 0 / 0 | 0 / 0 / 0 | 306 | 0.00% |
 | Turkey/T1/2011-2012 | 0 / 0 / 0 | 0 / 0 / 0 | 306 | 0.00% |
