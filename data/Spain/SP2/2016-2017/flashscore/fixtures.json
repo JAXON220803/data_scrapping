@@ -3068,8 +3068,63 @@
     "home": "Sevilla FC B",
     "home_goals": 2,
     "id": "b9kVJWDs",
+    "shots": {
+      "AS": 10,
+      "AST": 1,
+      "HS": 11,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "18.09.2016",
+    "statistics": [
+      {
+        "away": "38%",
+        "home": "62%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/sevilla-dY03Jvn2/summary/stats/?mid=b9kVJWDs",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/sevilla-dY03Jvn2/?mid=b9kVJWDs"
   },
@@ -4030,8 +4085,63 @@
     "home": "Numancia",
     "home_goals": 1,
     "id": "lbrrHUc0",
+    "shots": {
+      "AS": 7,
+      "AST": 2,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "17.09.2016",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/numancia-I7HizxOs/summary/stats/?mid=lbrrHUc0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/numancia-I7HizxOs/?mid=lbrrHUc0"
   },
@@ -4138,8 +4248,63 @@
     "home": "Almeria",
     "home_goals": 0,
     "id": "lz0eQYzE",
+    "shots": {
+      "AS": 10,
+      "AST": 3,
+      "HS": 8,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "18.09.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "8",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/tenerife-IHv6nz80/summary/stats/?mid=lz0eQYzE",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/tenerife-IHv6nz80/?mid=lz0eQYzE"
   },
@@ -4210,8 +4375,63 @@
     "home": "Mallorca",
     "home_goals": 1,
     "id": "nVLC1kbD",
+    "shots": {
+      "AS": 8,
+      "AST": 2,
+      "HS": 9,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "18.09.2016",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/mallorca-4jDQxrbf/summary/stats/?mid=nVLC1kbD",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/mallorca-4jDQxrbf/?mid=nVLC1kbD"
   },
@@ -4762,8 +4982,63 @@
     "home": "Getafe",
     "home_goals": 2,
     "id": "tYI43BT0",
+    "shots": {
+      "AS": 9,
+      "AST": 3,
+      "HS": 14,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "18.09.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/real-oviedo-SzYzw34K/summary/stats/?mid=tYI43BT0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/real-oviedo-SzYzw34K/?mid=tYI43BT0"
   },
@@ -4774,8 +5049,63 @@
     "home": "Cordoba",
     "home_goals": 1,
     "id": "tYvzJjTm",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 11,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "17.09.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/levante-G8FL0ShI/summary/stats/?mid=tYvzJjTm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/levante-G8FL0ShI/?mid=tYvzJjTm"
   },
