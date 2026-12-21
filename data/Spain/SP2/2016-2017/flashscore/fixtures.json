@@ -114,8 +114,63 @@
     "home": "Girona",
     "home_goals": 1,
     "id": "0foVxCKJ",
+    "shots": {
+      "AS": 16,
+      "AST": 2,
+      "HS": 21,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "22.09.2016",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "9",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/mirandes-48Z7G1Sf/summary/stats/?mid=0foVxCKJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/mirandes-48Z7G1Sf/?mid=0foVxCKJ"
   },
@@ -812,8 +867,63 @@
     "home": "Oviedo",
     "home_goals": 0,
     "id": "80bqF8SC",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "22.09.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "0",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/reus-fc-reddis-IDGLjl6p/summary/stats/?mid=80bqF8SC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/reus-fc-reddis-IDGLjl6p/?mid=80bqF8SC"
   },
@@ -1376,8 +1486,63 @@
     "home": "Tenerife",
     "home_goals": 0,
     "id": "EckZyWZP",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 12,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "22.09.2016",
+    "statistics": [
+      {
+        "away": "37%",
+        "home": "63%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/tenerife-IHv6nz80/summary/stats/?mid=EckZyWZP",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/tenerife-IHv6nz80/?mid=EckZyWZP"
   },
@@ -1880,8 +2045,63 @@
     "home": "UCAM Murcia",
     "home_goals": 4,
     "id": "KvS1Xkrs",
+    "shots": {
+      "AS": 7,
+      "AST": 6,
+      "HS": 16,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "21.09.2016",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "6",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/ucam-murcia-G2F5XzYm/summary/stats/?mid=KvS1Xkrs",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/ucam-murcia-G2F5XzYm/?mid=KvS1Xkrs"
   },
@@ -2348,8 +2568,63 @@
     "home": "Huesca",
     "home_goals": 0,
     "id": "S4V9VTCg",
+    "shots": {
+      "AS": 16,
+      "AST": 5,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "21.09.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/huesca-UytPaaEP/summary/stats/?mid=S4V9VTCg",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/huesca-UytPaaEP/?mid=S4V9VTCg"
   },
@@ -4789,8 +5064,63 @@
     "home": "Rayo Vallecano",
     "home_goals": 2,
     "id": "nicmESsJ",
+    "shots": {
+      "AS": 8,
+      "AST": 1,
+      "HS": 12,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "22.09.2016",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/rayo-vallecano-8bcjFy6O/summary/stats/?mid=nicmESsJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/rayo-vallecano-8bcjFy6O/?mid=nicmESsJ"
   },
