@@ -380,8 +380,63 @@
     "home": "Elche",
     "home_goals": 0,
     "id": "2uZdUvYG",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 11,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "24.09.2016",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "11",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/levante-G8FL0ShI/summary/stats/?mid=2uZdUvYG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/levante-G8FL0ShI/?mid=2uZdUvYG"
   },
@@ -1090,8 +1145,63 @@
     "home": "Sevilla FC B",
     "home_goals": 1,
     "id": "A5Y0TbmN",
+    "shots": {
+      "AS": 15,
+      "AST": 2,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "24.09.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "10",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "8",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/sevilla-dY03Jvn2/summary/stats/?mid=A5Y0TbmN",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/sevilla-dY03Jvn2/?mid=A5Y0TbmN"
   },
@@ -1841,8 +1951,63 @@
     "home": "Reus FCR",
     "home_goals": 1,
     "id": "IiagAJto",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 9,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "25.09.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "6",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/rayo-vallecano-8bcjFy6O/reus-fc-reddis-IDGLjl6p/summary/stats/?mid=IiagAJto",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/rayo-vallecano-8bcjFy6O/reus-fc-reddis-IDGLjl6p/?mid=IiagAJto"
   },
@@ -2340,8 +2505,63 @@
     "home": "Valladolid",
     "home_goals": 1,
     "id": "OlzgVKIA",
+    "shots": {
+      "AS": 11,
+      "AST": 2,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "24.09.2016",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/valladolid-zkpajjvm/summary/stats/?mid=OlzgVKIA",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/valladolid-zkpajjvm/?mid=OlzgVKIA"
   },
@@ -4647,8 +4867,63 @@
     "home": "Cordoba",
     "home_goals": 2,
     "id": "ldX4SI2T",
+    "shots": {
+      "AS": 9,
+      "AST": 0,
+      "HS": 13,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "24.09.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "19",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/gimnastic-de-tarragona-WSv960Hk/summary/stats/?mid=ldX4SI2T",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/gimnastic-de-tarragona-WSv960Hk/?mid=ldX4SI2T"
   },
@@ -5539,8 +5814,63 @@
     "home": "Almeria",
     "home_goals": 0,
     "id": "tQplW034",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 10,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "24.09.2016",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/lugo-IJTeVFYq/summary/stats/?mid=tQplW034",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/lugo-IJTeVFYq/?mid=tQplW034"
   },
