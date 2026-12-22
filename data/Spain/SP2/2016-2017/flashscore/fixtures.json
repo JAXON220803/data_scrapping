@@ -1441,8 +1441,63 @@
     "home": "Valladolid",
     "home_goals": 0,
     "id": "8MHa7ZnP",
+    "shots": {
+      "AS": 10,
+      "AST": 3,
+      "HS": 17,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "23.10.2016",
+    "statistics": [
+      {
+        "away": "33%",
+        "home": "67%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "0",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "9",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/valladolid-zkpajjvm/zaragoza-za7D2lO5/summary/stats/?mid=8MHa7ZnP",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/valladolid-zkpajjvm/zaragoza-za7D2lO5/?mid=8MHa7ZnP"
   },
@@ -2191,8 +2246,63 @@
     "home": "Cadiz CF",
     "home_goals": 2,
     "id": "CzYdmEeg",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 10,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "23.10.2016",
+    "statistics": [
+      {
+        "away": "60%",
+        "home": "40%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "9",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "9",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/ucam-murcia-G2F5XzYm/summary/stats/?mid=CzYdmEeg",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/ucam-murcia-G2F5XzYm/?mid=CzYdmEeg"
   },
@@ -2541,8 +2651,63 @@
     "home": "Mallorca",
     "home_goals": 1,
     "id": "GSUDqWfI",
+    "shots": {
+      "AS": 9,
+      "AST": 3,
+      "HS": 13,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "23.10.2016",
+    "statistics": [
+      {
+        "away": "39%",
+        "home": "61%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/mallorca-4jDQxrbf/summary/stats/?mid=GSUDqWfI",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/mallorca-4jDQxrbf/?mid=GSUDqWfI"
   },
@@ -4360,8 +4525,63 @@
     "home": "Oviedo",
     "home_goals": 2,
     "id": "UBrhlftm",
+    "shots": {
+      "AS": 17,
+      "AST": 3,
+      "HS": 11,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "23.10.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "17",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "17",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "10",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/tenerife-IHv6nz80/summary/stats/?mid=UBrhlftm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/tenerife-IHv6nz80/?mid=UBrhlftm"
   },
@@ -5278,8 +5498,63 @@
     "home": "Mirandes",
     "home_goals": 0,
     "id": "biz9pCuC",
+    "shots": {
+      "AS": 16,
+      "AST": 6,
+      "HS": 11,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "23.10.2016",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/mirandes-48Z7G1Sf/summary/stats/?mid=biz9pCuC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/mirandes-48Z7G1Sf/?mid=biz9pCuC"
   },
@@ -6349,8 +6624,63 @@
     "home": "Rayo Vallecano",
     "home_goals": 1,
     "id": "jLqlkzRt",
+    "shots": {
+      "AS": 15,
+      "AST": 2,
+      "HS": 13,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "22.10.2016",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "10",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "4",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/rayo-vallecano-8bcjFy6O/summary/stats/?mid=jLqlkzRt",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/rayo-vallecano-8bcjFy6O/?mid=jLqlkzRt"
   },
