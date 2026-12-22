@@ -1,24 +1,25 @@
 {
-  "completed_missing_matches": 3360,
-  "filled_cells_percent": 11.1761,
-  "filled_percent": 11.1728,
+  "completed_missing_matches": 3364,
+  "filled_cells_percent": 11.1894,
+  "filled_percent": 11.1861,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
-      "reason": "Run request budget reached (20/20)",
-      "requests": 20,
-      "status": "paused_by_budget",
+      "reason": "Error: Page.goto: net::ERR_FAILED at https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/lugo-IJTeVFYq/summary/stats/?mid=tU4nbV9B\nCall log:\n  - navigating to \"https://www.flashscore",
+      "requests": 14,
+      "retry_at": 1797918914.682964,
+      "status": "adapter_error",
       "target": "Spain/SP2/2016-2017"
     }
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 9190,
-  "provider_records_with_all_shots": 4230,
-  "provider_records_with_statistics": 4234,
-  "recovered_cells": 13444,
+  "provider_records_with_all_shots": 4234,
+  "provider_records_with_statistics": 4238,
+  "recovered_cells": 13460,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 26713,
+  "reference_matches_still_missing_shots": 26709,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -3420,24 +3421,24 @@
       }
     },
     {
-      "cells_recovered": 268,
-      "completed_missing_matches": 67,
-      "filled_percent": 14.5022,
+      "cells_recovered": 284,
+      "completed_missing_matches": 71,
+      "filled_percent": 15.368,
       "id": "Spain/SP2/2016-2017",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 395,
+      "remaining_missing_shots": 391,
       "sources": {
         "flashscore": {
-          "all_shot_values": 82,
+          "all_shot_values": 86,
           "fixtures": 424,
           "inventory_complete": true,
           "inventory_shortfall": 38,
           "last_error": null,
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 82,
-          "statistics_checked": 82
+          "statistics_available": 86,
+          "statistics_checked": 86
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3821,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-22T04:50:56.191003+00:00"
+  "updated_utc": "2026-12-22T04:55:43.881304+00:00"
 }

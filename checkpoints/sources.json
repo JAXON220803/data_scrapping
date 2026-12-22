@@ -1,9 +1,9 @@
 {
   "flashscore": {
-    "reason": "TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Show more matches\", exact=True)\n    - locator resolved to <button data-testid=\"wcl-bu",
-    "retry_at": 1797228753.343356,
+    "reason": "Error: Page.goto: net::ERR_FAILED at https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/lugo-IJTeVFYq/summary/stats/?mid=tU4nbV9B\nCall log:\n  - navigating to \"https://www.flashscore",
+    "retry_at": 1797918914.682964,
     "status": "adapter_error",
-    "target": "Italy/I2/2013-2014"
+    "target": "Spain/SP2/2016-2017"
   },
   "sofascore": {
     "reason": "HTTP 403: source denied access",
