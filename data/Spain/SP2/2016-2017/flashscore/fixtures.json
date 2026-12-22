@@ -1693,8 +1693,63 @@
     "home": "Mirandes",
     "home_goals": 2,
     "id": "AukAfynM",
+    "shots": {
+      "AS": 14,
+      "AST": 6,
+      "HS": 11,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "09.10.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/mirandes-48Z7G1Sf/summary/stats/?mid=AukAfynM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/mirandes-48Z7G1Sf/?mid=AukAfynM"
   },
@@ -2259,8 +2314,63 @@
     "home": "Huesca",
     "home_goals": 3,
     "id": "GtfO1hgk",
+    "shots": {
+      "AS": 7,
+      "AST": 0,
+      "HS": 13,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "15.10.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "12",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/mirandes-48Z7G1Sf/summary/stats/?mid=GtfO1hgk",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/mirandes-48Z7G1Sf/?mid=GtfO1hgk"
   },
@@ -4431,8 +4541,63 @@
     "home": "Lugo",
     "home_goals": 0,
     "id": "b5aJ2Ywq",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 14,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "15.10.2016",
+    "statistics": [
+      {
+        "away": "36%",
+        "home": "64%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/lugo-IJTeVFYq/summary/stats/?mid=b5aJ2Ywq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/lugo-IJTeVFYq/?mid=b5aJ2Ywq"
   },
@@ -4788,8 +4953,63 @@
     "home": "Oviedo",
     "home_goals": 2,
     "id": "d2G1bJnc",
+    "shots": {
+      "AS": 11,
+      "AST": 2,
+      "HS": 14,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "09.10.2016",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/rayo-vallecano-8bcjFy6O/real-oviedo-SzYzw34K/summary/stats/?mid=d2G1bJnc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/rayo-vallecano-8bcjFy6O/real-oviedo-SzYzw34K/?mid=d2G1bJnc"
   },
@@ -5126,8 +5346,63 @@
     "home": "Levante",
     "home_goals": 2,
     "id": "fXhS0C8e",
+    "shots": {
+      "AS": 12,
+      "AST": 2,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "15.10.2016",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/mallorca-4jDQxrbf/summary/stats/?mid=fXhS0C8e",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/mallorca-4jDQxrbf/?mid=fXhS0C8e"
   },
@@ -5833,8 +6108,63 @@
     "home": "Mallorca",
     "home_goals": 3,
     "id": "lWmEge1S",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 14,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "09.10.2016",
+    "statistics": [
+      {
+        "away": "58%",
+        "home": "42%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/mallorca-4jDQxrbf/summary/stats/?mid=lWmEge1S",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/mallorca-4jDQxrbf/?mid=lWmEge1S"
   },
