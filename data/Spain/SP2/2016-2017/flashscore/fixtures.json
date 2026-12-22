@@ -557,8 +557,63 @@
     "home": "Elche",
     "home_goals": 4,
     "id": "2wUlmgvd",
+    "shots": {
+      "AS": 14,
+      "AST": 9,
+      "HS": 20,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "08.10.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "20",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "20",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/gimnastic-de-tarragona-WSv960Hk/summary/stats/?mid=2wUlmgvd",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/gimnastic-de-tarragona-WSv960Hk/?mid=2wUlmgvd"
   },
@@ -641,8 +696,63 @@
     "home": "Reus FCR",
     "home_goals": 0,
     "id": "4SJ9dcH9",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "08.10.2016",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "9",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/tenerife-IHv6nz80/summary/stats/?mid=4SJ9dcH9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/tenerife-IHv6nz80/?mid=4SJ9dcH9"
   },
@@ -2075,8 +2185,63 @@
     "home": "Tenerife",
     "home_goals": 0,
     "id": "IBeSqKX3",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 10,
+      "HST": 0
+    },
     "source": "flashscore",
     "source_status": "02.10.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "0",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/tenerife-IHv6nz80/summary/stats/?mid=IBeSqKX3",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/tenerife-IHv6nz80/?mid=IBeSqKX3"
   },
@@ -2617,8 +2782,63 @@
     "home": "Rayo Vallecano",
     "home_goals": 3,
     "id": "Mq2Jot3i",
+    "shots": {
+      "AS": 10,
+      "AST": 1,
+      "HS": 15,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "02.10.2016",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/rayo-vallecano-8bcjFy6O/summary/stats/?mid=Mq2Jot3i",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/rayo-vallecano-8bcjFy6O/?mid=Mq2Jot3i"
   },
@@ -4360,8 +4580,63 @@
     "home": "UCAM Murcia",
     "home_goals": 2,
     "id": "d2fWrvmA",
+    "shots": {
+      "AS": 12,
+      "AST": 5,
+      "HS": 17,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "02.10.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/ucam-murcia-G2F5XzYm/summary/stats/?mid=d2fWrvmA",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/ucam-murcia-G2F5XzYm/?mid=d2fWrvmA"
   },
@@ -6107,8 +6382,63 @@
     "home": "Levante",
     "home_goals": 3,
     "id": "pOnqtxXS",
+    "shots": {
+      "AS": 10,
+      "AST": 2,
+      "HS": 5,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "02.10.2016",
+    "statistics": [
+      {
+        "away": "33%",
+        "home": "67%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "9",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/valladolid-zkpajjvm/summary/stats/?mid=pOnqtxXS",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/valladolid-zkpajjvm/?mid=pOnqtxXS"
   },
