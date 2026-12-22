@@ -2928,8 +2928,63 @@
     "home": "Alcorcon",
     "home_goals": 5,
     "id": "EeSqiHcK",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 12,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "26.11.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "5",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/real-oviedo-SzYzw34K/summary/stats/?mid=EeSqiHcK",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/real-oviedo-SzYzw34K/?mid=EeSqiHcK"
   },
@@ -3704,8 +3759,63 @@
     "home": "Elche",
     "home_goals": 1,
     "id": "KAQRrg50",
+    "shots": {
+      "AS": 10,
+      "AST": 1,
+      "HS": 10,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "27.11.2016",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/mallorca-4jDQxrbf/summary/stats/?mid=KAQRrg50",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/mallorca-4jDQxrbf/?mid=KAQRrg50"
   },
@@ -3953,8 +4063,63 @@
     "home": "Lugo",
     "home_goals": 1,
     "id": "KdogUgj7",
+    "shots": {
+      "AS": 16,
+      "AST": 6,
+      "HS": 16,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "26.11.2016",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "12",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/tenerife-IHv6nz80/summary/stats/?mid=KdogUgj7",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/tenerife-IHv6nz80/?mid=KdogUgj7"
   },
@@ -4880,8 +5045,63 @@
     "home": "UCAM Murcia",
     "home_goals": 3,
     "id": "QZokVZz1",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "26.11.2016",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "6",
+        "name": "Offsides"
+      },
+      {
+        "away": "9",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/ucam-murcia-G2F5XzYm/summary/stats/?mid=QZokVZz1",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/ucam-murcia-G2F5XzYm/?mid=QZokVZz1"
   },
@@ -6430,8 +6650,63 @@
     "home": "Valladolid",
     "home_goals": 0,
     "id": "b1PVsDK6",
+    "shots": {
+      "AS": 13,
+      "AST": 1,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "26.11.2016",
+    "statistics": [
+      {
+        "away": "59%",
+        "home": "41%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/valladolid-zkpajjvm/summary/stats/?mid=b1PVsDK6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/valladolid-zkpajjvm/?mid=b1PVsDK6"
   },
@@ -10096,8 +10371,63 @@
     "home": "Zaragoza",
     "home_goals": 2,
     "id": "pvJFoeLs",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 14,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "26.11.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "7",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/zaragoza-za7D2lO5/summary/stats/?mid=pvJFoeLs",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/zaragoza-za7D2lO5/?mid=pvJFoeLs"
   },
