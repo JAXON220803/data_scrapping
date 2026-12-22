@@ -5112,8 +5112,63 @@
     "home": "Sevilla FC B",
     "home_goals": 1,
     "id": "QmRNqZkf",
+    "shots": {
+      "AS": 17,
+      "AST": 6,
+      "HS": 21,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "27.11.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "17",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "17",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/sevilla-dY03Jvn2/summary/stats/?mid=QmRNqZkf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/sevilla-dY03Jvn2/?mid=QmRNqZkf"
   },
