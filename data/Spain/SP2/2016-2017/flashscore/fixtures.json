@@ -205,8 +205,63 @@
     "home": "Girona",
     "home_goals": 1,
     "id": "0z1Np0Ic",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 13,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "02.10.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "19",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/reus-fc-reddis-IDGLjl6p/summary/stats/?mid=0z1Np0Ic",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/reus-fc-reddis-IDGLjl6p/?mid=0z1Np0Ic"
   },
@@ -1140,8 +1195,63 @@
     "home": "Oviedo",
     "home_goals": 2,
     "id": "8tEyNdQj",
+    "shots": {
+      "AS": 10,
+      "AST": 3,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "02.10.2016",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/real-oviedo-SzYzw34K/summary/stats/?mid=8tEyNdQj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/real-oviedo-SzYzw34K/?mid=8tEyNdQj"
   },
@@ -1790,8 +1900,63 @@
     "home": "Gimnastic",
     "home_goals": 1,
     "id": "G6wFzGfj",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 17,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "01.10.2016",
+    "statistics": [
+      {
+        "away": "36%",
+        "home": "64%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "12",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "11",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/sevilla-dY03Jvn2/summary/stats/?mid=G6wFzGfj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/sevilla-dY03Jvn2/?mid=G6wFzGfj"
   },
@@ -4478,8 +4643,63 @@
     "home": "Zaragoza",
     "home_goals": 1,
     "id": "fcxJZZ9d",
+    "shots": {
+      "AS": 15,
+      "AST": 5,
+      "HS": 14,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "01.10.2016",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/zaragoza-za7D2lO5/summary/stats/?mid=fcxJZZ9d",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/zaragoza-za7D2lO5/?mid=fcxJZZ9d"
   },
@@ -4876,8 +5096,63 @@
     "home": "Lugo",
     "home_goals": 3,
     "id": "jPgzrb2G",
+    "shots": {
+      "AS": 10,
+      "AST": 6,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "01.10.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "21",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/mallorca-4jDQxrbf/summary/stats/?mid=jPgzrb2G",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/mallorca-4jDQxrbf/?mid=jPgzrb2G"
   },
@@ -5542,8 +5817,63 @@
     "home": "Alcorcon",
     "home_goals": 1,
     "id": "nXYAydup",
+    "shots": {
+      "AS": 4,
+      "AST": 2,
+      "HS": 10,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "01.10.2016",
+    "statistics": [
+      {
+        "away": "59%",
+        "home": "41%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "23",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/elche-4jl02tPF/summary/stats/?mid=nXYAydup",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/elche-4jl02tPF/?mid=nXYAydup"
   },
