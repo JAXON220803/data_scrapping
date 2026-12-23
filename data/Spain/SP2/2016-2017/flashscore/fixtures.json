@@ -3006,8 +3006,63 @@
     "home": "Sevilla FC B",
     "home_goals": 0,
     "id": "CM6kryXu",
+    "shots": {
+      "AS": 8,
+      "AST": 2,
+      "HS": 11,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "28.01.2017",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/sevilla-dY03Jvn2/tenerife-IHv6nz80/summary/stats/?mid=CM6kryXu",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/sevilla-dY03Jvn2/tenerife-IHv6nz80/?mid=CM6kryXu"
   },
@@ -3298,8 +3353,63 @@
     "home": "Elche",
     "home_goals": 1,
     "id": "CnzqNi1U",
+    "shots": {
+      "AS": 8,
+      "AST": 0,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "27.01.2017",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/girona-nNNpcUSL/summary/stats/?mid=CnzqNi1U",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/girona-nNNpcUSL/?mid=CnzqNi1U"
   },
@@ -8417,8 +8527,63 @@
     "home": "Valladolid",
     "home_goals": 2,
     "id": "YeyuOXoO",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 14,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "28.01.2017",
+    "statistics": [
+      {
+        "away": "39%",
+        "home": "61%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/rayo-vallecano-8bcjFy6O/valladolid-zkpajjvm/summary/stats/?mid=YeyuOXoO",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/rayo-vallecano-8bcjFy6O/valladolid-zkpajjvm/?mid=YeyuOXoO"
   },
@@ -9396,8 +9561,63 @@
     "home": "Gimnastic",
     "home_goals": 0,
     "id": "bw91uZGb",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 11,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "28.01.2017",
+    "statistics": [
+      {
+        "away": "39%",
+        "home": "61%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/huesca-UytPaaEP/summary/stats/?mid=bw91uZGb",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/huesca-UytPaaEP/?mid=bw91uZGb"
   },
@@ -13271,8 +13491,63 @@
     "home": "Mirandes",
     "home_goals": 1,
     "id": "pzqSQZ15",
+    "shots": {
+      "AS": 16,
+      "AST": 6,
+      "HS": 19,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "28.01.2017",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "19",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "19",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/reus-fc-reddis-IDGLjl6p/summary/stats/?mid=pzqSQZ15",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/reus-fc-reddis-IDGLjl6p/?mid=pzqSQZ15"
   },
@@ -13836,8 +14111,63 @@
     "home": "Alcorcon",
     "home_goals": 2,
     "id": "t2b6vgW4",
+    "shots": {
+      "AS": 7,
+      "AST": 2,
+      "HS": 9,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "28.01.2017",
+    "statistics": [
+      {
+        "away": "59%",
+        "home": "41%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/levante-G8FL0ShI/summary/stats/?mid=t2b6vgW4",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/levante-G8FL0ShI/?mid=t2b6vgW4"
   },
