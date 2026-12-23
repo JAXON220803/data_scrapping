@@ -904,8 +904,63 @@
     "home": "Valladolid",
     "home_goals": 1,
     "id": "4OLrbpS1",
+    "shots": {
+      "AS": 12,
+      "AST": 2,
+      "HS": 17,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "06.01.2017",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/valladolid-zkpajjvm/summary/stats/?mid=4OLrbpS1",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/valladolid-zkpajjvm/?mid=4OLrbpS1"
   },
@@ -2494,8 +2549,63 @@
     "home": "Mallorca",
     "home_goals": 2,
     "id": "AL8ULmK8",
+    "shots": {
+      "AS": 12,
+      "AST": 1,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "06.01.2017",
+    "statistics": [
+      {
+        "away": "37%",
+        "home": "63%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/mirandes-48Z7G1Sf/summary/stats/?mid=AL8ULmK8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/mirandes-48Z7G1Sf/?mid=AL8ULmK8"
   },
@@ -6522,8 +6632,63 @@
     "home": "Mirandes",
     "home_goals": 2,
     "id": "SxL21bHd",
+    "shots": {
+      "AS": 16,
+      "AST": 7,
+      "HS": 16,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "18.12.2016",
+    "statistics": [
+      {
+        "away": "59%",
+        "home": "41%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "19",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/mirandes-48Z7G1Sf/summary/stats/?mid=SxL21bHd",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/mirandes-48Z7G1Sf/?mid=SxL21bHd"
   },
@@ -6912,8 +7077,63 @@
     "home": "Numancia",
     "home_goals": 3,
     "id": "WAoqAjLd",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 16,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "18.12.2016",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/numancia-I7HizxOs/summary/stats/?mid=WAoqAjLd",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/numancia-I7HizxOs/?mid=WAoqAjLd"
   },
@@ -7008,8 +7228,63 @@
     "home": "Almeria",
     "home_goals": 0,
     "id": "WU9QMT42",
+    "shots": {
+      "AS": 14,
+      "AST": 3,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "06.01.2017",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "10",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/getafe-dboeiWOt/summary/stats/?mid=WU9QMT42",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/getafe-dboeiWOt/?mid=WU9QMT42"
   },
@@ -11997,8 +12272,63 @@
     "home": "Numancia",
     "home_goals": 0,
     "id": "rokm9Az3",
+    "shots": {
+      "AS": 10,
+      "AST": 1,
+      "HS": 15,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "06.01.2017",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/numancia-I7HizxOs/summary/stats/?mid=rokm9Az3",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/numancia-I7HizxOs/?mid=rokm9Az3"
   },
