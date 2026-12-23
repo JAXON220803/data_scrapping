@@ -1,32 +1,31 @@
 {
-  "completed_missing_matches": 3400,
-  "filled_cells_percent": 11.3091,
-  "filled_percent": 11.3058,
+  "completed_missing_matches": 3406,
+  "filled_cells_percent": 11.3291,
+  "filled_percent": 11.3258,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
-      "reason": "Daily request budget reached (400/400); resumes next UTC day",
-      "requests": 0,
+      "reason": "Run request budget reached (20/20)",
+      "requests": 20,
       "status": "paused_by_budget",
       "target": "Spain/SP2/2016-2017"
     },
     "sofascore": {
-      "previous_status": "Blocked",
       "reason": "HTTP 403: source denied access",
-      "requests": 0,
-      "retry_at": 1797998087.3707144,
-      "status": "waiting_after_error",
+      "requests": 1,
+      "retry_at": 1798091801.7727375,
+      "status": "Blocked",
       "target": "Netherlands/N1/2016-2017"
     }
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 9190,
-  "provider_records_with_all_shots": 4277,
-  "provider_records_with_statistics": 4281,
-  "recovered_cells": 13604,
+  "provider_records_with_all_shots": 4283,
+  "provider_records_with_statistics": 4287,
+  "recovered_cells": 13628,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 26673,
+  "reference_matches_still_missing_shots": 26667,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -3428,24 +3427,24 @@
       }
     },
     {
-      "cells_recovered": 428,
-      "completed_missing_matches": 107,
-      "filled_percent": 23.1602,
+      "cells_recovered": 452,
+      "completed_missing_matches": 113,
+      "filled_percent": 24.4589,
       "id": "Spain/SP2/2016-2017",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 355,
+      "remaining_missing_shots": 349,
       "sources": {
         "flashscore": {
-          "all_shot_values": 129,
+          "all_shot_values": 135,
           "fixtures": 424,
           "inventory_complete": true,
           "inventory_shortfall": 38,
           "last_error": null,
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 129,
-          "statistics_checked": 129
+          "statistics_available": 135,
+          "statistics_checked": 135
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3828,5 +3827,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-22T23:52:17.754418+00:00"
+  "updated_utc": "2026-12-23T06:01:59.211251+00:00"
 }
