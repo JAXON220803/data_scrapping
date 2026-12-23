@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 3475,
-  "filled_cells_percent": 11.5585,
-  "filled_percent": 11.5552,
+  "completed_missing_matches": 3479,
+  "filled_cells_percent": 11.5718,
+  "filled_percent": 11.5685,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 9190,
-  "provider_records_with_all_shots": 4367,
-  "provider_records_with_statistics": 4371,
-  "recovered_cells": 13904,
+  "provider_records_with_all_shots": 4373,
+  "provider_records_with_statistics": 4377,
+  "recovered_cells": 13920,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 26598,
+  "reference_matches_still_missing_shots": 26594,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -3420,24 +3420,24 @@
       }
     },
     {
-      "cells_recovered": 728,
-      "completed_missing_matches": 182,
-      "filled_percent": 39.3939,
+      "cells_recovered": 744,
+      "completed_missing_matches": 186,
+      "filled_percent": 40.2597,
       "id": "Spain/SP2/2016-2017",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 280,
+      "remaining_missing_shots": 276,
       "sources": {
         "flashscore": {
-          "all_shot_values": 219,
+          "all_shot_values": 225,
           "fixtures": 424,
           "inventory_complete": true,
           "inventory_shortfall": 38,
           "last_error": "Match SExGA2fA: Statistics were not rendered; source response needs another attempt",
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 219,
-          "statistics_checked": 219
+          "statistics_available": 225,
+          "statistics_checked": 225
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-23T07:36:22.436378+00:00"
+  "updated_utc": "2026-12-23T07:42:47.991077+00:00"
 }
