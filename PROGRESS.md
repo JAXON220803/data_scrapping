@@ -1,17 +1,17 @@
 # Collection progress: in_progress
 
-**Missing matches filled: 11.44% — 3,439 / 30,073**
+**Missing matches filled: 11.45% — 3,444 / 30,073**
 
 A match counts as filled only when all four shot values are present. The denominator is the originally incomplete reference matches, without counting provider duplicates.
 
-Updated: 2026-12-23T06:52:45.800354+00:00
+Updated: 2026-12-23T06:58:59.141146+00:00
 
 - Whole league-seasons selected: 115
 - Provider season tasks completed: 24/230
 - Provider match records downloaded: 9190
-- Provider records with all four shot values: 4325
-- Previously empty reference cells recovered: 13760
-- Reference matches still missing shot values: 26634
+- Provider records with all four shot values: 4331
+- Previously empty reference cells recovered: 13780
+- Reference matches still missing shot values: 26629
 
 | Season | Sofa fixtures / checked / with shots | Flash fixtures / checked / with shots | Remaining gaps | Filled % |
 |---|---:|---:|---:|---:|
@@ -118,7 +118,7 @@ Updated: 2026-12-23T06:52:45.800354+00:00
 | Spain/SP2/2013-2014 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
 | Spain/SP2/2014-2015 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
 | Spain/SP2/2015-2016 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
-| Spain/SP2/2016-2017 | 0 / 0 / 0 | 424 / 177 / 177 | 316 | 31.60% |
+| Spain/SP2/2016-2017 | 0 / 0 / 0 | 424 / 183 / 183 | 311 | 32.68% |
 | Spain/SP2/2018-2019 | 0 / 0 / 0 | 0 / 0 / 0 | 21 | 0.00% |
 | Turkey/T1/2010-2011 | 0 / 0 / 0 | 0 / 0 / 0 | 306 | 0.00% |
 | Turkey/T1/2011-2012 | 0 / 0 / 0 | 0 / 0 / 0 | 306 | 0.00% |
