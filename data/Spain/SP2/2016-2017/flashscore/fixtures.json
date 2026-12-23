@@ -2755,8 +2755,63 @@
     "home": "Zaragoza",
     "home_goals": 0,
     "id": "CQt45SZR",
+    "shots": {
+      "AS": 15,
+      "AST": 4,
+      "HS": 7,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "08.01.2017",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "10",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/zaragoza-za7D2lO5/summary/stats/?mid=CQt45SZR",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/zaragoza-za7D2lO5/?mid=CQt45SZR"
   },
@@ -3710,8 +3765,63 @@
     "home": "Alcorcon",
     "home_goals": 0,
     "id": "Gbme7l5F",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 13,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "08.01.2017",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "0",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "6",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/ucam-murcia-G2F5XzYm/summary/stats/?mid=Gbme7l5F",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/ucam-murcia-G2F5XzYm/?mid=Gbme7l5F"
   },
@@ -5644,8 +5754,63 @@
     "home": "Elche",
     "home_goals": 2,
     "id": "QXMvaQCe",
+    "shots": {
+      "AS": 14,
+      "AST": 5,
+      "HS": 14,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "08.01.2017",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "7",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/elche-4jl02tPF/summary/stats/?mid=QXMvaQCe",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/elche-4jl02tPF/?mid=QXMvaQCe"
   },
@@ -6711,8 +6876,63 @@
     "home": "Cordoba",
     "home_goals": 0,
     "id": "U5TV0nrq",
+    "shots": {
+      "AS": 16,
+      "AST": 3,
+      "HS": 13,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "07.01.2017",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "10",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/rayo-vallecano-8bcjFy6O/summary/stats/?mid=U5TV0nrq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/rayo-vallecano-8bcjFy6O/?mid=U5TV0nrq"
   },
@@ -7391,8 +7611,63 @@
     "home": "Gimnastic",
     "home_goals": 1,
     "id": "YZs068KL",
+    "shots": {
+      "AS": 14,
+      "AST": 1,
+      "HS": 14,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "08.01.2017",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "19",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/tenerife-IHv6nz80/summary/stats/?mid=YZs068KL",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/tenerife-IHv6nz80/?mid=YZs068KL"
   },
@@ -13139,8 +13414,63 @@
     "home": "Levante",
     "home_goals": 1,
     "id": "x8li8Uk9",
+    "shots": {
+      "AS": 10,
+      "AST": 2,
+      "HS": 15,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "07.01.2017",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "8",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/lugo-IJTeVFYq/summary/stats/?mid=x8li8Uk9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/lugo-IJTeVFYq/?mid=x8li8Uk9"
   },
