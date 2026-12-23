@@ -136360,6 +136360,46 @@
     "value": 5
   },
   {
+    "away": "Valladolid",
+    "date": "04/12/16",
+    "field": "AS",
+    "fixture_id": "ljvEfj4C",
+    "home": "Mallorca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 10
+  },
+  {
+    "away": "Valladolid",
+    "date": "04/12/16",
+    "field": "AST",
+    "fixture_id": "ljvEfj4C",
+    "home": "Mallorca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Valladolid",
+    "date": "04/12/16",
+    "field": "HS",
+    "fixture_id": "ljvEfj4C",
+    "home": "Mallorca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 13
+  },
+  {
+    "away": "Valladolid",
+    "date": "04/12/16",
+    "field": "HST",
+    "fixture_id": "ljvEfj4C",
+    "home": "Mallorca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 4
+  },
+  {
     "away": "Gimnastic",
     "date": "04/12/16",
     "field": "AS",
@@ -136438,5 +136478,125 @@
     "source": "flashscore",
     "target": "Spain/SP2/2016-2017",
     "value": 3
+  },
+  {
+    "away": "Getafe",
+    "date": "10/12/16",
+    "field": "AS",
+    "fixture_id": "z72e7TmI",
+    "home": "Elche",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 11
+  },
+  {
+    "away": "Getafe",
+    "date": "10/12/16",
+    "field": "AST",
+    "fixture_id": "z72e7TmI",
+    "home": "Elche",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 6
+  },
+  {
+    "away": "Getafe",
+    "date": "10/12/16",
+    "field": "HS",
+    "fixture_id": "z72e7TmI",
+    "home": "Elche",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 17
+  },
+  {
+    "away": "Getafe",
+    "date": "10/12/16",
+    "field": "HST",
+    "fixture_id": "z72e7TmI",
+    "home": "Elche",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "UCAM Murcia",
+    "date": "10/12/16",
+    "field": "AS",
+    "fixture_id": "bLL4HDBP",
+    "home": "Huesca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 15
+  },
+  {
+    "away": "UCAM Murcia",
+    "date": "10/12/16",
+    "field": "AST",
+    "fixture_id": "bLL4HDBP",
+    "home": "Huesca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "UCAM Murcia",
+    "date": "10/12/16",
+    "field": "HS",
+    "fixture_id": "bLL4HDBP",
+    "home": "Huesca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 17
+  },
+  {
+    "away": "UCAM Murcia",
+    "date": "10/12/16",
+    "field": "HST",
+    "fixture_id": "bLL4HDBP",
+    "home": "Huesca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 13
+  },
+  {
+    "away": "Tenerife",
+    "date": "10/12/16",
+    "field": "AS",
+    "fixture_id": "0U7WCXJt",
+    "home": "Levante",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 9
+  },
+  {
+    "away": "Tenerife",
+    "date": "10/12/16",
+    "field": "AST",
+    "fixture_id": "0U7WCXJt",
+    "home": "Levante",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Tenerife",
+    "date": "10/12/16",
+    "field": "HS",
+    "fixture_id": "0U7WCXJt",
+    "home": "Levante",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 15
+  },
+  {
+    "away": "Tenerife",
+    "date": "10/12/16",
+    "field": "HST",
+    "fixture_id": "0U7WCXJt",
+    "home": "Levante",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 6
   }
 ]
