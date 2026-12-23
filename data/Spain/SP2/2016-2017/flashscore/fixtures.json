@@ -1258,8 +1258,63 @@
     "home": "UCAM Murcia",
     "home_goals": 1,
     "id": "4bvzfYVi",
+    "shots": {
+      "AS": 15,
+      "AST": 4,
+      "HS": 13,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "03.02.2017",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/sevilla-dY03Jvn2/ucam-murcia-G2F5XzYm/summary/stats/?mid=4bvzfYVi",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/sevilla-dY03Jvn2/ucam-murcia-G2F5XzYm/?mid=4bvzfYVi"
   },
@@ -2029,8 +2084,63 @@
     "home": "Numancia",
     "home_goals": 2,
     "id": "6qpORFna",
+    "shots": {
+      "AS": 15,
+      "AST": 0,
+      "HS": 16,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "29.01.2017",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/numancia-I7HizxOs/summary/stats/?mid=6qpORFna",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/numancia-I7HizxOs/?mid=6qpORFna"
   },
@@ -7163,8 +7273,63 @@
     "home": "Mallorca",
     "home_goals": 0,
     "id": "SbYWPgHB",
+    "shots": {
+      "AS": 12,
+      "AST": 3,
+      "HS": 16,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "29.01.2017",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/mallorca-4jDQxrbf/summary/stats/?mid=SbYWPgHB",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/mallorca-4jDQxrbf/?mid=SbYWPgHB"
   },
@@ -11234,8 +11399,63 @@
     "home": "Cordoba",
     "home_goals": 1,
     "id": "jD5gsenn",
+    "shots": {
+      "AS": 9,
+      "AST": 3,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "29.01.2017",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "25",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/ucam-murcia-G2F5XzYm/summary/stats/?mid=jD5gsenn",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/ucam-murcia-G2F5XzYm/?mid=jD5gsenn"
   },
@@ -13479,8 +13699,63 @@
     "home": "Zaragoza",
     "home_goals": 1,
     "id": "pz5ctF1h",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 9,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "29.01.2017",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "7",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/zaragoza-za7D2lO5/summary/stats/?mid=pz5ctF1h",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/zaragoza-za7D2lO5/?mid=pz5ctF1h"
   },
@@ -14846,8 +15121,63 @@
     "home": "Almeria",
     "home_goals": 3,
     "id": "vZyyPDWH",
+    "shots": {
+      "AS": 17,
+      "AST": 5,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "29.01.2017",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "17",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "17",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "10",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/real-oviedo-SzYzw34K/summary/stats/?mid=vZyyPDWH",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/real-oviedo-SzYzw34K/?mid=vZyyPDWH"
   },
