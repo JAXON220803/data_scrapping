@@ -3433,7 +3433,7 @@
           "fixtures": 424,
           "inventory_complete": true,
           "inventory_shortfall": 38,
-          "last_error": null,
+          "last_error": "Match SExGA2fA: Statistics were not rendered; source response needs another attempt",
           "phase": "statistics",
           "reason": null,
           "statistics_available": 147,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-23T06:14:20.992513+00:00"
+  "updated_utc": "2026-12-23T06:22:15.455430+00:00"
 }
