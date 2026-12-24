@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 3558,
-  "filled_cells_percent": 11.8345,
-  "filled_percent": 11.8312,
+  "completed_missing_matches": 3563,
+  "filled_cells_percent": 11.8512,
+  "filled_percent": 11.8478,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 9190,
-  "provider_records_with_all_shots": 4469,
-  "provider_records_with_statistics": 4473,
-  "recovered_cells": 14236,
+  "provider_records_with_all_shots": 4475,
+  "provider_records_with_statistics": 4479,
+  "recovered_cells": 14256,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 26515,
+  "reference_matches_still_missing_shots": 26510,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -3420,24 +3420,24 @@
       }
     },
     {
-      "cells_recovered": 1060,
-      "completed_missing_matches": 265,
-      "filled_percent": 57.3593,
+      "cells_recovered": 1080,
+      "completed_missing_matches": 270,
+      "filled_percent": 58.4416,
       "id": "Spain/SP2/2016-2017",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 197,
+      "remaining_missing_shots": 192,
       "sources": {
         "flashscore": {
-          "all_shot_values": 321,
+          "all_shot_values": 327,
           "fixtures": 424,
           "inventory_complete": true,
           "inventory_shortfall": 38,
           "last_error": "Match SExGA2fA: Statistics were not rendered; source response needs another attempt",
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 321,
-          "statistics_checked": 321
+          "statistics_available": 327,
+          "statistics_checked": 327
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-24T01:56:14.654573+00:00"
+  "updated_utc": "2026-12-24T02:02:14.357999+00:00"
 }

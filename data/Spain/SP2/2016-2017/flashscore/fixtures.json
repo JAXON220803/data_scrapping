@@ -3005,8 +3005,63 @@
     "home": "Getafe",
     "home_goals": 1,
     "id": "6y2PKGhb",
+    "shots": {
+      "AS": 7,
+      "AST": 2,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "22.04.2017",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "21",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/gimnastic-de-tarragona-WSv960Hk/summary/stats/?mid=6y2PKGhb",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/gimnastic-de-tarragona-WSv960Hk/?mid=6y2PKGhb"
   },
@@ -5762,8 +5817,63 @@
     "home": "Girona",
     "home_goals": 1,
     "id": "EoH93FNN",
+    "shots": {
+      "AS": 17,
+      "AST": 7,
+      "HS": 15,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "22.04.2017",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "17",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "17",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "8",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/ucam-murcia-G2F5XzYm/summary/stats/?mid=EoH93FNN",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/ucam-murcia-G2F5XzYm/?mid=EoH93FNN"
   },
@@ -12719,8 +12829,63 @@
     "home": "Oviedo",
     "home_goals": 1,
     "id": "YVctbgoo",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "21.04.2017",
+    "statistics": [
+      {
+        "away": "60%",
+        "home": "40%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/real-oviedo-SzYzw34K/summary/stats/?mid=YVctbgoo",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/real-oviedo-SzYzw34K/?mid=YVctbgoo"
   },
@@ -14478,8 +14643,63 @@
     "home": "Rayo Vallecano",
     "home_goals": 2,
     "id": "dA6E2ZxU",
+    "shots": {
+      "AS": 10,
+      "AST": 1,
+      "HS": 18,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "22.04.2017",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/rayo-vallecano-8bcjFy6O/summary/stats/?mid=dA6E2ZxU",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/rayo-vallecano-8bcjFy6O/?mid=dA6E2ZxU"
   },
@@ -18225,8 +18445,63 @@
     "home": "Cadiz CF",
     "home_goals": 1,
     "id": "nZoOMxOo",
+    "shots": {
+      "AS": 8,
+      "AST": 2,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "22.04.2017",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/levante-G8FL0ShI/summary/stats/?mid=nZoOMxOo",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/levante-G8FL0ShI/?mid=nZoOMxOo"
   },
@@ -22255,8 +22530,63 @@
     "home": "Valladolid",
     "home_goals": 2,
     "id": "zHgtHYiN",
+    "shots": {
+      "AS": 7,
+      "AST": 1,
+      "HS": 11,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "22.04.2017",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/valladolid-zkpajjvm/summary/stats/?mid=zHgtHYiN",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/valladolid-zkpajjvm/?mid=zHgtHYiN"
   },
