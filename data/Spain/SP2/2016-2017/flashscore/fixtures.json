@@ -164,8 +164,63 @@
     "home": "Sevilla FC B",
     "home_goals": 1,
     "id": "0MJQnWtF",
+    "shots": {
+      "AS": 15,
+      "AST": 5,
+      "HS": 15,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "26.03.2017",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/sevilla-dY03Jvn2/summary/stats/?mid=0MJQnWtF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/sevilla-dY03Jvn2/?mid=0MJQnWtF"
   },
@@ -4750,8 +4805,63 @@
     "home": "Reus FCR",
     "home_goals": 0,
     "id": "EBrdXjsS",
+    "shots": {
+      "AS": 5,
+      "AST": 0,
+      "HS": 12,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "26.03.2017",
+    "statistics": [
+      {
+        "away": "34%",
+        "home": "66%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/ucam-murcia-G2F5XzYm/summary/stats/?mid=EBrdXjsS",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/ucam-murcia-G2F5XzYm/?mid=EBrdXjsS"
   },
@@ -6212,8 +6322,63 @@
     "home": "Elche",
     "home_goals": 0,
     "id": "IcULmCR8",
+    "shots": {
+      "AS": 11,
+      "AST": 5,
+      "HS": 18,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "26.03.2017",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "13",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "5",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/zaragoza-za7D2lO5/summary/stats/?mid=IcULmCR8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/zaragoza-za7D2lO5/?mid=IcULmCR8"
   },
@@ -15350,8 +15515,63 @@
     "home": "Almeria",
     "home_goals": 3,
     "id": "jixzQ8Z1",
+    "shots": {
+      "AS": 11,
+      "AST": 1,
+      "HS": 5,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "25.03.2017",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "9",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "19",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/almeria-nF2Vy2D0/summary/stats/?mid=jixzQ8Z1",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/almeria-nF2Vy2D0/?mid=jixzQ8Z1"
   },
@@ -19014,8 +19234,63 @@
     "home": "Valladolid",
     "home_goals": 1,
     "id": "v7VHlhC2",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 14,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "25.03.2017",
+    "statistics": [
+      {
+        "away": "36%",
+        "home": "64%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/valladolid-zkpajjvm/summary/stats/?mid=v7VHlhC2",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/valladolid-zkpajjvm/?mid=v7VHlhC2"
   },
@@ -19287,8 +19562,63 @@
     "home": "Numancia",
     "home_goals": 0,
     "id": "vgjqzgc9",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 10,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "25.03.2017",
+    "statistics": [
+      {
+        "away": "59%",
+        "home": "41%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/rayo-vallecano-8bcjFy6O/summary/stats/?mid=vgjqzgc9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/rayo-vallecano-8bcjFy6O/?mid=vgjqzgc9"
   },
