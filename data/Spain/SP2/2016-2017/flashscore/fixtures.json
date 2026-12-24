@@ -9377,8 +9377,63 @@
     "home": "Levante",
     "home_goals": 0,
     "id": "QRFY12nJ",
+    "shots": {
+      "AS": 9,
+      "AST": 1,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "17.04.2017",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/reus-fc-reddis-IDGLjl6p/summary/stats/?mid=QRFY12nJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/reus-fc-reddis-IDGLjl6p/?mid=QRFY12nJ"
   },
@@ -10298,8 +10353,63 @@
     "home": "Sevilla FC B",
     "home_goals": 6,
     "id": "SUEc6Hw5",
+    "shots": {
+      "AS": 11,
+      "AST": 6,
+      "HS": 16,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "16.04.2017",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "22",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/sevilla-dY03Jvn2/valladolid-zkpajjvm/summary/stats/?mid=SUEc6Hw5",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/sevilla-dY03Jvn2/valladolid-zkpajjvm/?mid=SUEc6Hw5"
   },
@@ -12542,8 +12652,63 @@
     "home": "Zaragoza",
     "home_goals": 1,
     "id": "YVLl8w9h",
+    "shots": {
+      "AS": 8,
+      "AST": 1,
+      "HS": 15,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "16.04.2017",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/zaragoza-za7D2lO5/summary/stats/?mid=YVLl8w9h",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/zaragoza-za7D2lO5/?mid=YVLl8w9h"
   },
@@ -15605,8 +15770,63 @@
     "home": "Lugo",
     "home_goals": 2,
     "id": "hEHQ3OH6",
+    "shots": {
+      "AS": 13,
+      "AST": 4,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "16.04.2017",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/real-oviedo-SzYzw34K/summary/stats/?mid=hEHQ3OH6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/real-oviedo-SzYzw34K/?mid=hEHQ3OH6"
   },
@@ -18467,8 +18687,63 @@
     "home": "Cordoba",
     "home_goals": 1,
     "id": "p6Ph7cOb",
+    "shots": {
+      "AS": 4,
+      "AST": 1,
+      "HS": 10,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "16.04.2017",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/cordoba-CWuejruc/summary/stats/?mid=p6Ph7cOb",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/cordoba-CWuejruc/?mid=p6Ph7cOb"
   },
@@ -20688,8 +20963,63 @@
     "home": "UCAM Murcia",
     "home_goals": 0,
     "id": "vBDM4420",
+    "shots": {
+      "AS": 16,
+      "AST": 2,
+      "HS": 17,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "16.04.2017",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "9",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "12",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/rayo-vallecano-8bcjFy6O/ucam-murcia-G2F5XzYm/summary/stats/?mid=vBDM4420",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/rayo-vallecano-8bcjFy6O/ucam-murcia-G2F5XzYm/?mid=vBDM4420"
   },
