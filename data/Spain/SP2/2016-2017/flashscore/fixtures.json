@@ -3254,8 +3254,63 @@
     "home": "Tenerife",
     "home_goals": 1,
     "id": "8nNYpABR",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 8,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "02.04.2017",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/tenerife-IHv6nz80/summary/stats/?mid=8nNYpABR",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/tenerife-IHv6nz80/?mid=8nNYpABR"
   },
@@ -6329,8 +6384,63 @@
     "home": "Zaragoza",
     "home_goals": 1,
     "id": "IJ5d0kBE",
+    "shots": {
+      "AS": 13,
+      "AST": 3,
+      "HS": 14,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "02.04.2017",
+    "statistics": [
+      {
+        "away": "37%",
+        "home": "63%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/valladolid-zkpajjvm/zaragoza-za7D2lO5/summary/stats/?mid=IJ5d0kBE",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/valladolid-zkpajjvm/zaragoza-za7D2lO5/?mid=IJ5d0kBE"
   },
@@ -8420,8 +8530,63 @@
     "home": "Levante",
     "home_goals": 2,
     "id": "OKO5wS31",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "01.04.2017",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "4",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/mirandes-48Z7G1Sf/summary/stats/?mid=OKO5wS31",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/levante-G8FL0ShI/mirandes-48Z7G1Sf/?mid=OKO5wS31"
   },
@@ -10683,8 +10848,63 @@
     "home": "Huesca",
     "home_goals": 0,
     "id": "UcP1v8le",
+    "shots": {
+      "AS": 5,
+      "AST": 0,
+      "HS": 4,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "01.04.2017",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "21",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/huesca-UytPaaEP/summary/stats/?mid=UcP1v8le",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/huesca-UytPaaEP/?mid=UcP1v8le"
   },
@@ -15187,8 +15407,63 @@
     "home": "Lugo",
     "home_goals": 1,
     "id": "j7QculZl",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "02.04.2017",
+    "statistics": [
+      {
+        "away": "35%",
+        "home": "65%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/reus-fc-reddis-IDGLjl6p/summary/stats/?mid=j7QculZl",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/reus-fc-reddis-IDGLjl6p/?mid=j7QculZl"
   },
@@ -17173,8 +17448,63 @@
     "home": "Cordoba",
     "home_goals": 1,
     "id": "ngA0a9QK",
+    "shots": {
+      "AS": 11,
+      "AST": 4,
+      "HS": 11,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "02.04.2017",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/elche-4jl02tPF/summary/stats/?mid=ngA0a9QK",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/elche-4jl02tPF/?mid=ngA0a9QK"
   },

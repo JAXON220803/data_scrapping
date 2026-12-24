@@ -141320,6 +141320,86 @@
     "value": 2
   },
   {
+    "away": "Getafe",
+    "date": "01/04/17",
+    "field": "AS",
+    "fixture_id": "UcP1v8le",
+    "home": "Huesca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Getafe",
+    "date": "01/04/17",
+    "field": "AST",
+    "fixture_id": "UcP1v8le",
+    "home": "Huesca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 0
+  },
+  {
+    "away": "Getafe",
+    "date": "01/04/17",
+    "field": "HS",
+    "fixture_id": "UcP1v8le",
+    "home": "Huesca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Getafe",
+    "date": "01/04/17",
+    "field": "HST",
+    "fixture_id": "UcP1v8le",
+    "home": "Huesca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 1
+  },
+  {
+    "away": "Mirandes",
+    "date": "01/04/17",
+    "field": "AS",
+    "fixture_id": "OKO5wS31",
+    "home": "Levante",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 9
+  },
+  {
+    "away": "Mirandes",
+    "date": "01/04/17",
+    "field": "AST",
+    "fixture_id": "OKO5wS31",
+    "home": "Levante",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Mirandes",
+    "date": "01/04/17",
+    "field": "HS",
+    "fixture_id": "OKO5wS31",
+    "home": "Levante",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 8
+  },
+  {
+    "away": "Mirandes",
+    "date": "01/04/17",
+    "field": "HST",
+    "fixture_id": "OKO5wS31",
+    "home": "Levante",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 5
+  },
+  {
     "away": "Cadiz",
     "date": "01/04/17",
     "field": "AS",
@@ -141358,5 +141438,125 @@
     "source": "flashscore",
     "target": "Spain/SP2/2016-2017",
     "value": 4
+  },
+  {
+    "away": "Elche",
+    "date": "02/04/17",
+    "field": "AS",
+    "fixture_id": "ngA0a9QK",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 11
+  },
+  {
+    "away": "Elche",
+    "date": "02/04/17",
+    "field": "AST",
+    "fixture_id": "ngA0a9QK",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 4
+  },
+  {
+    "away": "Elche",
+    "date": "02/04/17",
+    "field": "HS",
+    "fixture_id": "ngA0a9QK",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 11
+  },
+  {
+    "away": "Elche",
+    "date": "02/04/17",
+    "field": "HST",
+    "fixture_id": "ngA0a9QK",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Oviedo",
+    "date": "02/04/17",
+    "field": "AS",
+    "fixture_id": "8nNYpABR",
+    "home": "Tenerife",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 9
+  },
+  {
+    "away": "Oviedo",
+    "date": "02/04/17",
+    "field": "AST",
+    "fixture_id": "8nNYpABR",
+    "home": "Tenerife",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Oviedo",
+    "date": "02/04/17",
+    "field": "HS",
+    "fixture_id": "8nNYpABR",
+    "home": "Tenerife",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 8
+  },
+  {
+    "away": "Oviedo",
+    "date": "02/04/17",
+    "field": "HST",
+    "fixture_id": "8nNYpABR",
+    "home": "Tenerife",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 1
+  },
+  {
+    "away": "Valladolid",
+    "date": "02/04/17",
+    "field": "AS",
+    "fixture_id": "IJ5d0kBE",
+    "home": "Zaragoza",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 13
+  },
+  {
+    "away": "Valladolid",
+    "date": "02/04/17",
+    "field": "AST",
+    "fixture_id": "IJ5d0kBE",
+    "home": "Zaragoza",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Valladolid",
+    "date": "02/04/17",
+    "field": "HS",
+    "fixture_id": "IJ5d0kBE",
+    "home": "Zaragoza",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 14
+  },
+  {
+    "away": "Valladolid",
+    "date": "02/04/17",
+    "field": "HST",
+    "fixture_id": "IJ5d0kBE",
+    "home": "Zaragoza",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 5
   }
 ]
