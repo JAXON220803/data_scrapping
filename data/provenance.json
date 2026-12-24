@@ -142920,6 +142920,86 @@
     "value": 5
   },
   {
+    "away": "Cadiz",
+    "date": "30/04/17",
+    "field": "AS",
+    "fixture_id": "ptt2YZMc",
+    "home": "Alcorcon",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 11
+  },
+  {
+    "away": "Cadiz",
+    "date": "30/04/17",
+    "field": "AST",
+    "fixture_id": "ptt2YZMc",
+    "home": "Alcorcon",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 6
+  },
+  {
+    "away": "Cadiz",
+    "date": "30/04/17",
+    "field": "HS",
+    "fixture_id": "ptt2YZMc",
+    "home": "Alcorcon",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 13
+  },
+  {
+    "away": "Cadiz",
+    "date": "30/04/17",
+    "field": "HST",
+    "fixture_id": "ptt2YZMc",
+    "home": "Alcorcon",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Mirandes",
+    "date": "30/04/17",
+    "field": "AS",
+    "fixture_id": "zVYEVX6G",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 9
+  },
+  {
+    "away": "Mirandes",
+    "date": "30/04/17",
+    "field": "AST",
+    "fixture_id": "zVYEVX6G",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Mirandes",
+    "date": "30/04/17",
+    "field": "HS",
+    "fixture_id": "zVYEVX6G",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 11
+  },
+  {
+    "away": "Mirandes",
+    "date": "30/04/17",
+    "field": "HST",
+    "fixture_id": "zVYEVX6G",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 7
+  },
+  {
     "away": "Girona",
     "date": "30/04/17",
     "field": "AS",
@@ -142998,5 +143078,85 @@
     "source": "flashscore",
     "target": "Spain/SP2/2016-2017",
     "value": 4
+  },
+  {
+    "away": "Alcorcon",
+    "date": "05/05/17",
+    "field": "AS",
+    "fixture_id": "fuklpXL9",
+    "home": "Oviedo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 6
+  },
+  {
+    "away": "Alcorcon",
+    "date": "05/05/17",
+    "field": "AST",
+    "fixture_id": "fuklpXL9",
+    "home": "Oviedo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Alcorcon",
+    "date": "05/05/17",
+    "field": "HS",
+    "fixture_id": "fuklpXL9",
+    "home": "Oviedo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 18
+  },
+  {
+    "away": "Alcorcon",
+    "date": "05/05/17",
+    "field": "HST",
+    "fixture_id": "fuklpXL9",
+    "home": "Oviedo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Elche",
+    "date": "06/05/17",
+    "field": "AS",
+    "fixture_id": "0tYWy9Tk",
+    "home": "Mallorca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 10
+  },
+  {
+    "away": "Elche",
+    "date": "06/05/17",
+    "field": "AST",
+    "fixture_id": "0tYWy9Tk",
+    "home": "Mallorca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 0
+  },
+  {
+    "away": "Elche",
+    "date": "06/05/17",
+    "field": "HS",
+    "fixture_id": "0tYWy9Tk",
+    "home": "Mallorca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 15
+  },
+  {
+    "away": "Elche",
+    "date": "06/05/17",
+    "field": "HST",
+    "fixture_id": "0tYWy9Tk",
+    "home": "Mallorca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 6
   }
 ]
