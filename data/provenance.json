@@ -136880,6 +136880,46 @@
     "value": 4
   },
   {
+    "away": "Gimnastic",
+    "date": "17/12/16",
+    "field": "AS",
+    "fixture_id": "SExGA2fA",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 10
+  },
+  {
+    "away": "Gimnastic",
+    "date": "17/12/16",
+    "field": "AST",
+    "fixture_id": "SExGA2fA",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Gimnastic",
+    "date": "17/12/16",
+    "field": "HS",
+    "fixture_id": "SExGA2fA",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 15
+  },
+  {
+    "away": "Gimnastic",
+    "date": "17/12/16",
+    "field": "HST",
+    "fixture_id": "SExGA2fA",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 7
+  },
+  {
     "away": "Huesca",
     "date": "17/12/16",
     "field": "AS",
@@ -143360,6 +143400,46 @@
     "value": 5
   },
   {
+    "away": "Huesca",
+    "date": "06/05/17",
+    "field": "AS",
+    "fixture_id": "YP0ungic",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "Huesca",
+    "date": "06/05/17",
+    "field": "AST",
+    "fixture_id": "YP0ungic",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Huesca",
+    "date": "06/05/17",
+    "field": "HS",
+    "fixture_id": "YP0ungic",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 12
+  },
+  {
+    "away": "Huesca",
+    "date": "06/05/17",
+    "field": "HST",
+    "fixture_id": "YP0ungic",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 4
+  },
+  {
     "away": "Elche",
     "date": "06/05/17",
     "field": "AS",
@@ -143398,5 +143478,45 @@
     "source": "flashscore",
     "target": "Spain/SP2/2016-2017",
     "value": 6
+  },
+  {
+    "away": "UCAM Murcia",
+    "date": "06/05/17",
+    "field": "AS",
+    "fixture_id": "SSDgOkaj",
+    "home": "Numancia",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 8
+  },
+  {
+    "away": "UCAM Murcia",
+    "date": "06/05/17",
+    "field": "AST",
+    "fixture_id": "SSDgOkaj",
+    "home": "Numancia",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "UCAM Murcia",
+    "date": "06/05/17",
+    "field": "HS",
+    "fixture_id": "SSDgOkaj",
+    "home": "Numancia",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 17
+  },
+  {
+    "away": "UCAM Murcia",
+    "date": "06/05/17",
+    "field": "HST",
+    "fixture_id": "SSDgOkaj",
+    "home": "Numancia",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 3
   }
 ]
