@@ -1,7 +1,7 @@
 {
   "inventory_complete": true,
-  "last_error": "Match SExGA2fA: Statistics were not rendered; source response needs another attempt",
   "next_page": 0,
-  "phase": "statistics",
+  "phase": "done",
+  "reason": "all_source_fixtures_checked",
   "signature": "6f0a42f6aa3cd71e4a25aa6537bd33ecac8e61b66c9167e284e5f1c0b2b34643"
 }

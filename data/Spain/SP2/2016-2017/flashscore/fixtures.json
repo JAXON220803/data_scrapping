@@ -959,8 +959,73 @@
     "home": "Getafe",
     "home_goals": 3,
     "id": "2BqKwBYk",
+    "shots": {
+      "AS": 11,
+      "AST": 3,
+      "HS": 15,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "24.06.2017",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "23",
+        "name": "Throw-ins"
+      },
+      {
+        "away": "11",
+        "home": "6",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/tenerife-IHv6nz80/summary/stats/?mid=2BqKwBYk",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/getafe-dboeiWOt/tenerife-IHv6nz80/?mid=2BqKwBYk"
   },
