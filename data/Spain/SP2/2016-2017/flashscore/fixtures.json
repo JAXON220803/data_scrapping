@@ -837,8 +837,63 @@
     "home": "Reus FCR",
     "home_goals": 1,
     "id": "25hdrBjM",
+    "shots": {
+      "AS": 12,
+      "AST": 5,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "07.05.2017",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "8",
+        "home": "0",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "8",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/zaragoza-za7D2lO5/summary/stats/?mid=25hdrBjM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/reus-fc-reddis-IDGLjl6p/zaragoza-za7D2lO5/?mid=25hdrBjM"
   },
@@ -2084,8 +2139,63 @@
     "home": "Tenerife",
     "home_goals": 2,
     "id": "6JCcN9Ed",
+    "shots": {
+      "AS": 10,
+      "AST": 7,
+      "HS": 16,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "07.05.2017",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/tenerife-IHv6nz80/summary/stats/?mid=6JCcN9Ed",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/tenerife-IHv6nz80/?mid=6JCcN9Ed"
   },
@@ -3693,8 +3803,63 @@
     "home": "Cadiz CF",
     "home_goals": 0,
     "id": "8rghqiyG",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 11,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "07.05.2017",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/gimnastic-de-tarragona-WSv960Hk/summary/stats/?mid=8rghqiyG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/gimnastic-de-tarragona-WSv960Hk/?mid=8rghqiyG"
   },
@@ -9205,8 +9370,63 @@
     "home": "Mirandes",
     "home_goals": 0,
     "id": "MkZSxkEq",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 14,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "07.05.2017",
+    "statistics": [
+      {
+        "away": "36%",
+        "home": "64%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "0",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/sevilla-dY03Jvn2/summary/stats/?mid=MkZSxkEq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/sevilla-dY03Jvn2/?mid=MkZSxkEq"
   },
@@ -16084,8 +16304,63 @@
     "home": "Almeria",
     "home_goals": 0,
     "id": "f3XzyTrd",
+    "shots": {
+      "AS": 14,
+      "AST": 7,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "07.05.2017",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/valladolid-zkpajjvm/summary/stats/?mid=f3XzyTrd",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/valladolid-zkpajjvm/?mid=f3XzyTrd"
   },
@@ -22336,8 +22611,63 @@
     "home": "Getafe",
     "home_goals": 2,
     "id": "tdi0sV5S",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "07.05.2017",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "6",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/getafe-dboeiWOt/summary/stats/?mid=tdi0sV5S",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/getafe-dboeiWOt/?mid=tdi0sV5S"
   },
