@@ -540,8 +540,58 @@
     "home": "Elche",
     "home_goals": 1,
     "id": "4Q4rncqG",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 6,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "27.09.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "14",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/real-oviedo-SzYzw34K/summary/stats/?mid=4Q4rncqG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/real-oviedo-SzYzw34K/?mid=4Q4rncqG"
   },
@@ -1716,8 +1766,58 @@
     "home": "Alcorcon",
     "home_goals": 1,
     "id": "IT8noHbM",
+    "shots": {
+      "AS": 11,
+      "AST": 8,
+      "HS": 13,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "26.09.2015",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "34",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/numancia-I7HizxOs/summary/stats/?mid=IT8noHbM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/numancia-I7HizxOs/?mid=IT8noHbM"
   },
@@ -1800,8 +1900,58 @@
     "home": "Lugo",
     "home_goals": 0,
     "id": "KCPIwZjd",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "26.09.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "9",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/zaragoza-za7D2lO5/summary/stats/?mid=KCPIwZjd",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/zaragoza-za7D2lO5/?mid=KCPIwZjd"
   },
@@ -1932,8 +2082,58 @@
     "home": "Ponferradina",
     "home_goals": 1,
     "id": "M1FwmwU9",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 12,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "26.09.2015",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "19",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/ponferradina-0UFPgH6a/summary/stats/?mid=M1FwmwU9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/ponferradina-0UFPgH6a/?mid=M1FwmwU9"
   },
@@ -4778,8 +4978,58 @@
     "home": "Mallorca",
     "home_goals": 0,
     "id": "rBGZmJE3",
+    "shots": {
+      "AS": 15,
+      "AST": 4,
+      "HS": 12,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "26.09.2015",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "11",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "23",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/mallorca-4jDQxrbf/summary/stats/?mid=rBGZmJE3",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/mallorca-4jDQxrbf/?mid=rBGZmJE3"
   },
@@ -4946,8 +5196,53 @@
     "home": "Osasuna",
     "home_goals": 0,
     "id": "tMQEvFyj",
+    "shots": {
+      "AS": 4,
+      "AST": 1,
+      "HS": 13,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "26.09.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "9",
+        "home": "13",
+        "name": "Free kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/osasuna-ETdxjU8a/summary/stats/?mid=tMQEvFyj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/osasuna-ETdxjU8a/?mid=tMQEvFyj"
   },
