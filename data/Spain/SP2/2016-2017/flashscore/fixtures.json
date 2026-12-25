@@ -6333,10 +6333,63 @@
     "home": "Valladolid",
     "home_goals": 5,
     "id": "G4GPk1Ip",
-    "last_error": "Statistics were not rendered; source response needs another attempt",
-    "retry_at": 1798092982.0533278,
+    "shots": {
+      "AS": 11,
+      "AST": 2,
+      "HS": 13,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "11.12.2016",
+    "statistics": [
+      {
+        "away": "37%",
+        "home": "63%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "6",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/valladolid-zkpajjvm/summary/stats/?mid=G4GPk1Ip",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/valladolid-zkpajjvm/?mid=G4GPk1Ip"
   },
@@ -8565,10 +8618,63 @@
     "home": "Lugo",
     "home_goals": 3,
     "id": "M3xMhUYO",
-    "last_error": "Statistics were not rendered; source response needs another attempt",
-    "retry_at": 1798093022.174094,
+    "shots": {
+      "AS": 14,
+      "AST": 6,
+      "HS": 18,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "11.12.2016",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Offsides"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/numancia-I7HizxOs/summary/stats/?mid=M3xMhUYO",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/numancia-I7HizxOs/?mid=M3xMhUYO"
   },
@@ -11568,10 +11674,63 @@
     "home": "Cordoba",
     "home_goals": 1,
     "id": "Stam9kJ5",
-    "last_error": "Statistics were not rendered; source response needs another attempt",
-    "retry_at": 1798093062.2941532,
+    "shots": {
+      "AS": 14,
+      "AST": 5,
+      "HS": 14,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "11.12.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/cordoba-CWuejruc/summary/stats/?mid=Stam9kJ5",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/cordoba-CWuejruc/?mid=Stam9kJ5"
   },
@@ -11783,10 +11942,63 @@
     "home": "Almeria",
     "home_goals": 2,
     "id": "U7KTlLXj",
-    "last_error": "Statistics were not rendered; source response needs another attempt",
-    "retry_at": 1798093102.4219823,
+    "shots": {
+      "AS": 13,
+      "AST": 3,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "11.12.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/mallorca-4jDQxrbf/summary/stats/?mid=U7KTlLXj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/mallorca-4jDQxrbf/?mid=U7KTlLXj"
   },
@@ -16052,10 +16264,63 @@
     "home": "Alcorcon",
     "home_goals": 2,
     "id": "fi7zCiZn",
-    "last_error": "Statistics were not rendered; source response needs another attempt",
-    "retry_at": 1798093142.540299,
+    "shots": {
+      "AS": 12,
+      "AST": 5,
+      "HS": 12,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "11.12.2016",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "23",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/girona-nNNpcUSL/summary/stats/?mid=fi7zCiZn",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/girona-nNNpcUSL/?mid=fi7zCiZn"
   },
@@ -18347,10 +18612,63 @@
     "home": "Zaragoza",
     "home_goals": 2,
     "id": "lj0qAV3a",
-    "last_error": "Statistics were not rendered; source response needs another attempt",
-    "retry_at": 1798093182.682733,
+    "shots": {
+      "AS": 10,
+      "AST": 1,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "11.12.2016",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/zaragoza-za7D2lO5/summary/stats/?mid=lj0qAV3a",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/zaragoza-za7D2lO5/?mid=lj0qAV3a"
   },
