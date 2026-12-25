@@ -144920,6 +144920,46 @@
     "value": 6
   },
   {
+    "away": "Zaragoza",
+    "date": "04/06/17",
+    "field": "AS",
+    "fixture_id": "nDEKjEfH",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Zaragoza",
+    "date": "04/06/17",
+    "field": "AST",
+    "fixture_id": "nDEKjEfH",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 0
+  },
+  {
+    "away": "Zaragoza",
+    "date": "04/06/17",
+    "field": "HS",
+    "fixture_id": "nDEKjEfH",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 0
+  },
+  {
+    "away": "Zaragoza",
+    "date": "04/06/17",
+    "field": "HST",
+    "fixture_id": "nDEKjEfH",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 0
+  },
+  {
     "away": "Numancia",
     "date": "04/06/17",
     "field": "AS",
@@ -145000,6 +145040,46 @@
     "value": 7
   },
   {
+    "away": "Sevilla B",
+    "date": "04/06/17",
+    "field": "AS",
+    "fixture_id": "fwISlhPT",
+    "home": "Oviedo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 8
+  },
+  {
+    "away": "Sevilla B",
+    "date": "04/06/17",
+    "field": "AST",
+    "fixture_id": "fwISlhPT",
+    "home": "Oviedo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Sevilla B",
+    "date": "04/06/17",
+    "field": "HS",
+    "fixture_id": "fwISlhPT",
+    "home": "Oviedo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 20
+  },
+  {
+    "away": "Sevilla B",
+    "date": "04/06/17",
+    "field": "HST",
+    "fixture_id": "fwISlhPT",
+    "home": "Oviedo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 6
+  },
+  {
     "away": "Gimnastic",
     "date": "04/06/17",
     "field": "AS",
@@ -145078,5 +145158,125 @@
     "source": "flashscore",
     "target": "Spain/SP2/2016-2017",
     "value": 3
+  },
+  {
+    "away": "Girona",
+    "date": "10/06/17",
+    "field": "AS",
+    "fixture_id": "A9SNoP8k",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 11
+  },
+  {
+    "away": "Girona",
+    "date": "10/06/17",
+    "field": "AST",
+    "fixture_id": "A9SNoP8k",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "Girona",
+    "date": "10/06/17",
+    "field": "HS",
+    "fixture_id": "A9SNoP8k",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 16
+  },
+  {
+    "away": "Girona",
+    "date": "10/06/17",
+    "field": "HST",
+    "fixture_id": "A9SNoP8k",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 6
+  },
+  {
+    "away": "UCAM Murcia",
+    "date": "10/06/17",
+    "field": "AS",
+    "fixture_id": "4A0j4XOG",
+    "home": "Gimnastic",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 7
+  },
+  {
+    "away": "UCAM Murcia",
+    "date": "10/06/17",
+    "field": "AST",
+    "fixture_id": "4A0j4XOG",
+    "home": "Gimnastic",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 3
+  },
+  {
+    "away": "UCAM Murcia",
+    "date": "10/06/17",
+    "field": "HS",
+    "fixture_id": "4A0j4XOG",
+    "home": "Gimnastic",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 13
+  },
+  {
+    "away": "UCAM Murcia",
+    "date": "10/06/17",
+    "field": "HST",
+    "fixture_id": "4A0j4XOG",
+    "home": "Gimnastic",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Cadiz",
+    "date": "10/06/17",
+    "field": "AS",
+    "fixture_id": "KvAE8nG2",
+    "home": "Valladolid",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 5
+  },
+  {
+    "away": "Cadiz",
+    "date": "10/06/17",
+    "field": "AST",
+    "fixture_id": "KvAE8nG2",
+    "home": "Valladolid",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 2
+  },
+  {
+    "away": "Cadiz",
+    "date": "10/06/17",
+    "field": "HS",
+    "fixture_id": "KvAE8nG2",
+    "home": "Valladolid",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 23
+  },
+  {
+    "away": "Cadiz",
+    "date": "10/06/17",
+    "field": "HST",
+    "fixture_id": "KvAE8nG2",
+    "home": "Valladolid",
+    "source": "flashscore",
+    "target": "Spain/SP2/2016-2017",
+    "value": 14
   }
 ]
