@@ -367,8 +367,63 @@
     "home": "Osasuna",
     "home_goals": 1,
     "id": "2FeHaVV5",
+    "shots": {
+      "AS": 13,
+      "AST": 7,
+      "HS": 9,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "28.11.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/osasuna-ETdxjU8a/summary/stats/?mid=2FeHaVV5",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/osasuna-ETdxjU8a/?mid=2FeHaVV5"
   },
@@ -625,8 +680,63 @@
     "home": "Almeria",
     "home_goals": 1,
     "id": "2iDU8Z8J",
+    "shots": {
+      "AS": 11,
+      "AST": 5,
+      "HS": 7,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "28.11.2015",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "19",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/numancia-I7HizxOs/summary/stats/?mid=2iDU8Z8J",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/numancia-I7HizxOs/?mid=2iDU8Z8J"
   },
@@ -2922,8 +3032,63 @@
     "home": "Leganes",
     "home_goals": 1,
     "id": "GfHY7gOP",
+    "shots": {
+      "AS": 11,
+      "AST": 0,
+      "HS": 16,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "28.11.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/leganes-Mi0rXQg7/summary/stats/?mid=GfHY7gOP",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/leganes-Mi0rXQg7/?mid=GfHY7gOP"
   },
@@ -7149,8 +7314,63 @@
     "home": "Valladolid",
     "home_goals": 0,
     "id": "hGnVmYWg",
+    "shots": {
+      "AS": 14,
+      "AST": 6,
+      "HS": 14,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "22.11.2015",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "22",
+        "home": "22",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/valladolid-zkpajjvm/summary/stats/?mid=hGnVmYWg",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/valladolid-zkpajjvm/?mid=hGnVmYWg"
   },
@@ -9136,8 +9356,63 @@
     "home": "Alcorcon",
     "home_goals": 1,
     "id": "rscefzfQ",
+    "shots": {
+      "AS": 8,
+      "AST": 0,
+      "HS": 8,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "22.11.2015",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/zaragoza-za7D2lO5/summary/stats/?mid=rscefzfQ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/zaragoza-za7D2lO5/?mid=rscefzfQ"
   },
@@ -10410,8 +10685,63 @@
     "home": "Girona",
     "home_goals": 3,
     "id": "zuxzmhn0",
+    "shots": {
+      "AS": 8,
+      "AST": 5,
+      "HS": 14,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "22.11.2015",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "9",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/girona-nNNpcUSL/summary/stats/?mid=zuxzmhn0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/girona-nNNpcUSL/?mid=zuxzmhn0"
   },
