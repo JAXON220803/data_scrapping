@@ -240,8 +240,63 @@
     "home": "Mallorca",
     "home_goals": 1,
     "id": "0nZopjWI",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 17,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "21.11.2015",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/mallorca-4jDQxrbf/summary/stats/?mid=0nZopjWI",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/mallorca-4jDQxrbf/?mid=0nZopjWI"
   },
@@ -3926,8 +3981,63 @@
     "home": "Elche",
     "home_goals": 0,
     "id": "MezroWGC",
+    "shots": {
+      "AS": 8,
+      "AST": 2,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "21.11.2015",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/elche-4jl02tPF/summary/stats/?mid=MezroWGC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/elche-4jl02tPF/?mid=MezroWGC"
   },
@@ -4498,8 +4608,58 @@
     "home": "Cordoba",
     "home_goals": 1,
     "id": "QmiGg33F",
+    "shots": {
+      "AS": 11,
+      "AST": 5,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "15.11.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "18",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/huesca-UytPaaEP/summary/stats/?mid=QmiGg33F",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/huesca-UytPaaEP/?mid=QmiGg33F"
   },
@@ -5942,8 +6102,58 @@
     "home": "Almeria",
     "home_goals": 1,
     "id": "bLcRlg0j",
+    "shots": {
+      "AS": 13,
+      "AST": 8,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "15.11.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/ponferradina-0UFPgH6a/summary/stats/?mid=bLcRlg0j",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/ponferradina-0UFPgH6a/?mid=bLcRlg0j"
   },
@@ -9008,8 +9218,58 @@
     "home": "Oviedo",
     "home_goals": 2,
     "id": "vXl4d5Jd",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 9,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "15.11.2015",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/real-oviedo-SzYzw34K/summary/stats/?mid=vXl4d5Jd",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/real-oviedo-SzYzw34K/?mid=vXl4d5Jd"
   },
@@ -9632,8 +9892,58 @@
     "home": "Osasuna",
     "home_goals": 2,
     "id": "zRd1YhX6",
+    "shots": {
+      "AS": 5,
+      "AST": 1,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "15.11.2015",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/osasuna-ETdxjU8a/summary/stats/?mid=zRd1YhX6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/osasuna-ETdxjU8a/?mid=zRd1YhX6"
   },
