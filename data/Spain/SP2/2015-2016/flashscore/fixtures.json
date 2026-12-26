@@ -1270,8 +1270,58 @@
     "home": "Zaragoza",
     "home_goals": 0,
     "id": "6o5pxyYs",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "15.11.2015",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "13",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/valladolid-zkpajjvm/zaragoza-za7D2lO5/summary/stats/?mid=6o5pxyYs",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/valladolid-zkpajjvm/zaragoza-za7D2lO5/?mid=6o5pxyYs"
   },
@@ -2014,8 +2064,58 @@
     "home": "Som Maresme",
     "home_goals": 2,
     "id": "CpmCfql9",
+    "shots": {
+      "AS": 14,
+      "AST": 7,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "15.11.2015",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "40",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/som-maresme-zgXOPZmr/summary/stats/?mid=CpmCfql9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/som-maresme-zgXOPZmr/?mid=CpmCfql9"
   },
@@ -2980,8 +3080,58 @@
     "home": "Leganes",
     "home_goals": 3,
     "id": "INm8ePY2",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "14.11.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "7",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/leganes-Mi0rXQg7/summary/stats/?mid=INm8ePY2",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/leganes-Mi0rXQg7/?mid=INm8ePY2"
   },
@@ -6538,8 +6688,58 @@
     "home": "Lugo",
     "home_goals": 1,
     "id": "h27dZYH0",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 9,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "14.11.2015",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "17",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/lugo-IJTeVFYq/summary/stats/?mid=h27dZYH0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/lugo-IJTeVFYq/?mid=h27dZYH0"
   },
@@ -7905,8 +8105,58 @@
     "home": "Alaves",
     "home_goals": 1,
     "id": "px4lyeml",
+    "shots": {
+      "AS": 11,
+      "AST": 2,
+      "HS": 6,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "14.11.2015",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "9",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/girona-nNNpcUSL/summary/stats/?mid=px4lyeml",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/girona-nNNpcUSL/?mid=px4lyeml"
   },
@@ -8992,8 +9242,58 @@
     "home": "Mirandes",
     "home_goals": 3,
     "id": "xCdVmDFd",
+    "shots": {
+      "AS": 3,
+      "AST": 2,
+      "HS": 18,
+      "HST": 12
+    },
     "source": "flashscore",
     "source_status": "14.11.2015",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "12",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "11",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "33",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/mirandes-48Z7G1Sf/summary/stats/?mid=xCdVmDFd",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/mirandes-48Z7G1Sf/?mid=xCdVmDFd"
   },
