@@ -324,8 +324,58 @@
     "home": "Som Maresme",
     "home_goals": 3,
     "id": "2JV4Kjkr",
+    "shots": {
+      "AS": 15,
+      "AST": 8,
+      "HS": 13,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "18.10.2015",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "34",
+        "home": "20",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/som-maresme-zgXOPZmr/valladolid-zkpajjvm/summary/stats/?mid=2JV4Kjkr",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/som-maresme-zgXOPZmr/valladolid-zkpajjvm/?mid=2JV4Kjkr"
   },
@@ -2308,8 +2358,58 @@
     "home": "Zaragoza",
     "home_goals": 2,
     "id": "GvoqLNug",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 9,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "18.10.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "26",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "20",
+        "home": "18",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/tenerife-IHv6nz80/zaragoza-za7D2lO5/summary/stats/?mid=GvoqLNug",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/tenerife-IHv6nz80/zaragoza-za7D2lO5/?mid=GvoqLNug"
   },
@@ -4070,8 +4170,58 @@
     "home": "Cordoba",
     "home_goals": 3,
     "id": "UqtPFS3D",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 5,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "18.10.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "28",
+        "home": "13",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/numancia-I7HizxOs/summary/stats/?mid=UqtPFS3D",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/numancia-I7HizxOs/?mid=UqtPFS3D"
   },
@@ -4204,8 +4354,58 @@
     "home": "Almeria",
     "home_goals": 2,
     "id": "WlK7vCtE",
+    "shots": {
+      "AS": 8,
+      "AST": 5,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "18.10.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "21",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/elche-4jl02tPF/summary/stats/?mid=WlK7vCtE",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/elche-4jl02tPF/?mid=WlK7vCtE"
   },
@@ -6476,8 +6676,58 @@
     "home": "Osasuna",
     "home_goals": 1,
     "id": "rRnyNqBt",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "17.10.2015",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "9",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "34",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/osasuna-ETdxjU8a/summary/stats/?mid=rRnyNqBt",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/osasuna-ETdxjU8a/?mid=rRnyNqBt"
   },
@@ -6488,8 +6738,58 @@
     "home": "Gimnastic",
     "home_goals": 2,
     "id": "rTwDIUJf",
+    "shots": {
+      "AS": 7,
+      "AST": 2,
+      "HS": 8,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "17.10.2015",
+    "statistics": [
+      {
+        "away": "60%",
+        "home": "40%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "35",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/gimnastic-de-tarragona-WSv960Hk/summary/stats/?mid=rTwDIUJf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/gimnastic-de-tarragona-WSv960Hk/?mid=rTwDIUJf"
   },
