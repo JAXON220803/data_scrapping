@@ -18,8 +18,58 @@
     "home": "Oviedo",
     "home_goals": 3,
     "id": "04l8JA4l",
+    "shots": {
+      "AS": 14,
+      "AST": 5,
+      "HS": 12,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "17.10.2015",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "9",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "9",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "17",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/real-oviedo-SzYzw34K/summary/stats/?mid=04l8JA4l",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/real-oviedo-SzYzw34K/?mid=04l8JA4l"
   },
@@ -2854,8 +2904,58 @@
     "home": "Mirandes",
     "home_goals": 2,
     "id": "MJxHHlZ0",
+    "shots": {
+      "AS": 13,
+      "AST": 6,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "17.10.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "10",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "37",
+        "home": "38",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/mirandes-48Z7G1Sf/summary/stats/?mid=MJxHHlZ0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/mirandes-48Z7G1Sf/?mid=MJxHHlZ0"
   },
@@ -3678,8 +3778,58 @@
     "home": "Mallorca",
     "home_goals": 1,
     "id": "U1ZfCgcL",
+    "shots": {
+      "AS": 7,
+      "AST": 2,
+      "HS": 21,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "11.10.2015",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "12",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/som-maresme-zgXOPZmr/summary/stats/?mid=U1ZfCgcL",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/som-maresme-zgXOPZmr/?mid=U1ZfCgcL"
   },
@@ -4710,8 +4860,58 @@
     "home": "Girona",
     "home_goals": 1,
     "id": "dI2r3kK7",
+    "shots": {
+      "AS": 3,
+      "AST": 2,
+      "HS": 7,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "11.10.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/girona-nNNpcUSL/summary/stats/?mid=dI2r3kK7",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/girona-nNNpcUSL/?mid=dI2r3kK7"
   },
@@ -4758,8 +4958,58 @@
     "home": "Leganes",
     "home_goals": 2,
     "id": "dj2tKsea",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 15,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "17.10.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "33",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/leganes-Mi0rXQg7/summary/stats/?mid=dj2tKsea",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/leganes-Mi0rXQg7/?mid=dj2tKsea"
   },
@@ -5374,8 +5624,58 @@
     "home": "Lugo",
     "home_goals": 1,
     "id": "lCkUQhCE",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 14,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "11.10.2015",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/lugo-IJTeVFYq/summary/stats/?mid=lCkUQhCE",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/lugo-IJTeVFYq/?mid=lCkUQhCE"
   },
