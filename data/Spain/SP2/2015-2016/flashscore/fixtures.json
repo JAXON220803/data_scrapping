@@ -422,8 +422,58 @@
     "home": "Alaves",
     "home_goals": 1,
     "id": "2Va0pv94",
+    "shots": {
+      "AS": 8,
+      "AST": 5,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "01.11.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "42",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/albacete-UirAofN6/summary/stats/?mid=2Va0pv94",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/albacete-UirAofN6/?mid=2Va0pv94"
   },
@@ -3718,8 +3768,58 @@
     "home": "Almeria",
     "home_goals": 1,
     "id": "Ov1doKgb",
+    "shots": {
+      "AS": 10,
+      "AST": 3,
+      "HS": 11,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "01.11.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "28",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/valladolid-zkpajjvm/summary/stats/?mid=Ov1doKgb",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/valladolid-zkpajjvm/?mid=Ov1doKgb"
   },
@@ -4314,8 +4414,58 @@
     "home": "Osasuna",
     "home_goals": 0,
     "id": "U3ngn0vh",
+    "shots": {
+      "AS": 8,
+      "AST": 2,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "01.11.2015",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "13",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "52",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/osasuna-ETdxjU8a/summary/stats/?mid=U3ngn0vh",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/osasuna-ETdxjU8a/?mid=U3ngn0vh"
   },
@@ -5314,8 +5464,58 @@
     "home": "Zaragoza",
     "home_goals": 2,
     "id": "bcg9rIwH",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 13,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "01.11.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "39",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/zaragoza-za7D2lO5/summary/stats/?mid=bcg9rIwH",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/zaragoza-za7D2lO5/?mid=bcg9rIwH"
   },
@@ -5936,8 +6136,58 @@
     "home": "Leganes",
     "home_goals": 0,
     "id": "hKhDsxgN",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 10,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "01.11.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "11",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "25",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/mallorca-4jDQxrbf/summary/stats/?mid=hKhDsxgN",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/mallorca-4jDQxrbf/?mid=hKhDsxgN"
   },
@@ -7970,8 +8220,58 @@
     "home": "Oviedo",
     "home_goals": 0,
     "id": "vZJWUb9H",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 12,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "01.11.2015",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "15",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/real-oviedo-SzYzw34K/summary/stats/?mid=vZJWUb9H",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/real-oviedo-SzYzw34K/?mid=vZJWUb9H"
   },
