@@ -12,10 +12,11 @@
       "target": "Spain/SP2/2015-2016"
     },
     "sofascore": {
+      "previous_status": "Blocked",
       "reason": "HTTP 403: source denied access",
-      "requests": 1,
+      "requests": 0,
       "retry_at": 1798365104.5488443,
-      "status": "Blocked",
+      "status": "waiting_after_error",
       "target": "Netherlands/N1/2016-2017"
     }
   },
@@ -3827,5 +3828,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-26T09:52:27.996115+00:00"
+  "updated_utc": "2026-12-26T16:20:56.850016+00:00"
 }
