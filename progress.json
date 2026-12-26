@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 3669,
-  "filled_cells_percent": 12.2036,
-  "filled_percent": 12.2003,
+  "completed_missing_matches": 3675,
+  "filled_cells_percent": 12.2236,
+  "filled_percent": 12.2203,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 9614,
-  "provider_records_with_all_shots": 4607,
-  "provider_records_with_statistics": 4611,
-  "recovered_cells": 14680,
+  "provider_records_with_all_shots": 4613,
+  "provider_records_with_statistics": 4617,
+  "recovered_cells": 14704,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 26404,
+  "reference_matches_still_missing_shots": 26398,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -3387,24 +3387,24 @@
       }
     },
     {
-      "cells_recovered": 128,
-      "completed_missing_matches": 32,
-      "filled_percent": 6.9264,
+      "cells_recovered": 152,
+      "completed_missing_matches": 38,
+      "filled_percent": 8.2251,
       "id": "Spain/SP2/2015-2016",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 430,
+      "remaining_missing_shots": 424,
       "sources": {
         "flashscore": {
-          "all_shot_values": 35,
+          "all_shot_values": 41,
           "fixtures": 424,
           "inventory_complete": true,
           "inventory_shortfall": 38,
           "last_error": null,
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 35,
-          "statistics_checked": 35
+          "statistics_available": 41,
+          "statistics_checked": 41
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-26T02:49:27.056667+00:00"
+  "updated_utc": "2026-12-26T02:55:34.881431+00:00"
 }

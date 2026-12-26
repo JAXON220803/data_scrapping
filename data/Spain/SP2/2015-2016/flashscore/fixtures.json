@@ -128,8 +128,58 @@
     "home": "Alcorcon",
     "home_goals": 0,
     "id": "0j9Z4Bke",
+    "shots": {
+      "AS": 5,
+      "AST": 3,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "11.10.2015",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "18",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/huesca-UytPaaEP/summary/stats/?mid=0j9Z4Bke",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/huesca-UytPaaEP/?mid=0j9Z4Bke"
   },
@@ -808,8 +858,58 @@
     "home": "Albacete",
     "home_goals": 1,
     "id": "6mpZPCRK",
+    "shots": {
+      "AS": 9,
+      "AST": 8,
+      "HS": 8,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "11.10.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "11",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/zaragoza-za7D2lO5/summary/stats/?mid=6mpZPCRK",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/zaragoza-za7D2lO5/?mid=6mpZPCRK"
   },
@@ -1304,8 +1404,58 @@
     "home": "Valladolid",
     "home_goals": 2,
     "id": "CQOaBDCR",
+    "shots": {
+      "AS": 12,
+      "AST": 7,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "11.10.2015",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/valladolid-zkpajjvm/summary/stats/?mid=CQOaBDCR",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/valladolid-zkpajjvm/?mid=CQOaBDCR"
   },
@@ -2728,8 +2878,58 @@
     "home": "Elche",
     "home_goals": 1,
     "id": "MaAV5izk",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 4,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "10.10.2015",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "32",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/mirandes-48Z7G1Sf/summary/stats/?mid=MaAV5izk",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/mirandes-48Z7G1Sf/?mid=MaAV5izk"
   },
@@ -5718,8 +5918,58 @@
     "home": "Tenerife",
     "home_goals": 0,
     "id": "pvqwPWtR",
+    "shots": {
+      "AS": 7,
+      "AST": 2,
+      "HS": 5,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "10.10.2015",
+    "statistics": [
+      {
+        "away": "58%",
+        "home": "42%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/tenerife-IHv6nz80/summary/stats/?mid=pvqwPWtR",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/tenerife-IHv6nz80/?mid=pvqwPWtR"
   },
@@ -5852,8 +6102,58 @@
     "home": "Ath Bilbao B",
     "home_goals": 0,
     "id": "rFbv4V41",
+    "shots": {
+      "AS": 11,
+      "AST": 5,
+      "HS": 11,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "10.10.2015",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "23",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/numancia-I7HizxOs/summary/stats/?mid=rFbv4V41",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/numancia-I7HizxOs/?mid=rFbv4V41"
   },
