@@ -1813,8 +1813,63 @@
     "home": "Girona",
     "home_goals": 1,
     "id": "8ng396aU",
+    "shots": {
+      "AS": 20,
+      "AST": 6,
+      "HS": 22,
+      "HST": 12
+    },
     "source": "flashscore",
     "source_status": "06.12.2015",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "20",
+        "home": "22",
+        "name": "Total shots"
+      },
+      {
+        "away": "20",
+        "home": "22",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "12",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "11",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/girona-nNNpcUSL/summary/stats/?mid=8ng396aU",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/girona-nNNpcUSL/?mid=8ng396aU"
   },
@@ -3097,8 +3152,63 @@
     "home": "Oviedo",
     "home_goals": 2,
     "id": "GILjEUpa",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 17,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "06.12.2015",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "9",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/som-maresme-zgXOPZmr/summary/stats/?mid=GILjEUpa",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/som-maresme-zgXOPZmr/?mid=GILjEUpa"
   },
@@ -4316,8 +4426,63 @@
     "home": "Ponferradina",
     "home_goals": 3,
     "id": "MVjiC8FB",
+    "shots": {
+      "AS": 8,
+      "AST": 2,
+      "HS": 11,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "06.12.2015",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/ponferradina-0UFPgH6a/summary/stats/?mid=MVjiC8FB",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/ponferradina-0UFPgH6a/?mid=MVjiC8FB"
   },
@@ -4464,8 +4629,63 @@
     "home": "Huesca",
     "home_goals": 1,
     "id": "MeMnFAVh",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 12,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "06.12.2015",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/mirandes-48Z7G1Sf/summary/stats/?mid=MeMnFAVh",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/mirandes-48Z7G1Sf/?mid=MeMnFAVh"
   },
@@ -5115,8 +5335,63 @@
     "home": "Numancia",
     "home_goals": 1,
     "id": "QTSwHW0t",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 7,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "06.12.2015",
+    "statistics": [
+      {
+        "away": "38%",
+        "home": "62%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "13",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "5",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/numancia-I7HizxOs/summary/stats/?mid=QTSwHW0t",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/numancia-I7HizxOs/?mid=QTSwHW0t"
   },
@@ -6322,8 +6597,63 @@
     "home": "Mallorca",
     "home_goals": 2,
     "id": "Y9K9UkVu",
+    "shots": {
+      "AS": 6,
+      "AST": 0,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "06.12.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/mallorca-4jDQxrbf/summary/stats/?mid=Y9K9UkVu",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/mallorca-4jDQxrbf/?mid=Y9K9UkVu"
   },
