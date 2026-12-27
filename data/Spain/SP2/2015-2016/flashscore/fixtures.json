@@ -1710,8 +1710,63 @@
     "home": "Ponferradina",
     "home_goals": 0,
     "id": "8EkhIzr2",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 9,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "19.12.2015",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "10",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/ponferradina-0UFPgH6a/summary/stats/?mid=8EkhIzr2",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/ponferradina-0UFPgH6a/?mid=8EkhIzr2"
   },
@@ -5423,8 +5478,63 @@
     "home": "Elche",
     "home_goals": 2,
     "id": "OMXvtvz9",
+    "shots": {
+      "AS": 10,
+      "AST": 4,
+      "HS": 16,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "18.12.2015",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "14",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/elche-4jl02tPF/summary/stats/?mid=OMXvtvz9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/elche-4jl02tPF/?mid=OMXvtvz9"
   },
@@ -6602,8 +6712,63 @@
     "home": "Numancia",
     "home_goals": 1,
     "id": "UaC5RvLF",
+    "shots": {
+      "AS": 11,
+      "AST": 6,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "19.12.2015",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "16",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/osasuna-ETdxjU8a/summary/stats/?mid=UaC5RvLF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/osasuna-ETdxjU8a/?mid=UaC5RvLF"
   },
@@ -9927,8 +10092,63 @@
     "home": "Osasuna",
     "home_goals": 1,
     "id": "pCx27JTq",
+    "shots": {
+      "AS": 12,
+      "AST": 1,
+      "HS": 14,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "13.12.2015",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/osasuna-ETdxjU8a/summary/stats/?mid=pCx27JTq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/osasuna-ETdxjU8a/?mid=pCx27JTq"
   },
@@ -11066,8 +11286,63 @@
     "home": "Albacete",
     "home_goals": 0,
     "id": "tvWA5cbd",
+    "shots": {
+      "AS": 11,
+      "AST": 5,
+      "HS": 13,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "13.12.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/valladolid-zkpajjvm/summary/stats/?mid=tvWA5cbd",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/valladolid-zkpajjvm/?mid=tvWA5cbd"
   },
@@ -11078,8 +11353,63 @@
     "home": "Leganes",
     "home_goals": 1,
     "id": "tzOHSTah",
+    "shots": {
+      "AS": 11,
+      "AST": 1,
+      "HS": 15,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "13.12.2015",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/leganes-Mi0rXQg7/summary/stats/?mid=tzOHSTah",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/leganes-Mi0rXQg7/?mid=tzOHSTah"
   },

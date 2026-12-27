@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 3764,
-  "filled_cells_percent": 12.5195,
-  "filled_percent": 12.5162,
+  "completed_missing_matches": 3770,
+  "filled_cells_percent": 12.5395,
+  "filled_percent": 12.5362,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 9614,
-  "provider_records_with_all_shots": 4712,
-  "provider_records_with_statistics": 4716,
-  "recovered_cells": 15060,
+  "provider_records_with_all_shots": 4718,
+  "provider_records_with_statistics": 4722,
+  "recovered_cells": 15084,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 26309,
+  "reference_matches_still_missing_shots": 26303,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -3387,24 +3387,24 @@
       }
     },
     {
-      "cells_recovered": 508,
-      "completed_missing_matches": 127,
-      "filled_percent": 27.4892,
+      "cells_recovered": 532,
+      "completed_missing_matches": 133,
+      "filled_percent": 28.7879,
       "id": "Spain/SP2/2015-2016",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 335,
+      "remaining_missing_shots": 329,
       "sources": {
         "flashscore": {
-          "all_shot_values": 140,
+          "all_shot_values": 146,
           "fixtures": 424,
           "inventory_complete": true,
           "inventory_shortfall": 38,
           "last_error": null,
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 140,
-          "statistics_checked": 140
+          "statistics_available": 146,
+          "statistics_checked": 146
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-27T07:28:05.685021+00:00"
+  "updated_utc": "2026-12-27T07:34:27.567063+00:00"
 }
