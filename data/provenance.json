@@ -139560,6 +139560,86 @@
     "value": 3
   },
   {
+    "away": "Mirandes",
+    "date": "07/02/16",
+    "field": "AS",
+    "fixture_id": "nwxiD3Ie",
+    "home": "Lugo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 12
+  },
+  {
+    "away": "Mirandes",
+    "date": "07/02/16",
+    "field": "AST",
+    "fixture_id": "nwxiD3Ie",
+    "home": "Lugo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 7
+  },
+  {
+    "away": "Mirandes",
+    "date": "07/02/16",
+    "field": "HS",
+    "fixture_id": "nwxiD3Ie",
+    "home": "Lugo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 11
+  },
+  {
+    "away": "Mirandes",
+    "date": "07/02/16",
+    "field": "HST",
+    "fixture_id": "nwxiD3Ie",
+    "home": "Lugo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 2
+  },
+  {
+    "away": "Ath Bilbao B",
+    "date": "07/02/16",
+    "field": "AS",
+    "fixture_id": "YPC7LRAF",
+    "home": "Mallorca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 15
+  },
+  {
+    "away": "Ath Bilbao B",
+    "date": "07/02/16",
+    "field": "AST",
+    "fixture_id": "YPC7LRAF",
+    "home": "Mallorca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 5
+  },
+  {
+    "away": "Ath Bilbao B",
+    "date": "07/02/16",
+    "field": "HS",
+    "fixture_id": "YPC7LRAF",
+    "home": "Mallorca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 14
+  },
+  {
+    "away": "Ath Bilbao B",
+    "date": "07/02/16",
+    "field": "HST",
+    "fixture_id": "YPC7LRAF",
+    "home": "Mallorca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 7
+  },
+  {
     "away": "Almeria",
     "date": "07/02/16",
     "field": "AS",
@@ -139598,6 +139678,166 @@
     "source": "flashscore",
     "target": "Spain/SP2/2015-2016",
     "value": 6
+  },
+  {
+    "away": "Lugo",
+    "date": "13/02/16",
+    "field": "AS",
+    "fixture_id": "MDuvCEwJ",
+    "home": "Almeria",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 6
+  },
+  {
+    "away": "Lugo",
+    "date": "13/02/16",
+    "field": "AST",
+    "fixture_id": "MDuvCEwJ",
+    "home": "Almeria",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 4
+  },
+  {
+    "away": "Lugo",
+    "date": "13/02/16",
+    "field": "HS",
+    "fixture_id": "MDuvCEwJ",
+    "home": "Almeria",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 10
+  },
+  {
+    "away": "Lugo",
+    "date": "13/02/16",
+    "field": "HST",
+    "fixture_id": "MDuvCEwJ",
+    "home": "Almeria",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 2
+  },
+  {
+    "away": "Valladolid",
+    "date": "13/02/16",
+    "field": "AS",
+    "fixture_id": "ABNoZpuF",
+    "home": "Ath Bilbao B",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 12
+  },
+  {
+    "away": "Valladolid",
+    "date": "13/02/16",
+    "field": "AST",
+    "fixture_id": "ABNoZpuF",
+    "home": "Ath Bilbao B",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 3
+  },
+  {
+    "away": "Valladolid",
+    "date": "13/02/16",
+    "field": "HS",
+    "fixture_id": "ABNoZpuF",
+    "home": "Ath Bilbao B",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 10
+  },
+  {
+    "away": "Valladolid",
+    "date": "13/02/16",
+    "field": "HST",
+    "fixture_id": "ABNoZpuF",
+    "home": "Ath Bilbao B",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 4
+  },
+  {
+    "away": "Elche",
+    "date": "13/02/16",
+    "field": "AS",
+    "fixture_id": "EqUxy7A2",
+    "home": "Gimnastic",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 12
+  },
+  {
+    "away": "Elche",
+    "date": "13/02/16",
+    "field": "AST",
+    "fixture_id": "EqUxy7A2",
+    "home": "Gimnastic",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 4
+  },
+  {
+    "away": "Elche",
+    "date": "13/02/16",
+    "field": "HS",
+    "fixture_id": "EqUxy7A2",
+    "home": "Gimnastic",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 7
+  },
+  {
+    "away": "Elche",
+    "date": "13/02/16",
+    "field": "HST",
+    "fixture_id": "EqUxy7A2",
+    "home": "Gimnastic",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 1
+  },
+  {
+    "away": "Alaves",
+    "date": "13/02/16",
+    "field": "AS",
+    "fixture_id": "OIJMzbGJ",
+    "home": "Mirandes",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 9
+  },
+  {
+    "away": "Alaves",
+    "date": "13/02/16",
+    "field": "AST",
+    "fixture_id": "OIJMzbGJ",
+    "home": "Mirandes",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 0
+  },
+  {
+    "away": "Alaves",
+    "date": "13/02/16",
+    "field": "HS",
+    "fixture_id": "OIJMzbGJ",
+    "home": "Mirandes",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 5
+  },
+  {
+    "away": "Alaves",
+    "date": "13/02/16",
+    "field": "HST",
+    "fixture_id": "OIJMzbGJ",
+    "home": "Mirandes",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 4
   },
   {
     "away": "Levante",
