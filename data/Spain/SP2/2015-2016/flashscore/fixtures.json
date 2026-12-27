@@ -1531,8 +1531,63 @@
     "home": "Girona",
     "home_goals": 2,
     "id": "6LZResWN",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 11,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "23.01.2016",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/girona-nNNpcUSL/summary/stats/?mid=6LZResWN",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/girona-nNNpcUSL/?mid=6LZResWN"
   },
@@ -3226,8 +3281,63 @@
     "home": "Leganes",
     "home_goals": 4,
     "id": "CtPmeAuD",
+    "shots": {
+      "AS": 8,
+      "AST": 1,
+      "HS": 18,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "17.01.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "8",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/mirandes-48Z7G1Sf/summary/stats/?mid=CtPmeAuD",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/mirandes-48Z7G1Sf/?mid=CtPmeAuD"
   },
@@ -7776,8 +7886,63 @@
     "home": "Lugo",
     "home_goals": 1,
     "id": "UHZrdjQ6",
+    "shots": {
+      "AS": 22,
+      "AST": 11,
+      "HS": 22,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "17.01.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "22",
+        "home": "22",
+        "name": "Total shots"
+      },
+      {
+        "away": "22",
+        "home": "22",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/lugo-IJTeVFYq/summary/stats/?mid=UHZrdjQ6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/lugo-IJTeVFYq/?mid=UHZrdjQ6"
   },
@@ -8283,8 +8448,63 @@
     "home": "Mallorca",
     "home_goals": 0,
     "id": "W2sFbqn5",
+    "shots": {
+      "AS": 12,
+      "AST": 2,
+      "HS": 14,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "17.01.2016",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/valladolid-zkpajjvm/summary/stats/?mid=W2sFbqn5",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/valladolid-zkpajjvm/?mid=W2sFbqn5"
   },
@@ -10743,8 +10963,63 @@
     "home": "Alaves",
     "home_goals": 1,
     "id": "jXNifUfJ",
+    "shots": {
+      "AS": 12,
+      "AST": 5,
+      "HS": 19,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "17.01.2016",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "19",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "19",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "12",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "6",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/gimnastic-de-tarragona-WSv960Hk/summary/stats/?mid=jXNifUfJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/gimnastic-de-tarragona-WSv960Hk/?mid=jXNifUfJ"
   },
@@ -12814,8 +13089,63 @@
     "home": "Almeria",
     "home_goals": 0,
     "id": "tEl21o2n",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "17.01.2016",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "7",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/cordoba-CWuejruc/summary/stats/?mid=tEl21o2n",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/cordoba-CWuejruc/?mid=tEl21o2n"
   },
