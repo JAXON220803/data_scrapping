@@ -1359,8 +1359,63 @@
     "home": "Huesca",
     "home_goals": 3,
     "id": "4WuIAAdc",
+    "shots": {
+      "AS": 12,
+      "AST": 2,
+      "HS": 11,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "30.01.2016",
+    "statistics": [
+      {
+        "away": "59%",
+        "home": "41%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/huesca-UytPaaEP/summary/stats/?mid=4WuIAAdc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/huesca-UytPaaEP/?mid=4WuIAAdc"
   },
@@ -4945,8 +5000,63 @@
     "home": "Cordoba",
     "home_goals": 2,
     "id": "GzNw6nBS",
+    "shots": {
+      "AS": 11,
+      "AST": 4,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "30.01.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/leganes-Mi0rXQg7/summary/stats/?mid=GzNw6nBS",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/leganes-Mi0rXQg7/?mid=GzNw6nBS"
   },
@@ -6425,8 +6535,63 @@
     "home": "Zaragoza",
     "home_goals": 1,
     "id": "MinafkCG",
+    "shots": {
+      "AS": 13,
+      "AST": 3,
+      "HS": 15,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "24.01.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "11",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "9",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/zaragoza-za7D2lO5/summary/stats/?mid=MinafkCG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/zaragoza-za7D2lO5/?mid=MinafkCG"
   },
@@ -12196,8 +12361,63 @@
     "home": "Albacete",
     "home_goals": 1,
     "id": "nZgnciSc",
+    "shots": {
+      "AS": 11,
+      "AST": 5,
+      "HS": 16,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "24.01.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "19",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/gimnastic-de-tarragona-WSv960Hk/summary/stats/?mid=nZgnciSc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/gimnastic-de-tarragona-WSv960Hk/?mid=nZgnciSc"
   },
@@ -13809,8 +14029,63 @@
     "home": "Tenerife",
     "home_goals": 0,
     "id": "v9jvaDco",
+    "shots": {
+      "AS": 10,
+      "AST": 1,
+      "HS": 6,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "24.01.2016",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/tenerife-IHv6nz80/summary/stats/?mid=v9jvaDco",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/tenerife-IHv6nz80/?mid=v9jvaDco"
   },
@@ -15202,8 +15477,63 @@
     "home": "Valladolid",
     "home_goals": 2,
     "id": "zyQcjLgo",
+    "shots": {
+      "AS": 19,
+      "AST": 6,
+      "HS": 25,
+      "HST": 13
+    },
     "source": "flashscore",
     "source_status": "24.01.2016",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "19",
+        "home": "25",
+        "name": "Total shots"
+      },
+      {
+        "away": "19",
+        "home": "25",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "13",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "11",
+        "home": "6",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "8",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/valladolid-zkpajjvm/summary/stats/?mid=zyQcjLgo",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/valladolid-zkpajjvm/?mid=zyQcjLgo"
   }
