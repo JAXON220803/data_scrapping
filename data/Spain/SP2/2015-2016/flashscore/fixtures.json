@@ -417,8 +417,63 @@
     "home": "Elche",
     "home_goals": 1,
     "id": "0rZVf1oU",
+    "shots": {
+      "AS": 3,
+      "AST": 0,
+      "HS": 10,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "24.01.2016",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "0",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/ponferradina-0UFPgH6a/summary/stats/?mid=0rZVf1oU",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/ponferradina-0UFPgH6a/?mid=0rZVf1oU"
   },
@@ -2339,8 +2394,63 @@
     "home": "Osasuna",
     "home_goals": 3,
     "id": "8lreeVdA",
+    "shots": {
+      "AS": 9,
+      "AST": 1,
+      "HS": 17,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "24.01.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/som-maresme-zgXOPZmr/summary/stats/?mid=8lreeVdA",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/som-maresme-zgXOPZmr/?mid=8lreeVdA"
   },
@@ -4063,8 +4173,63 @@
     "home": "Lugo",
     "home_goals": 2,
     "id": "GEo3g9RM",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 13,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "23.01.2016",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "9",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/real-oviedo-SzYzw34K/summary/stats/?mid=GEo3g9RM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/real-oviedo-SzYzw34K/?mid=GEo3g9RM"
   },
@@ -5117,8 +5282,63 @@
     "home": "Mallorca",
     "home_goals": 1,
     "id": "IakrbXCi",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "23.01.2016",
+    "statistics": [
+      {
+        "away": "59%",
+        "home": "41%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/mallorca-4jDQxrbf/summary/stats/?mid=IakrbXCi",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/mallorca-4jDQxrbf/?mid=IakrbXCi"
   },
@@ -6906,8 +7126,63 @@
     "home": "Leganes",
     "home_goals": 2,
     "id": "QPhjdBs4",
+    "shots": {
+      "AS": 9,
+      "AST": 1,
+      "HS": 11,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "23.01.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "22",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/leganes-Mi0rXQg7/summary/stats/?mid=QPhjdBs4",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/leganes-Mi0rXQg7/?mid=QPhjdBs4"
   },
@@ -10014,8 +10289,63 @@
     "home": "Alaves",
     "home_goals": 1,
     "id": "f5p7hTtT",
+    "shots": {
+      "AS": 10,
+      "AST": 3,
+      "HS": 8,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "23.01.2016",
+    "statistics": [
+      {
+        "away": "60%",
+        "home": "40%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "19",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/huesca-UytPaaEP/summary/stats/?mid=f5p7hTtT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/huesca-UytPaaEP/?mid=f5p7hTtT"
   },
