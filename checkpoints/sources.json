@@ -1,9 +1,9 @@
 {
   "flashscore": {
-    "reason": "Error: Page.goto: net::ERR_FAILED at https://www.flashscore.com/match/football/cadiz-hdWjLJUJ/lugo-IJTeVFYq/summary/stats/?mid=tU4nbV9B\nCall log:\n  - navigating to \"https://www.flashscore",
-    "retry_at": 1797918914.682964,
+    "reason": "Error: Page.goto: net::ERR_FAILED at https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/osasuna-ETdxjU8a/summary/stats/?mid=pCx27JTq\nCall log:\n  - navigating to \"https://www.fl",
+    "retry_at": 1798336618.4906971,
     "status": "adapter_error",
-    "target": "Spain/SP2/2016-2017"
+    "target": "Spain/SP2/2015-2016"
   },
   "sofascore": {
     "reason": "HTTP 403: source denied access",
