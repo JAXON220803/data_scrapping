@@ -6,11 +6,18 @@
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
-      "reason": "Error: Page.goto: net::ERR_FAILED at https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/osasuna-ETdxjU8a/summary/stats/?mid=pCx27JTq\nCall log:\n  - navigating to \"https://www.fl",
-      "requests": 11,
-      "retry_at": 1798336618.4906971,
-      "status": "adapter_error",
-      "target": "Spain/SP2/2015-2016"
+      "reason": "Run request budget reached (20/20)",
+      "requests": 20,
+      "status": "paused_by_budget",
+      "target": "Italy/I2/2013-2014"
+    },
+    "sofascore": {
+      "previous_status": "Blocked",
+      "reason": "HTTP 403: source denied access",
+      "requests": 0,
+      "retry_at": 1798365104.5488443,
+      "status": "waiting_after_error",
+      "target": "Netherlands/N1/2016-2017"
     }
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
@@ -3821,5 +3828,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-27T00:57:39.698972+00:00"
+  "updated_utc": "2026-12-27T07:15:27.987712+00:00"
 }
