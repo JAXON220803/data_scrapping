@@ -1034,8 +1034,63 @@
     "home": "Zaragoza",
     "home_goals": 1,
     "id": "2aJW5tCL",
+    "shots": {
+      "AS": 5,
+      "AST": 1,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "12.03.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/zaragoza-za7D2lO5/summary/stats/?mid=2aJW5tCL",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/zaragoza-za7D2lO5/?mid=2aJW5tCL"
   },
@@ -3511,8 +3566,63 @@
     "home": "Oviedo",
     "home_goals": 2,
     "id": "Aoda59LA",
+    "shots": {
+      "AS": 15,
+      "AST": 7,
+      "HS": 13,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "12.03.2016",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/valladolid-zkpajjvm/summary/stats/?mid=Aoda59LA",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/valladolid-zkpajjvm/?mid=Aoda59LA"
   },
@@ -5636,8 +5746,63 @@
     "home": "Mirandes",
     "home_goals": 1,
     "id": "GjBqpak2",
+    "shots": {
+      "AS": 10,
+      "AST": 4,
+      "HS": 16,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "12.03.2016",
+    "statistics": [
+      {
+        "away": "36%",
+        "home": "64%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "15",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/mirandes-48Z7G1Sf/summary/stats/?mid=GjBqpak2",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/mirandes-48Z7G1Sf/?mid=GjBqpak2"
   },
@@ -5794,8 +5959,63 @@
     "home": "Almeria",
     "home_goals": 1,
     "id": "GrHK8rS2",
+    "shots": {
+      "AS": 17,
+      "AST": 6,
+      "HS": 10,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "12.03.2016",
+    "statistics": [
+      {
+        "away": "62%",
+        "home": "38%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "17",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "17",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "10",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "9",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/girona-nNNpcUSL/summary/stats/?mid=GrHK8rS2",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/girona-nNNpcUSL/?mid=GrHK8rS2"
   },
@@ -16573,8 +16793,63 @@
     "home": "Numancia",
     "home_goals": 3,
     "id": "rwDynLKk",
+    "shots": {
+      "AS": 13,
+      "AST": 4,
+      "HS": 16,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "12.03.2016",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/numancia-I7HizxOs/summary/stats/?mid=rwDynLKk",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/numancia-I7HizxOs/?mid=rwDynLKk"
   },
@@ -16597,8 +16872,63 @@
     "home": "Tenerife",
     "home_goals": 0,
     "id": "tCie6k64",
+    "shots": {
+      "AS": 9,
+      "AST": 3,
+      "HS": 10,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "06.03.2016",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "8",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/tenerife-IHv6nz80/summary/stats/?mid=tCie6k64",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/tenerife-IHv6nz80/?mid=tCie6k64"
   },
