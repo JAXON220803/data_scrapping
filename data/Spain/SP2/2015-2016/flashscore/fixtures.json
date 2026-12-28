@@ -18773,8 +18773,63 @@
     "home": "Alaves",
     "home_goals": 0,
     "id": "xIXEIJeR",
+    "shots": {
+      "AS": 13,
+      "AST": 2,
+      "HS": 15,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "19.03.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/lugo-IJTeVFYq/summary/stats/?mid=xIXEIJeR",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/lugo-IJTeVFYq/?mid=xIXEIJeR"
   },
