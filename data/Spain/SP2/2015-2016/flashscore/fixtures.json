@@ -4458,8 +4458,63 @@
     "home": "Mirandes",
     "home_goals": 1,
     "id": "CdDCJKcI",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "09.04.2016",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/ponferradina-0UFPgH6a/summary/stats/?mid=CdDCJKcI",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/ponferradina-0UFPgH6a/?mid=CdDCJKcI"
   },
@@ -6851,8 +6906,63 @@
     "home": "Ath Bilbao B",
     "home_goals": 2,
     "id": "IDxY7Nb6",
+    "shots": {
+      "AS": 14,
+      "AST": 4,
+      "HS": 15,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "04.04.2016",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/real-oviedo-SzYzw34K/summary/stats/?mid=IDxY7Nb6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/real-oviedo-SzYzw34K/?mid=IDxY7Nb6"
   },
@@ -9297,8 +9407,63 @@
     "home": "Som Maresme",
     "home_goals": 2,
     "id": "OYut2hSp",
+    "shots": {
+      "AS": 15,
+      "AST": 7,
+      "HS": 15,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "09.04.2016",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/som-maresme-zgXOPZmr/summary/stats/?mid=OYut2hSp",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/som-maresme-zgXOPZmr/?mid=OYut2hSp"
   },
@@ -10431,8 +10596,63 @@
     "home": "Gimnastic",
     "home_goals": 4,
     "id": "SrKOUp6J",
+    "shots": {
+      "AS": 15,
+      "AST": 5,
+      "HS": 18,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "03.04.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "6",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/gimnastic-de-tarragona-WSv960Hk/summary/stats/?mid=SrKOUp6J",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/gimnastic-de-tarragona-WSv960Hk/?mid=SrKOUp6J"
   },
@@ -13228,8 +13448,63 @@
     "home": "Albacete",
     "home_goals": 0,
     "id": "bXc7MMDa",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 9,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "03.04.2016",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "8",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/albacete-UirAofN6/summary/stats/?mid=bXc7MMDa",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/albacete-UirAofN6/?mid=bXc7MMDa"
   },
@@ -19491,8 +19766,63 @@
     "home": "Numancia",
     "home_goals": 3,
     "id": "vTQt61TI",
+    "shots": {
+      "AS": 10,
+      "AST": 6,
+      "HS": 16,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "03.04.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "20",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/numancia-I7HizxOs/summary/stats/?mid=vTQt61TI",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/numancia-I7HizxOs/?mid=vTQt61TI"
   },
