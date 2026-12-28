@@ -139880,6 +139880,86 @@
     "value": 2
   },
   {
+    "away": "Zaragoza",
+    "date": "14/02/16",
+    "field": "AS",
+    "fixture_id": "rNtzDfOC",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 12
+  },
+  {
+    "away": "Zaragoza",
+    "date": "14/02/16",
+    "field": "AST",
+    "fixture_id": "rNtzDfOC",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 3
+  },
+  {
+    "away": "Zaragoza",
+    "date": "14/02/16",
+    "field": "HS",
+    "fixture_id": "rNtzDfOC",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 8
+  },
+  {
+    "away": "Zaragoza",
+    "date": "14/02/16",
+    "field": "HST",
+    "fixture_id": "rNtzDfOC",
+    "home": "Cordoba",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 1
+  },
+  {
+    "away": "Girona",
+    "date": "14/02/16",
+    "field": "AS",
+    "fixture_id": "hzTtzRP8",
+    "home": "Huesca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 14
+  },
+  {
+    "away": "Girona",
+    "date": "14/02/16",
+    "field": "AST",
+    "fixture_id": "hzTtzRP8",
+    "home": "Huesca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 6
+  },
+  {
+    "away": "Girona",
+    "date": "14/02/16",
+    "field": "HS",
+    "fixture_id": "hzTtzRP8",
+    "home": "Huesca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 19
+  },
+  {
+    "away": "Girona",
+    "date": "14/02/16",
+    "field": "HST",
+    "fixture_id": "hzTtzRP8",
+    "home": "Huesca",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 4
+  },
+  {
     "away": "Osasuna",
     "date": "14/02/16",
     "field": "AS",
@@ -139918,6 +139998,126 @@
     "source": "flashscore",
     "target": "Spain/SP2/2015-2016",
     "value": 8
+  },
+  {
+    "away": "Mallorca",
+    "date": "14/02/16",
+    "field": "AS",
+    "fixture_id": "tbpJGxPm",
+    "home": "Numancia",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 13
+  },
+  {
+    "away": "Mallorca",
+    "date": "14/02/16",
+    "field": "AST",
+    "fixture_id": "tbpJGxPm",
+    "home": "Numancia",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 1
+  },
+  {
+    "away": "Mallorca",
+    "date": "14/02/16",
+    "field": "HS",
+    "fixture_id": "tbpJGxPm",
+    "home": "Numancia",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 13
+  },
+  {
+    "away": "Mallorca",
+    "date": "14/02/16",
+    "field": "HST",
+    "fixture_id": "tbpJGxPm",
+    "home": "Numancia",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 8
+  },
+  {
+    "away": "Tenerife",
+    "date": "14/02/16",
+    "field": "AS",
+    "fixture_id": "hYmNFdvf",
+    "home": "Oviedo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 11
+  },
+  {
+    "away": "Tenerife",
+    "date": "14/02/16",
+    "field": "AST",
+    "fixture_id": "hYmNFdvf",
+    "home": "Oviedo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 4
+  },
+  {
+    "away": "Tenerife",
+    "date": "14/02/16",
+    "field": "HS",
+    "fixture_id": "hYmNFdvf",
+    "home": "Oviedo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 13
+  },
+  {
+    "away": "Tenerife",
+    "date": "14/02/16",
+    "field": "HST",
+    "fixture_id": "hYmNFdvf",
+    "home": "Oviedo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 4
+  },
+  {
+    "away": "Leganes",
+    "date": "20/02/16",
+    "field": "AS",
+    "fixture_id": "UgX9PX7I",
+    "home": "Lugo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 18
+  },
+  {
+    "away": "Leganes",
+    "date": "20/02/16",
+    "field": "AST",
+    "fixture_id": "UgX9PX7I",
+    "home": "Lugo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 5
+  },
+  {
+    "away": "Leganes",
+    "date": "20/02/16",
+    "field": "HS",
+    "fixture_id": "UgX9PX7I",
+    "home": "Lugo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 13
+  },
+  {
+    "away": "Leganes",
+    "date": "20/02/16",
+    "field": "HST",
+    "fixture_id": "UgX9PX7I",
+    "home": "Lugo",
+    "source": "flashscore",
+    "target": "Spain/SP2/2015-2016",
+    "value": 5
   },
   {
     "away": "Levante",
