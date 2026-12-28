@@ -2394,8 +2394,63 @@
     "home": "Alcorcon",
     "home_goals": 1,
     "id": "6ZIST4LP",
+    "shots": {
+      "AS": 10,
+      "AST": 2,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "02.04.2016",
+    "statistics": [
+      {
+        "away": "38%",
+        "home": "62%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "7",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/mirandes-48Z7G1Sf/summary/stats/?mid=6ZIST4LP",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/mirandes-48Z7G1Sf/?mid=6ZIST4LP"
   },
@@ -4195,8 +4250,63 @@
     "home": "Girona",
     "home_goals": 0,
     "id": "CGeePOTt",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 11,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "03.04.2016",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "21",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/osasuna-ETdxjU8a/summary/stats/?mid=CGeePOTt",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/osasuna-ETdxjU8a/?mid=CGeePOTt"
   },
@@ -7030,8 +7140,63 @@
     "home": "Mallorca",
     "home_goals": 3,
     "id": "IZD8K0rC",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 4,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "02.04.2016",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "0",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "0",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "7",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/mallorca-4jDQxrbf/summary/stats/?mid=IZD8K0rC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/mallorca-4jDQxrbf/?mid=IZD8K0rC"
   },
@@ -7676,8 +7841,63 @@
     "home": "Tenerife",
     "home_goals": 1,
     "id": "Kta3N2bg",
+    "shots": {
+      "AS": 15,
+      "AST": 2,
+      "HS": 16,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "03.04.2016",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/tenerife-IHv6nz80/summary/stats/?mid=Kta3N2bg",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/tenerife-IHv6nz80/?mid=Kta3N2bg"
   },
@@ -9400,8 +9620,63 @@
     "home": "Valladolid",
     "home_goals": 1,
     "id": "QJaaOrqm",
+    "shots": {
+      "AS": 10,
+      "AST": 2,
+      "HS": 13,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "03.04.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "0",
+        "home": "13",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/valladolid-zkpajjvm/summary/stats/?mid=QJaaOrqm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/valladolid-zkpajjvm/?mid=QJaaOrqm"
   },
@@ -19352,8 +19627,63 @@
     "home": "Elche",
     "home_goals": 2,
     "id": "vqF4LtT5",
+    "shots": {
+      "AS": 17,
+      "AST": 5,
+      "HS": 18,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "02.04.2016",
+    "statistics": [
+      {
+        "away": "58%",
+        "home": "42%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "17",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "17",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/zaragoza-za7D2lO5/summary/stats/?mid=vqF4LtT5",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/zaragoza-za7D2lO5/?mid=vqF4LtT5"
   },
