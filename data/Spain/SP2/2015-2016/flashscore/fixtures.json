@@ -2896,8 +2896,63 @@
     "home": "Som Maresme",
     "home_goals": 1,
     "id": "84rquSPe",
+    "shots": {
+      "AS": 10,
+      "AST": 2,
+      "HS": 7,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "23.04.2016",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/som-maresme-zgXOPZmr/summary/stats/?mid=84rquSPe",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/som-maresme-zgXOPZmr/?mid=84rquSPe"
   },
@@ -5010,8 +5065,63 @@
     "home": "Oviedo",
     "home_goals": 0,
     "id": "E1ZY1kX8",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 12,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "23.04.2016",
+    "statistics": [
+      {
+        "away": "33%",
+        "home": "67%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "19",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/real-oviedo-SzYzw34K/summary/stats/?mid=E1ZY1kX8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/real-oviedo-SzYzw34K/?mid=E1ZY1kX8"
   },
@@ -7867,8 +7977,63 @@
     "home": "Albacete",
     "home_goals": 0,
     "id": "KE4ZaT1L",
+    "shots": {
+      "AS": 21,
+      "AST": 9,
+      "HS": 14,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "23.04.2016",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "21",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "21",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "4",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/girona-nNNpcUSL/summary/stats/?mid=KE4ZaT1L",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/girona-nNNpcUSL/?mid=KE4ZaT1L"
   },
@@ -16750,8 +16915,63 @@
     "home": "Alaves",
     "home_goals": 0,
     "id": "jce5f7Pr",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 14,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "23.04.2016",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "4",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "17",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/elche-4jl02tPF/summary/stats/?mid=jce5f7Pr",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/elche-4jl02tPF/?mid=jce5f7Pr"
   },
@@ -17326,8 +17546,63 @@
     "home": "Huesca",
     "home_goals": 0,
     "id": "lfCmjhYd",
+    "shots": {
+      "AS": 11,
+      "AST": 5,
+      "HS": 14,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "17.04.2016",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/huesca-UytPaaEP/summary/stats/?mid=lfCmjhYd",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/huesca-UytPaaEP/?mid=lfCmjhYd"
   },
@@ -20744,8 +21019,63 @@
     "home": "Gimnastic",
     "home_goals": 0,
     "id": "vPUdTUQq",
+    "shots": {
+      "AS": 9,
+      "AST": 0,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "17.04.2016",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "7",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/real-oviedo-SzYzw34K/summary/stats/?mid=vPUdTUQq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/real-oviedo-SzYzw34K/?mid=vPUdTUQq"
   },
