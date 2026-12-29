@@ -6,9 +6,10 @@
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
-      "reason": "Run request budget reached (20/20)",
-      "requests": 20,
-      "status": "paused_by_budget",
+      "reason": "HTTP 403: source denied access",
+      "requests": 1,
+      "retry_at": 1798598812.3729932,
+      "status": "Blocked",
       "target": "Spain/SP2/2015-2016"
     }
   },
@@ -3820,5 +3821,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-29T02:45:53.691625+00:00"
+  "updated_utc": "2026-12-29T02:47:23.726367+00:00"
 }

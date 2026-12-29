@@ -1,8 +1,8 @@
 {
   "flashscore": {
-    "reason": "Error: Page.goto: net::ERR_FAILED at https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/osasuna-ETdxjU8a/summary/stats/?mid=pCx27JTq\nCall log:\n  - navigating to \"https://www.fl",
-    "retry_at": 1798336618.4906971,
-    "status": "adapter_error",
+    "reason": "HTTP 403: source denied access",
+    "retry_at": 1798598812.3729932,
+    "status": "Blocked",
     "target": "Spain/SP2/2015-2016"
   },
   "sofascore": {
