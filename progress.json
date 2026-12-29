@@ -1,7 +1,7 @@
 {
-  "completed_missing_matches": 3977,
-  "filled_cells_percent": 13.2278,
-  "filled_percent": 13.2245,
+  "completed_missing_matches": 3982,
+  "filled_cells_percent": 13.2444,
+  "filled_percent": 13.2411,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 9614,
-  "provider_records_with_all_shots": 4948,
-  "provider_records_with_statistics": 4952,
-  "recovered_cells": 15912,
+  "provider_records_with_all_shots": 4954,
+  "provider_records_with_statistics": 4958,
+  "recovered_cells": 15932,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 26096,
+  "reference_matches_still_missing_shots": 26091,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -3387,24 +3387,24 @@
       }
     },
     {
-      "cells_recovered": 1360,
-      "completed_missing_matches": 340,
-      "filled_percent": 73.5931,
+      "cells_recovered": 1380,
+      "completed_missing_matches": 345,
+      "filled_percent": 74.6753,
       "id": "Spain/SP2/2015-2016",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 122,
+      "remaining_missing_shots": 117,
       "sources": {
         "flashscore": {
-          "all_shot_values": 376,
+          "all_shot_values": 382,
           "fixtures": 424,
           "inventory_complete": true,
           "inventory_shortfall": 38,
           "last_error": null,
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 376,
-          "statistics_checked": 376
+          "statistics_available": 382,
+          "statistics_checked": 382
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-29T02:39:33.129404+00:00"
+  "updated_utc": "2026-12-29T02:45:53.691625+00:00"
 }
