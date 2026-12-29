@@ -1871,8 +1871,68 @@
     "home": "Albacete",
     "home_goals": 0,
     "id": "4MY8X1vi",
+    "shots": {
+      "AS": 10,
+      "AST": 3,
+      "HS": 11,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "21.05.2016",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/alcorcon-0ranWp9D/summary/stats/?mid=4MY8X1vi",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/alcorcon-0ranWp9D/?mid=4MY8X1vi"
   },
@@ -12064,8 +12124,68 @@
     "home": "Tenerife",
     "home_goals": 3,
     "id": "Qy3SO9zi",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 11,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "21.05.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "18",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/tenerife-IHv6nz80/valladolid-zkpajjvm/summary/stats/?mid=Qy3SO9zi",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/tenerife-IHv6nz80/valladolid-zkpajjvm/?mid=Qy3SO9zi"
   },
@@ -16052,8 +16172,63 @@
     "home": "Elche",
     "home_goals": 1,
     "id": "d0yMHhTN",
+    "shots": {
+      "AS": 11,
+      "AST": 1,
+      "HS": 17,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "15.05.2016",
+    "statistics": [
+      {
+        "away": "33%",
+        "home": "67%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/girona-nNNpcUSL/summary/stats/?mid=d0yMHhTN",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/girona-nNNpcUSL/?mid=d0yMHhTN"
   },
@@ -18995,8 +19170,63 @@
     "home": "Ath Bilbao B",
     "home_goals": 0,
     "id": "lUp1MGEh",
+    "shots": {
+      "AS": 16,
+      "AST": 6,
+      "HS": 19,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "15.05.2016",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "19",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "19",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/osasuna-ETdxjU8a/summary/stats/?mid=lUp1MGEh",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ath-bilbao-AN5aNyMg/osasuna-ETdxjU8a/?mid=lUp1MGEh"
   },
@@ -21755,8 +21985,63 @@
     "home": "Gimnastic",
     "home_goals": 0,
     "id": "t4sgOxpt",
+    "shots": {
+      "AS": 13,
+      "AST": 2,
+      "HS": 8,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "15.05.2016",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/leganes-Mi0rXQg7/summary/stats/?mid=t4sgOxpt",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gimnastic-de-tarragona-WSv960Hk/leganes-Mi0rXQg7/?mid=t4sgOxpt"
   },
@@ -22877,8 +23162,63 @@
     "home": "Alcorcon",
     "home_goals": 0,
     "id": "vLvoCWjo",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 10,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "15.05.2016",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "23",
+        "home": "11",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/alcorcon-0ranWp9D/summary/stats/?mid=vLvoCWjo",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/alcorcon-0ranWp9D/?mid=vLvoCWjo"
   },
