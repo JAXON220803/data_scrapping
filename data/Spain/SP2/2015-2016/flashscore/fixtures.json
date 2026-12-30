@@ -2447,8 +2447,63 @@
     "home": "Cordoba",
     "home_goals": 1,
     "id": "4r6IZo66",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 14,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "04.06.2016",
+    "statistics": [
+      {
+        "away": "40%",
+        "home": "60%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "18",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/cordoba-CWuejruc/summary/stats/?mid=4r6IZo66",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/almeria-nF2Vy2D0/cordoba-CWuejruc/?mid=4r6IZo66"
   },
@@ -5694,8 +5749,63 @@
     "home": "Alcorcon",
     "home_goals": 4,
     "id": "EDm9d9DJ",
+    "shots": {
+      "AS": 13,
+      "AST": 4,
+      "HS": 18,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "04.06.2016",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/elche-4jl02tPF/summary/stats/?mid=EDm9d9DJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/elche-4jl02tPF/?mid=EDm9d9DJ"
   },
@@ -8269,8 +8379,63 @@
     "home": "Som Maresme",
     "home_goals": 6,
     "id": "IR36xlMm",
+    "shots": {
+      "AS": 18,
+      "AST": 7,
+      "HS": 15,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "04.06.2016",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "18",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "18",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "9",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Offsides"
+      },
+      {
+        "away": "13",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/som-maresme-zgXOPZmr/zaragoza-za7D2lO5/summary/stats/?mid=IR36xlMm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/som-maresme-zgXOPZmr/zaragoza-za7D2lO5/?mid=IR36xlMm"
   },
@@ -12246,8 +12411,63 @@
     "home": "Valladolid",
     "home_goals": 1,
     "id": "QcfRXPzJ",
+    "shots": {
+      "AS": 14,
+      "AST": 5,
+      "HS": 10,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "04.06.2016",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "11",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/valladolid-zkpajjvm/summary/stats/?mid=QcfRXPzJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/valladolid-zkpajjvm/?mid=QcfRXPzJ"
   },
@@ -16813,8 +17033,63 @@
     "home": "Numancia",
     "home_goals": 2,
     "id": "boPuimys",
+    "shots": {
+      "AS": 15,
+      "AST": 7,
+      "HS": 22,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "04.06.2016",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "22",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "22",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "0",
+        "name": "Offsides"
+      },
+      {
+        "away": "10",
+        "home": "14",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/numancia-I7HizxOs/summary/stats/?mid=boPuimys",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/numancia-I7HizxOs/?mid=boPuimys"
   },
@@ -26376,8 +26651,63 @@
     "home": "Girona",
     "home_goals": 2,
     "id": "z70srAbQ",
+    "shots": {
+      "AS": 8,
+      "AST": 2,
+      "HS": 14,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "29.05.2016",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "13",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/girona-nNNpcUSL/summary/stats/?mid=z70srAbQ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/girona-nNNpcUSL/?mid=z70srAbQ"
   },
