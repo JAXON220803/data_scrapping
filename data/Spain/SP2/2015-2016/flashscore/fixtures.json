@@ -7944,8 +7944,63 @@
     "home": "Zaragoza",
     "home_goals": 1,
     "id": "IBFrN8M0",
+    "shots": {
+      "AS": 11,
+      "AST": 0,
+      "HS": 9,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "29.05.2016",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "0",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Offsides"
+      },
+      {
+        "away": "15",
+        "home": "12",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/zaragoza-za7D2lO5/summary/stats/?mid=IBFrN8M0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/real-oviedo-SzYzw34K/zaragoza-za7D2lO5/?mid=IBFrN8M0"
   },
@@ -12471,8 +12526,63 @@
     "home": "Elche",
     "home_goals": 2,
     "id": "QyJjLniD",
+    "shots": {
+      "AS": 14,
+      "AST": 5,
+      "HS": 12,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "29.05.2016",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Offsides"
+      },
+      {
+        "away": "14",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/elche-4jl02tPF/valladolid-zkpajjvm/summary/stats/?mid=QyJjLniD",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/elche-4jl02tPF/valladolid-zkpajjvm/?mid=QyJjLniD"
   },
@@ -12885,8 +12995,63 @@
     "home": "Mallorca",
     "home_goals": 0,
     "id": "StcZqWTD",
+    "shots": {
+      "AS": 12,
+      "AST": 3,
+      "HS": 9,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "29.05.2016",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "16",
+        "home": "9",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/mallorca-4jDQxrbf/summary/stats/?mid=StcZqWTD",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/cordoba-CWuejruc/mallorca-4jDQxrbf/?mid=StcZqWTD"
   },
@@ -12897,8 +13062,63 @@
     "home": "Osasuna",
     "home_goals": 2,
     "id": "Sty4UjUQ",
+    "shots": {
+      "AS": 11,
+      "AST": 6,
+      "HS": 16,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "29.05.2016",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/osasuna-ETdxjU8a/summary/stats/?mid=Sty4UjUQ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/osasuna-ETdxjU8a/?mid=Sty4UjUQ"
   },
@@ -22285,8 +22505,63 @@
     "home": "Oviedo",
     "home_goals": 0,
     "id": "rDXCWLgc",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "26.05.2016",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "15",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/real-oviedo-SzYzw34K/summary/stats/?mid=rDXCWLgc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/real-oviedo-SzYzw34K/?mid=rDXCWLgc"
   },
@@ -25570,8 +25845,63 @@
     "home": "Huesca",
     "home_goals": 1,
     "id": "xzXGVu93",
+    "shots": {
+      "AS": 22,
+      "AST": 8,
+      "HS": 16,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "26.05.2016",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "22",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "22",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "12",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Blocked shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Offsides"
+      },
+      {
+        "away": "20",
+        "home": "9",
+        "name": "Fouls"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/zaragoza-za7D2lO5/summary/stats/?mid=xzXGVu93",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/huesca-UytPaaEP/zaragoza-za7D2lO5/?mid=xzXGVu93"
   },
