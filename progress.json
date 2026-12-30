@@ -6,11 +6,20 @@
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
+      "previous_status": "Blocked",
       "reason": "HTTP 403: source denied access",
-      "requests": 1,
+      "requests": 0,
       "retry_at": 1798701081.7469296,
-      "status": "Blocked",
+      "status": "waiting_after_error",
       "target": "Spain/SP2/2015-2016"
+    },
+    "sofascore": {
+      "previous_status": "Blocked",
+      "reason": "HTTP 403: source denied access",
+      "requests": 0,
+      "retry_at": 1798653444.843239,
+      "status": "waiting_after_error",
+      "target": "Netherlands/N1/2016-2017"
     }
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
@@ -3821,5 +3830,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-30T07:11:53.125256+00:00"
+  "updated_utc": "2026-12-30T14:19:31.970484+00:00"
 }
