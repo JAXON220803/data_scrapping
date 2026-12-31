@@ -792,8 +792,43 @@
     "home": "Ponferradina",
     "home_goals": 1,
     "id": "8QeF5gYr",
+    "shots": {
+      "AS": 6,
+      "AST": 0,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "29.09.2014",
+    "statistics": [
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/ponferradina-0UFPgH6a/summary/stats/?mid=8QeF5gYr",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/ponferradina-0UFPgH6a/?mid=8QeF5gYr"
   },
@@ -1236,8 +1271,58 @@
     "home": "Gijon",
     "home_goals": 1,
     "id": "E9itCeeF",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "28.09.2014",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/valladolid-zkpajjvm/summary/stats/?mid=E9itCeeF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/valladolid-zkpajjvm/?mid=E9itCeeF"
   },
@@ -1622,8 +1707,58 @@
     "home": "Alcorcon",
     "home_goals": 1,
     "id": "IsbXDHQ2",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 6,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "28.09.2014",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "34",
+        "home": "36",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/leganes-Mi0rXQg7/summary/stats/?mid=IsbXDHQ2",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/leganes-Mi0rXQg7/?mid=IsbXDHQ2"
   },
@@ -3228,8 +3363,58 @@
     "home": "Barcelona B",
     "home_goals": 0,
     "id": "bFlS2iI1",
+    "shots": {
+      "AS": 5,
+      "AST": 4,
+      "HS": 5,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "04.10.2014",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "13",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "16",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/lugo-IJTeVFYq/summary/stats/?mid=bFlS2iI1",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/lugo-IJTeVFYq/?mid=bFlS2iI1"
   },
@@ -3506,8 +3691,58 @@
     "home": "Tenerife",
     "home_goals": 2,
     "id": "dYdyDyt9",
+    "shots": {
+      "AS": 6,
+      "AST": 5,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "28.09.2014",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/tenerife-IHv6nz80/summary/stats/?mid=dYdyDyt9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/tenerife-IHv6nz80/?mid=dYdyDyt9"
   },
@@ -3710,8 +3945,58 @@
     "home": "Betis",
     "home_goals": 2,
     "id": "h0jpBFAL",
+    "shots": {
+      "AS": 14,
+      "AST": 7,
+      "HS": 13,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "28.09.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/mirandes-48Z7G1Sf/summary/stats/?mid=h0jpBFAL",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/mirandes-48Z7G1Sf/?mid=h0jpBFAL"
   },
@@ -4422,8 +4707,11 @@
     "home": "Numancia",
     "home_goals": 2,
     "id": "nNklAZPR",
+    "shots": {},
     "source": "flashscore",
     "source_status": "28.09.2014",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/numancia-I7HizxOs/?mid=nNklAZPR"
   },
