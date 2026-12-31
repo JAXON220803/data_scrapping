@@ -1997,8 +1997,58 @@
     "home": "Tenerife",
     "home_goals": 0,
     "id": "E3jFFsQa",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "22.11.2014",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/tenerife-IHv6nz80/summary/stats/?mid=E3jFFsQa",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/tenerife-IHv6nz80/?mid=E3jFFsQa"
   },
@@ -3126,8 +3176,58 @@
     "home": "Zaragoza",
     "home_goals": 2,
     "id": "M9Ry2Oe0",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 7,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "16.11.2014",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/zaragoza-za7D2lO5/summary/stats/?mid=M9Ry2Oe0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/zaragoza-za7D2lO5/?mid=M9Ry2Oe0"
   },
@@ -4205,8 +4305,11 @@
     "home": "Lugo",
     "home_goals": 0,
     "id": "UBnc963Q",
+    "shots": {},
     "source": "flashscore",
     "source_status": "16.11.2014",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/racing-santander-nVpEwOrl/?mid=UBnc963Q"
   },
@@ -5161,8 +5264,58 @@
     "home": "Barcelona B",
     "home_goals": 1,
     "id": "YqVu1rB6",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "15.11.2014",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "27",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/numancia-I7HizxOs/summary/stats/?mid=YqVu1rB6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/numancia-I7HizxOs/?mid=YqVu1rB6"
   },
@@ -6129,8 +6282,58 @@
     "home": "Recreativo Huelva",
     "home_goals": 4,
     "id": "faJlaMuJ",
+    "shots": {
+      "AS": 5,
+      "AST": 4,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "16.11.2014",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "33",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/recreativo-huelva-WKZPjAgg/summary/stats/?mid=faJlaMuJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/recreativo-huelva-WKZPjAgg/?mid=faJlaMuJ"
   },
@@ -7267,8 +7470,58 @@
     "home": "Som Maresme",
     "home_goals": 2,
     "id": "ldTT3pRm",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 8,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "16.11.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "25",
+        "name": "Free kicks"
+      },
+      {
+        "away": "21",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/som-maresme-zgXOPZmr/tenerife-IHv6nz80/summary/stats/?mid=ldTT3pRm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/som-maresme-zgXOPZmr/tenerife-IHv6nz80/?mid=ldTT3pRm"
   },
@@ -8166,8 +8419,58 @@
     "home": "Leganes",
     "home_goals": 1,
     "id": "rFCWN5IJ",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "15.11.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "33",
+        "home": "37",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/leganes-Mi0rXQg7/summary/stats/?mid=rFCWN5IJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/leganes-Mi0rXQg7/?mid=rFCWN5IJ"
   },

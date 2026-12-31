@@ -1,12 +1,12 @@
 {
-  "completed_missing_matches": 4076,
-  "filled_cells_percent": 13.557,
-  "filled_percent": 13.5537,
+  "completed_missing_matches": 4080,
+  "filled_cells_percent": 13.5703,
+  "filled_percent": 13.567,
   "initial_missing_cells": 120292,
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
-      "reason": "Run request budget reached (20/20)",
+      "reason": "Daily request budget reached (400/400); resumes next UTC day",
       "requests": 20,
       "status": "paused_by_budget",
       "target": "Spain/SP2/2014-2015"
@@ -14,11 +14,11 @@
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 10038,
-  "provider_records_with_all_shots": 5083,
-  "provider_records_with_statistics": 5087,
-  "recovered_cells": 16308,
+  "provider_records_with_all_shots": 5089,
+  "provider_records_with_statistics": 5093,
+  "recovered_cells": 16324,
   "reference_matches": 36942,
-  "reference_matches_still_missing_shots": 25997,
+  "reference_matches_still_missing_shots": 25993,
   "seasons": [
     {
       "cells_recovered": 0,
@@ -3354,24 +3354,24 @@
       }
     },
     {
-      "cells_recovered": 244,
-      "completed_missing_matches": 61,
-      "filled_percent": 13.2035,
+      "cells_recovered": 260,
+      "completed_missing_matches": 65,
+      "filled_percent": 14.0693,
       "id": "Spain/SP2/2014-2015",
       "initial_missing_matches": 462,
       "reference_matches": 462,
-      "remaining_missing_shots": 401,
+      "remaining_missing_shots": 397,
       "sources": {
         "flashscore": {
-          "all_shot_values": 87,
+          "all_shot_values": 93,
           "fixtures": 424,
           "inventory_complete": true,
           "inventory_shortfall": 38,
           "last_error": null,
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 87,
-          "statistics_checked": 93
+          "statistics_available": 93,
+          "statistics_checked": 100
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-31T20:14:42.388226+00:00"
+  "updated_utc": "2026-12-31T20:20:53.383996+00:00"
 }
