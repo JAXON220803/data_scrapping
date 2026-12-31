@@ -6,16 +6,17 @@
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
-      "reason": "Run request budget reached (20/20)",
+      "reason": "TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Show more matches\", exact=True)\n    - locator resolved to <button data-testid=\"wcl-bu",
       "requests": 20,
-      "status": "paused_by_budget",
-      "target": "Spain/SP2/2015-2016"
+      "retry_at": 1798719080.5010607,
+      "status": "adapter_error",
+      "target": "Spain/SP2/2014-2015"
     }
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
-  "provider_fixture_records": 9614,
-  "provider_records_with_all_shots": 4990,
-  "provider_records_with_statistics": 4994,
+  "provider_fixture_records": 9628,
+  "provider_records_with_all_shots": 4996,
+  "provider_records_with_statistics": 5000,
   "recovered_cells": 16064,
   "reference_matches": 36942,
   "reference_matches_still_missing_shots": 26058,
@@ -3364,7 +3365,7 @@
       "sources": {
         "flashscore": {
           "all_shot_values": 0,
-          "fixtures": 0,
+          "fixtures": 14,
           "inventory_complete": false,
           "inventory_shortfall": null,
           "last_error": null,
@@ -3396,15 +3397,15 @@
       "remaining_missing_shots": 84,
       "sources": {
         "flashscore": {
-          "all_shot_values": 418,
+          "all_shot_values": 424,
           "fixtures": 424,
           "inventory_complete": true,
           "inventory_shortfall": 38,
           "last_error": null,
-          "phase": "statistics",
-          "reason": null,
-          "statistics_available": 418,
-          "statistics_checked": 418
+          "phase": "done",
+          "reason": "all_source_fixtures_checked",
+          "statistics_available": 424,
+          "statistics_checked": 424
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3816,9 +3817,9 @@
       }
     }
   ],
-  "source_tasks_done": 25,
+  "source_tasks_done": 26,
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2026-12-31T11:05:28.134050+00:00"
+  "updated_utc": "2026-12-31T11:11:51.953462+00:00"
 }

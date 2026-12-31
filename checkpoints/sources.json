@@ -1,9 +1,9 @@
 {
   "flashscore": {
-    "reason": "HTTP 403: source denied access",
-    "retry_at": 1798701081.7469296,
-    "status": "Blocked",
-    "target": "Spain/SP2/2015-2016"
+    "reason": "TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Show more matches\", exact=True)\n    - locator resolved to <button data-testid=\"wcl-bu",
+    "retry_at": 1798719080.5010607,
+    "status": "adapter_error",
+    "target": "Spain/SP2/2014-2015"
   },
   "sofascore": {
     "reason": "HTTP 403: source denied access",
