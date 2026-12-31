@@ -1361,8 +1361,58 @@
     "home": "Lugo",
     "home_goals": 3,
     "id": "Cr0812wP",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 9,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "12.10.2014",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "39",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/zaragoza-za7D2lO5/summary/stats/?mid=Cr0812wP",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/zaragoza-za7D2lO5/?mid=Cr0812wP"
   },
@@ -2973,8 +3023,58 @@
     "home": "Numancia",
     "home_goals": 0,
     "id": "UJWYHNN5",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 9,
+      "HST": 0
+    },
     "source": "flashscore",
     "source_status": "11.10.2014",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "31",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/valladolid-zkpajjvm/summary/stats/?mid=UJWYHNN5",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/valladolid-zkpajjvm/?mid=UJWYHNN5"
   },
@@ -3519,8 +3619,58 @@
     "home": "Mallorca",
     "home_goals": 2,
     "id": "Yi142rOI",
+    "shots": {
+      "AS": 8,
+      "AST": 2,
+      "HS": 4,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "11.10.2014",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "26",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "35",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/mallorca-4jDQxrbf/summary/stats/?mid=Yi142rOI",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/mallorca-4jDQxrbf/?mid=Yi142rOI"
   },
@@ -3895,8 +4045,58 @@
     "home": "Gijon",
     "home_goals": 2,
     "id": "d6YQJqgg",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 11,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "12.10.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "36",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/leganes-Mi0rXQg7/summary/stats/?mid=d6YQJqgg",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/leganes-Mi0rXQg7/?mid=d6YQJqgg"
   },
@@ -5158,8 +5358,58 @@
     "home": "Ponferradina",
     "home_goals": 1,
     "id": "neRwHswC",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 14,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "11.10.2014",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "33",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/ponferradina-0UFPgH6a/summary/stats/?mid=neRwHswC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/ponferradina-0UFPgH6a/?mid=neRwHswC"
   },
@@ -5474,8 +5724,58 @@
     "home": "Tenerife",
     "home_goals": 0,
     "id": "pWUMKPwm",
+    "shots": {
+      "AS": 4,
+      "AST": 4,
+      "HS": 6,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "11.10.2014",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "0",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "13",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "33",
+        "home": "40",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/recreativo-huelva-WKZPjAgg/tenerife-IHv6nz80/summary/stats/?mid=pWUMKPwm",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/recreativo-huelva-WKZPjAgg/tenerife-IHv6nz80/?mid=pWUMKPwm"
   },
