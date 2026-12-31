@@ -558,8 +558,58 @@
     "home": "Osasuna",
     "home_goals": 6,
     "id": "6q6XrcRS",
+    "shots": {
+      "AS": 9,
+      "AST": 7,
+      "HS": 16,
+      "HST": 11
+    },
     "source": "flashscore",
     "source_status": "21.09.2014",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "9",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "19",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/osasuna-ETdxjU8a/summary/stats/?mid=6q6XrcRS",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/osasuna-ETdxjU8a/?mid=6q6XrcRS"
   },
@@ -1908,8 +1958,58 @@
     "home": "Girona",
     "home_goals": 1,
     "id": "OKxbaIB9",
+    "shots": {
+      "AS": 10,
+      "AST": 9,
+      "HS": 13,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "21.09.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/girona-nNNpcUSL/summary/stats/?mid=OKxbaIB9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/girona-nNNpcUSL/?mid=OKxbaIB9"
   },
@@ -3662,8 +3762,58 @@
     "home": "Valladolid",
     "home_goals": 2,
     "id": "j7vj1vsc",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 7,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "21.09.2014",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "10",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "21",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/tenerife-IHv6nz80/valladolid-zkpajjvm/summary/stats/?mid=j7vj1vsc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/tenerife-IHv6nz80/valladolid-zkpajjvm/?mid=j7vj1vsc"
   },
@@ -4274,8 +4424,58 @@
     "home": "Zaragoza",
     "home_goals": 1,
     "id": "pUHOpJdG",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "20.09.2014",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "27",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "33",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/zaragoza-za7D2lO5/summary/stats/?mid=pUHOpJdG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/zaragoza-za7D2lO5/?mid=pUHOpJdG"
   },
@@ -4682,8 +4882,58 @@
     "home": "Recreativo Huelva",
     "home_goals": 0,
     "id": "txcavHZq",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 11,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "20.09.2014",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "40",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/recreativo-huelva-WKZPjAgg/summary/stats/?mid=txcavHZq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/recreativo-huelva-WKZPjAgg/?mid=txcavHZq"
   },
@@ -4982,8 +5232,58 @@
     "home": "Albacete",
     "home_goals": 0,
     "id": "xOt2bxRF",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 13,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "21.09.2014",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "37",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/numancia-I7HizxOs/summary/stats/?mid=xOt2bxRF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/numancia-I7HizxOs/?mid=xOt2bxRF"
   },
