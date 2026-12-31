@@ -1061,8 +1061,58 @@
     "home": "Sabadell",
     "home_goals": 0,
     "id": "A94vSHET",
+    "shots": {
+      "AS": 12,
+      "AST": 7,
+      "HS": 9,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "18.10.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "11",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "31",
+        "home": "42",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/sabadell-lnS2YNhJ/summary/stats/?mid=A94vSHET",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/sabadell-lnS2YNhJ/?mid=A94vSHET"
   },
@@ -1435,8 +1485,58 @@
     "home": "Zaragoza",
     "home_goals": 2,
     "id": "Cz67ZsGu",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 13,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "18.10.2014",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "33",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/zaragoza-za7D2lO5/summary/stats/?mid=Cz67ZsGu",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/zaragoza-za7D2lO5/?mid=Cz67ZsGu"
   },
@@ -1703,8 +1803,58 @@
     "home": "Valladolid",
     "home_goals": 0,
     "id": "EsBVTwpH",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 15,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "18.10.2014",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "46",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ponferradina-0UFPgH6a/valladolid-zkpajjvm/summary/stats/?mid=EsBVTwpH",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ponferradina-0UFPgH6a/valladolid-zkpajjvm/?mid=EsBVTwpH"
   },
@@ -3523,8 +3673,58 @@
     "home": "Alaves",
     "home_goals": 1,
     "id": "YBTkEuNU",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "18.10.2014",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "24",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "15",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/lugo-IJTeVFYq/summary/stats/?mid=YBTkEuNU",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/lugo-IJTeVFYq/?mid=YBTkEuNU"
   },
@@ -4907,8 +5107,58 @@
     "home": "Som Maresme",
     "home_goals": 0,
     "id": "jTBa3O8C",
+    "shots": {
+      "AS": 12,
+      "AST": 6,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "12.10.2014",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/sabadell-lnS2YNhJ/som-maresme-zgXOPZmr/summary/stats/?mid=jTBa3O8C",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/sabadell-lnS2YNhJ/som-maresme-zgXOPZmr/?mid=jTBa3O8C"
   },
@@ -4919,8 +5169,58 @@
     "home": "Betis",
     "home_goals": 0,
     "id": "jTXUI38a",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 2,
+      "HST": 0
+    },
     "source": "flashscore",
     "source_status": "12.10.2014",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "0",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "26",
+        "home": "26",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/las-palmas-IyRQC2vM/summary/stats/?mid=jTXUI38a",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/las-palmas-IyRQC2vM/?mid=jTXUI38a"
   },
