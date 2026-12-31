@@ -212,8 +212,58 @@
     "home": "Ponferradina",
     "home_goals": 2,
     "id": "23THuyqT",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 4,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "25.10.2014",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "32",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/ponferradina-0UFPgH6a/summary/stats/?mid=23THuyqT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/ponferradina-0UFPgH6a/?mid=23THuyqT"
   },
@@ -894,8 +944,58 @@
     "home": "Betis",
     "home_goals": 3,
     "id": "6yz9scEG",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 10,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "25.10.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/recreativo-huelva-WKZPjAgg/summary/stats/?mid=6yz9scEG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/recreativo-huelva-WKZPjAgg/?mid=6yz9scEG"
   },
@@ -1341,8 +1441,58 @@
     "home": "Mallorca",
     "home_goals": 1,
     "id": "CIj6NyNp",
+    "shots": {
+      "AS": 10,
+      "AST": 2,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "25.10.2014",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "13",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/sabadell-lnS2YNhJ/summary/stats/?mid=CIj6NyNp",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/sabadell-lnS2YNhJ/?mid=CIj6NyNp"
   },
@@ -2282,8 +2432,58 @@
     "home": "Alcorcon",
     "home_goals": 1,
     "id": "KKXdpaUc",
+    "shots": {
+      "AS": 10,
+      "AST": 4,
+      "HS": 12,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "26.10.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "32",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/zaragoza-za7D2lO5/summary/stats/?mid=KKXdpaUc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/zaragoza-za7D2lO5/?mid=KKXdpaUc"
   },
@@ -2404,8 +2604,58 @@
     "home": "Albacete",
     "home_goals": 3,
     "id": "KrGqyeip",
+    "shots": {
+      "AS": 12,
+      "AST": 8,
+      "HS": 17,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "26.10.2014",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "43",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/valladolid-zkpajjvm/summary/stats/?mid=KrGqyeip",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/valladolid-zkpajjvm/?mid=KrGqyeip"
   },
@@ -2952,8 +3202,11 @@
     "home": "Lugo",
     "home_goals": 1,
     "id": "QLvlnLao",
+    "shots": {},
     "source": "flashscore",
     "source_status": "26.10.2014",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/som-maresme-zgXOPZmr/?mid=QLvlnLao"
   },
@@ -7339,8 +7592,58 @@
     "home": "Racing Santander",
     "home_goals": 1,
     "id": "xdrhouFi",
+    "shots": {
+      "AS": 18,
+      "AST": 8,
+      "HS": 7,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "25.10.2014",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "18",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "18",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "10",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "24",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/racing-santander-nVpEwOrl/summary/stats/?mid=xdrhouFi",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/racing-santander-nVpEwOrl/?mid=xdrhouFi"
   },
