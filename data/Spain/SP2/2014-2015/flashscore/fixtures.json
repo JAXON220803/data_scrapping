@@ -378,8 +378,58 @@
     "home": "Racing Santander",
     "home_goals": 3,
     "id": "4vAkkYm2",
+    "shots": {
+      "AS": 13,
+      "AST": 5,
+      "HS": 9,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "27.09.2014",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "37",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/recreativo-huelva-WKZPjAgg/summary/stats/?mid=4vAkkYm2",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/recreativo-huelva-WKZPjAgg/?mid=4vAkkYm2"
   },
@@ -668,8 +718,58 @@
     "home": "Mallorca",
     "home_goals": 3,
     "id": "8CGtifJk",
+    "shots": {
+      "AS": 15,
+      "AST": 8,
+      "HS": 20,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "28.09.2014",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "15",
+        "home": "20",
+        "name": "Total shots"
+      },
+      {
+        "away": "15",
+        "home": "20",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "20",
+        "home": "15",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/mallorca-4jDQxrbf/summary/stats/?mid=8CGtifJk",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/mallorca-4jDQxrbf/?mid=8CGtifJk"
   },
@@ -2500,8 +2600,58 @@
     "home": "Som Maresme",
     "home_goals": 0,
     "id": "ULHxhz4q",
+    "shots": {
+      "AS": 12,
+      "AST": 9,
+      "HS": 10,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "27.09.2014",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "9",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/som-maresme-zgXOPZmr/zaragoza-za7D2lO5/summary/stats/?mid=ULHxhz4q",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/som-maresme-zgXOPZmr/zaragoza-za7D2lO5/?mid=ULHxhz4q"
   },
@@ -3186,8 +3336,58 @@
     "home": "Alaves",
     "home_goals": 3,
     "id": "bwVAdGeS",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 11,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "27.09.2014",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "30",
+        "name": "Free kicks"
+      },
+      {
+        "away": "28",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/sabadell-lnS2YNhJ/summary/stats/?mid=bwVAdGeS",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/sabadell-lnS2YNhJ/?mid=bwVAdGeS"
   },
@@ -3980,8 +4180,58 @@
     "home": "Lugo",
     "home_goals": 4,
     "id": "jy6ojEYe",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "27.09.2014",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "18",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/osasuna-ETdxjU8a/summary/stats/?mid=jy6ojEYe",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/osasuna-ETdxjU8a/?mid=jy6ojEYe"
   },
@@ -5534,8 +5784,58 @@
     "home": "Leganes",
     "home_goals": 2,
     "id": "zad3wykj",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 9,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "21.09.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "39",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/racing-santander-nVpEwOrl/summary/stats/?mid=zad3wykj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/racing-santander-nVpEwOrl/?mid=zad3wykj"
   },
