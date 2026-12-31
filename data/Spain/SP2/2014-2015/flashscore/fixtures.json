@@ -676,8 +676,58 @@
     "home": "Sabadell",
     "home_goals": 3,
     "id": "69Z6bkk8",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 13,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "01.11.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "11",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "35",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/sabadell-lnS2YNhJ/summary/stats/?mid=69Z6bkk8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/sabadell-lnS2YNhJ/?mid=69Z6bkk8"
   },
@@ -3327,8 +3377,58 @@
     "home": "Barcelona B",
     "home_goals": 0,
     "id": "S6CueGrG",
+    "shots": {
+      "AS": 17,
+      "AST": 4,
+      "HS": 12,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "01.11.2014",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "17",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "17",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "6",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "21",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/gijon-69w4Rb2d/summary/stats/?mid=S6CueGrG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/gijon-69w4Rb2d/?mid=S6CueGrG"
   },
@@ -3435,8 +3535,58 @@
     "home": "Gijon",
     "home_goals": 2,
     "id": "Spy5rwaA",
+    "shots": {
+      "AS": 10,
+      "AST": 3,
+      "HS": 9,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "26.10.2014",
+    "statistics": [
+      {
+        "away": "61%",
+        "home": "39%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "0",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "8",
+        "name": "Free kicks"
+      },
+      {
+        "away": "34",
+        "home": "20",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/osasuna-ETdxjU8a/summary/stats/?mid=Spy5rwaA",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/osasuna-ETdxjU8a/?mid=Spy5rwaA"
   },
@@ -4395,8 +4545,58 @@
     "home": "Tenerife",
     "home_goals": 2,
     "id": "bBW0qJq4",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 13,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "26.10.2014",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "17",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/tenerife-IHv6nz80/summary/stats/?mid=bBW0qJq4",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/tenerife-IHv6nz80/?mid=bBW0qJq4"
   },
@@ -4529,8 +4729,58 @@
     "home": "Girona",
     "home_goals": 3,
     "id": "bZEmzF6j",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 11,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "26.10.2014",
+    "statistics": [
+      {
+        "away": "36%",
+        "home": "64%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "20",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/mirandes-48Z7G1Sf/summary/stats/?mid=bZEmzF6j",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/mirandes-48Z7G1Sf/?mid=bZEmzF6j"
   },
@@ -5933,8 +6183,58 @@
     "home": "Numancia",
     "home_goals": 1,
     "id": "l0PDtHTM",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "26.10.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "28",
+        "name": "Free kicks"
+      },
+      {
+        "away": "23",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/numancia-I7HizxOs/summary/stats/?mid=l0PDtHTM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/numancia-I7HizxOs/?mid=l0PDtHTM"
   },
