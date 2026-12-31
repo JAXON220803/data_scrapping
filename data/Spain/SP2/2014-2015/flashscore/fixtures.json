@@ -2339,8 +2339,58 @@
     "home": "Osasuna",
     "home_goals": 0,
     "id": "G8Kp02QC",
+    "shots": {
+      "AS": 10,
+      "AST": 7,
+      "HS": 5,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "15.11.2014",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "10",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/ponferradina-0UFPgH6a/summary/stats/?mid=G8Kp02QC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/ponferradina-0UFPgH6a/?mid=G8Kp02QC"
   },
@@ -2990,8 +3040,58 @@
     "home": "Las Palmas",
     "home_goals": 0,
     "id": "M5BzNPXP",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 7,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "15.11.2014",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "10",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "28",
+        "home": "44",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/mirandes-48Z7G1Sf/summary/stats/?mid=M5BzNPXP",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/mirandes-48Z7G1Sf/?mid=M5BzNPXP"
   },
@@ -3811,8 +3911,58 @@
     "home": "Alaves",
     "home_goals": 0,
     "id": "SnSX24tf",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 12,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "15.11.2014",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/gijon-69w4Rb2d/summary/stats/?mid=SnSX24tf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/gijon-69w4Rb2d/?mid=SnSX24tf"
   },
@@ -3823,8 +3973,58 @@
     "home": "Sabadell",
     "home_goals": 0,
     "id": "Snl3Iqts",
+    "shots": {
+      "AS": 12,
+      "AST": 5,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "15.11.2014",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "20",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/sabadell-lnS2YNhJ/valladolid-zkpajjvm/summary/stats/?mid=Snl3Iqts",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/sabadell-lnS2YNhJ/valladolid-zkpajjvm/?mid=Snl3Iqts"
   },
@@ -4409,8 +4609,58 @@
     "home": "Mallorca",
     "home_goals": 1,
     "id": "WKYO4QBs",
+    "shots": {
+      "AS": 10,
+      "AST": 3,
+      "HS": 3,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "15.11.2014",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "3",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "3",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "23",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/mallorca-4jDQxrbf/summary/stats/?mid=WKYO4QBs",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/mallorca-4jDQxrbf/?mid=WKYO4QBs"
   },
@@ -7274,8 +7524,58 @@
     "home": "Lugo",
     "home_goals": 2,
     "id": "p0YAc94E",
+    "shots": {
+      "AS": 13,
+      "AST": 5,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "09.11.2014",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "28",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/sabadell-lnS2YNhJ/summary/stats/?mid=p0YAc94E",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/sabadell-lnS2YNhJ/?mid=p0YAc94E"
   },
@@ -8084,8 +8384,11 @@
     "home": "Ponferradina",
     "home_goals": 3,
     "id": "tj62mPt7",
+    "shots": {},
     "source": "flashscore",
     "source_status": "09.11.2014",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ponferradina-0UFPgH6a/recreativo-huelva-WKZPjAgg/?mid=tj62mPt7"
   },
