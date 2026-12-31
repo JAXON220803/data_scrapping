@@ -306,8 +306,58 @@
     "home": "Mirandes",
     "home_goals": 2,
     "id": "4C9m6QOg",
+    "shots": {
+      "AS": 11,
+      "AST": 1,
+      "HS": 12,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "05.10.2014",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "10",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "47",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/numancia-I7HizxOs/summary/stats/?mid=4C9m6QOg",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/numancia-I7HizxOs/?mid=4C9m6QOg"
   },
@@ -2095,8 +2145,58 @@
     "home": "Valladolid",
     "home_goals": 0,
     "id": "O0hj769m",
+    "shots": {
+      "AS": 6,
+      "AST": 1,
+      "HS": 13,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "05.10.2014",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "18",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/valladolid-zkpajjvm/summary/stats/?mid=O0hj769m",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/valladolid-zkpajjvm/?mid=O0hj769m"
   },
@@ -4417,8 +4517,58 @@
     "home": "Alaves",
     "home_goals": 0,
     "id": "jkoK4Dmk",
+    "shots": {
+      "AS": 4,
+      "AST": 0,
+      "HS": 13,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "04.10.2014",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "28",
+        "name": "Free kicks"
+      },
+      {
+        "away": "31",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/som-maresme-zgXOPZmr/summary/stats/?mid=jkoK4Dmk",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/som-maresme-zgXOPZmr/?mid=jkoK4Dmk"
   },
@@ -4878,8 +5028,58 @@
     "home": "Las Palmas",
     "home_goals": 1,
     "id": "pAgn8nfs",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "04.10.2014",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "20",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/las-palmas-IyRQC2vM/summary/stats/?mid=pAgn8nfs",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/las-palmas-IyRQC2vM/?mid=pAgn8nfs"
   },
@@ -5168,8 +5368,58 @@
     "home": "Girona",
     "home_goals": 3,
     "id": "r38i5pv0",
+    "shots": {
+      "AS": 9,
+      "AST": 6,
+      "HS": 10,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "04.10.2014",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "24",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "19",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/ponferradina-0UFPgH6a/summary/stats/?mid=r38i5pv0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/ponferradina-0UFPgH6a/?mid=r38i5pv0"
   },
@@ -5710,8 +5960,58 @@
     "home": "Osasuna",
     "home_goals": 0,
     "id": "x6mW1BX7",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 14,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "04.10.2014",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "26",
+        "name": "Free kicks"
+      },
+      {
+        "away": "23",
+        "home": "26",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/racing-santander-nVpEwOrl/summary/stats/?mid=x6mW1BX7",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/racing-santander-nVpEwOrl/?mid=x6mW1BX7"
   },
