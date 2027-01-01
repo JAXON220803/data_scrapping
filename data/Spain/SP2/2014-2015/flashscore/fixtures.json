@@ -18,8 +18,43 @@
     "home": "Ponferradina",
     "home_goals": 1,
     "id": "06NF8rWb",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 5,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "15.02.2015",
+    "statistics": [
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/ponferradina-0UFPgH6a/summary/stats/?mid=06NF8rWb",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/ponferradina-0UFPgH6a/?mid=06NF8rWb"
   },
@@ -4590,8 +4625,58 @@
     "home": "Barcelona B",
     "home_goals": 0,
     "id": "M1qweP1a",
+    "shots": {
+      "AS": 8,
+      "AST": 1,
+      "HS": 3,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "14.02.2015",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "28",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/barcelona-K4P35GyD/summary/stats/?mid=M1qweP1a",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/barcelona-K4P35GyD/?mid=M1qweP1a"
   },
@@ -6833,8 +6918,58 @@
     "home": "Recreativo Huelva",
     "home_goals": 0,
     "id": "URnog3WB",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 8,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "14.02.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/recreativo-huelva-WKZPjAgg/summary/stats/?mid=URnog3WB",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/recreativo-huelva-WKZPjAgg/?mid=URnog3WB"
   },
@@ -11076,8 +11211,58 @@
     "home": "Osasuna",
     "home_goals": 0,
     "id": "jwgkyVAQ",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 8,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "10.02.2015",
+    "statistics": [
+      {
+        "away": "30%",
+        "home": "70%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "51",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/zaragoza-za7D2lO5/summary/stats/?mid=jwgkyVAQ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/zaragoza-za7D2lO5/?mid=jwgkyVAQ"
   },
@@ -12167,8 +12352,11 @@
     "home": "Mallorca",
     "home_goals": 0,
     "id": "pGYbs6Xa",
+    "shots": {},
     "source": "flashscore",
     "source_status": "08.02.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/mallorca-4jDQxrbf/?mid=pGYbs6Xa"
   },
@@ -13032,8 +13220,58 @@
     "home": "Mirandes",
     "home_goals": 1,
     "id": "t6G3Bpnt",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 10,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "14.02.2015",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "10",
+        "name": "Free kicks"
+      },
+      {
+        "away": "40",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/tenerife-IHv6nz80/summary/stats/?mid=t6G3Bpnt",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/tenerife-IHv6nz80/?mid=t6G3Bpnt"
   },
@@ -14541,8 +14779,58 @@
     "home": "Osasuna",
     "home_goals": 0,
     "id": "z5msfqH5",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 15,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "14.02.2015",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "36",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/som-maresme-zgXOPZmr/summary/stats/?mid=z5msfqH5",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/som-maresme-zgXOPZmr/?mid=z5msfqH5"
   },
