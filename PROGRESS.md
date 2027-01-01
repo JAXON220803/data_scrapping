@@ -1,17 +1,17 @@
 # Collection progress: in_progress
 
-**Missing matches filled: 13.73% — 4,128 / 30,073**
+**Missing matches filled: 13.74% — 4,131 / 30,073**
 
 A match counts as filled only when all four shot values are present. The denominator is the originally incomplete reference matches, without counting provider duplicates.
 
-Updated: 2027-01-01T01:43:26.035452+00:00
+Updated: 2027-01-01T01:49:50.077315+00:00
 
 - Whole league-seasons selected: 115
 - Provider season tasks completed: 26/230
 - Provider match records downloaded: 10038
-- Provider records with all four shot values: 5160
-- Previously empty reference cells recovered: 16516
-- Reference matches still missing shot values: 25945
+- Provider records with all four shot values: 5166
+- Previously empty reference cells recovered: 16528
+- Reference matches still missing shot values: 25942
 
 | Season | Sofa fixtures / checked / with shots | Flash fixtures / checked / with shots | Remaining gaps | Filled % |
 |---|---:|---:|---:|---:|
@@ -116,7 +116,7 @@ Updated: 2027-01-01T01:43:26.035452+00:00
 | Spain/SP2/2011-2012 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
 | Spain/SP2/2012-2013 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
 | Spain/SP2/2013-2014 | 0 / 0 / 0 | 0 / 0 / 0 | 462 | 0.00% |
-| Spain/SP2/2014-2015 | 0 / 0 / 0 | 424 / 179 / 164 | 349 | 24.46% |
+| Spain/SP2/2014-2015 | 0 / 0 / 0 | 424 / 186 / 170 | 346 | 25.11% |
 | Spain/SP2/2015-2016 | 0 / 0 / 0 | 424 / 424 / 424 | 84 | 81.82% |
 | Spain/SP2/2016-2017 | 0 / 0 / 0 | 424 / 424 / 424 | 118 | 74.46% |
 | Spain/SP2/2018-2019 | 0 / 0 / 0 | 0 / 0 / 0 | 21 | 0.00% |
