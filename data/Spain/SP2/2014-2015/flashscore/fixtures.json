@@ -2844,8 +2844,58 @@
     "home": "Alaves",
     "home_goals": 2,
     "id": "GrsteAq9",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "14.12.2014",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "34",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/albacete-UirAofN6/summary/stats/?mid=GrsteAq9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/albacete-UirAofN6/?mid=GrsteAq9"
   },
@@ -4216,8 +4266,58 @@
     "home": "Mallorca",
     "home_goals": 1,
     "id": "OlffX6i2",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 13,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "14.12.2014",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "19",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/numancia-I7HizxOs/summary/stats/?mid=OlffX6i2",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/numancia-I7HizxOs/?mid=OlffX6i2"
   },
@@ -4513,8 +4613,58 @@
     "home": "Racing Santander",
     "home_goals": 1,
     "id": "SM0oZSMk",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 5,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "13.12.2014",
+    "statistics": [
+      {
+        "away": "58%",
+        "home": "42%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "36",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/racing-santander-nVpEwOrl/summary/stats/?mid=SM0oZSMk",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/racing-santander-nVpEwOrl/?mid=SM0oZSMk"
   },
@@ -5005,8 +5155,58 @@
     "home": "Osasuna",
     "home_goals": 2,
     "id": "U7doh8TR",
+    "shots": {
+      "AS": 9,
+      "AST": 3,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "14.12.2014",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/valladolid-zkpajjvm/summary/stats/?mid=U7doh8TR",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/valladolid-zkpajjvm/?mid=U7doh8TR"
   },
@@ -6927,8 +7127,58 @@
     "home": "Zaragoza",
     "home_goals": 2,
     "id": "dfbwfUbF",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 16,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "14.12.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "20",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/zaragoza-za7D2lO5/summary/stats/?mid=dfbwfUbF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/zaragoza-za7D2lO5/?mid=dfbwfUbF"
   },
@@ -11194,8 +11444,58 @@
     "home": "Barcelona B",
     "home_goals": 1,
     "id": "zocsglEL",
+    "shots": {
+      "AS": 8,
+      "AST": 5,
+      "HS": 15,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "13.12.2014",
+    "statistics": [
+      {
+        "away": "34%",
+        "home": "66%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "8",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "44",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/mirandes-48Z7G1Sf/summary/stats/?mid=zocsglEL",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/mirandes-48Z7G1Sf/?mid=zocsglEL"
   },
