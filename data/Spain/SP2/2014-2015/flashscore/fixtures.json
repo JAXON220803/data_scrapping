@@ -1151,8 +1151,58 @@
     "home": "Ponferradina",
     "home_goals": 1,
     "id": "6TP6aphh",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 5,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "11.01.2015",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "9",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "19",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ponferradina-0UFPgH6a/racing-santander-nVpEwOrl/summary/stats/?mid=6TP6aphh",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ponferradina-0UFPgH6a/racing-santander-nVpEwOrl/?mid=6TP6aphh"
   },
@@ -2528,8 +2578,58 @@
     "home": "Las Palmas",
     "home_goals": 5,
     "id": "EaGRfM6N",
+    "shots": {
+      "AS": 14,
+      "AST": 9,
+      "HS": 13,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "11.01.2015",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "19",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/zaragoza-za7D2lO5/summary/stats/?mid=EaGRfM6N",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/zaragoza-za7D2lO5/?mid=EaGRfM6N"
   },
@@ -6989,8 +7089,58 @@
     "home": "Betis",
     "home_goals": 3,
     "id": "b3Mb16Nu",
+    "shots": {
+      "AS": 3,
+      "AST": 1,
+      "HS": 11,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "10.01.2015",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "20",
+        "home": "12",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/tenerife-IHv6nz80/summary/stats/?mid=b3Mb16Nu",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/tenerife-IHv6nz80/?mid=b3Mb16Nu"
   },
@@ -7605,8 +7755,58 @@
     "home": "Recreativo Huelva",
     "home_goals": 1,
     "id": "dKJjk0Up",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "10.01.2015",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "35",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/recreativo-huelva-WKZPjAgg/summary/stats/?mid=dKJjk0Up",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/recreativo-huelva-WKZPjAgg/?mid=dKJjk0Up"
   },
@@ -7949,8 +8149,58 @@
     "home": "Leganes",
     "home_goals": 2,
     "id": "fBXOgtMT",
+    "shots": {
+      "AS": 5,
+      "AST": 1,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "10.01.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/leganes-Mi0rXQg7/summary/stats/?mid=fBXOgtMT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/leganes-Mi0rXQg7/?mid=fBXOgtMT"
   },
@@ -10233,8 +10483,58 @@
     "home": "Albacete",
     "home_goals": 3,
     "id": "pKOAb47b",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "10.01.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "27",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/lugo-IJTeVFYq/summary/stats/?mid=pKOAb47b",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/lugo-IJTeVFYq/?mid=pKOAb47b"
   },
