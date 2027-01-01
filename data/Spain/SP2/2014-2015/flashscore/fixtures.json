@@ -1063,8 +1063,11 @@
     "home": "Recreativo Huelva",
     "home_goals": 2,
     "id": "6TmDmSyq",
+    "shots": {},
     "source": "flashscore",
     "source_status": "13.12.2014",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/recreativo-huelva-WKZPjAgg/?mid=6TmDmSyq"
   },
@@ -1699,8 +1702,58 @@
     "home": "Lugo",
     "home_goals": 0,
     "id": "AojjYnxd",
+    "shots": {
+      "AS": 3,
+      "AST": 2,
+      "HS": 12,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "13.12.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/lugo-IJTeVFYq/summary/stats/?mid=AojjYnxd",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/lugo-IJTeVFYq/?mid=AojjYnxd"
   },
@@ -6714,8 +6767,58 @@
     "home": "Sabadell",
     "home_goals": 2,
     "id": "dKsUSi0G",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 5,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "10.12.2014",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "14",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/sabadell-lnS2YNhJ/summary/stats/?mid=dKsUSi0G",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/sabadell-lnS2YNhJ/?mid=dKsUSi0G"
   },
@@ -8296,8 +8399,58 @@
     "home": "Betis",
     "home_goals": 1,
     "id": "lIM8L9hj",
+    "shots": {
+      "AS": 14,
+      "AST": 6,
+      "HS": 11,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "08.12.2014",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "23",
+        "home": "18",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/mallorca-4jDQxrbf/summary/stats/?mid=lIM8L9hj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/mallorca-4jDQxrbf/?mid=lIM8L9hj"
   },
@@ -9405,8 +9558,58 @@
     "home": "Albacete",
     "home_goals": 2,
     "id": "rH3arXa3",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "08.12.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "31",
+        "home": "38",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/zaragoza-za7D2lO5/summary/stats/?mid=rH3arXa3",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/zaragoza-za7D2lO5/?mid=rH3arXa3"
   },
@@ -10523,8 +10726,58 @@
     "home": "Girona",
     "home_goals": 0,
     "id": "xv33siF9",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 29,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "07.12.2014",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "29",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "29",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "19",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "21",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/girona-nNNpcUSL/summary/stats/?mid=xv33siF9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/girona-nNNpcUSL/?mid=xv33siF9"
   },
@@ -10619,8 +10872,58 @@
     "home": "Alcorcon",
     "home_goals": 3,
     "id": "zBtYRBFM",
+    "shots": {
+      "AS": 7,
+      "AST": 6,
+      "HS": 10,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "07.12.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "10",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/sabadell-lnS2YNhJ/summary/stats/?mid=zBtYRBFM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/sabadell-lnS2YNhJ/?mid=zBtYRBFM"
   },
