@@ -1807,8 +1807,58 @@
     "home": "Som Maresme",
     "home_goals": 0,
     "id": "8dhAzbKF",
+    "shots": {
+      "AS": 7,
+      "AST": 4,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "25.01.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/som-maresme-zgXOPZmr/summary/stats/?mid=8dhAzbKF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/som-maresme-zgXOPZmr/?mid=8dhAzbKF"
   },
@@ -2324,8 +2374,58 @@
     "home": "Lugo",
     "home_goals": 1,
     "id": "CSJsIk4l",
+    "shots": {
+      "AS": 7,
+      "AST": 2,
+      "HS": 13,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "25.01.2015",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "4",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "43",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/mirandes-48Z7G1Sf/summary/stats/?mid=CSJsIk4l",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/mirandes-48Z7G1Sf/?mid=CSJsIk4l"
   },
@@ -7541,8 +7641,58 @@
     "home": "Alcorcon",
     "home_goals": 2,
     "id": "Ys8jGTY0",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 8,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "25.01.2015",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "32",
+        "home": "49",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/alcorcon-0ranWp9D/summary/stats/?mid=Ys8jGTY0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/alcorcon-0ranWp9D/?mid=Ys8jGTY0"
   },
@@ -7615,8 +7765,58 @@
     "home": "Barcelona B",
     "home_goals": 0,
     "id": "Yw0cw0zc",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 8,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "25.01.2015",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "19",
+        "home": "40",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/osasuna-ETdxjU8a/summary/stats/?mid=Yw0cw0zc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/osasuna-ETdxjU8a/?mid=Yw0cw0zc"
   },
@@ -9083,8 +9283,58 @@
     "home": "Racing Santander",
     "home_goals": 0,
     "id": "fi9nH9Jf",
+    "shots": {
+      "AS": 11,
+      "AST": 6,
+      "HS": 4,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "25.01.2015",
+    "statistics": [
+      {
+        "away": "59%",
+        "home": "41%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/racing-santander-nVpEwOrl/summary/stats/?mid=fi9nH9Jf",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/racing-santander-nVpEwOrl/?mid=fi9nH9Jf"
   },
@@ -12001,8 +12251,58 @@
     "home": "Gijon",
     "home_goals": 3,
     "id": "t8BbE73D",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 13,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "25.01.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "20",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/numancia-I7HizxOs/summary/stats/?mid=t8BbE73D",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/numancia-I7HizxOs/?mid=t8BbE73D"
   },
