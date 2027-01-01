@@ -967,8 +967,58 @@
     "home": "Osasuna",
     "home_goals": 0,
     "id": "63tGQMji",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 13,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "17.01.2015",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "17",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/sabadell-lnS2YNhJ/summary/stats/?mid=63tGQMji",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/sabadell-lnS2YNhJ/?mid=63tGQMji"
   },
@@ -2554,8 +2604,58 @@
     "home": "Lugo",
     "home_goals": 1,
     "id": "EF4kA16A",
+    "shots": {
+      "AS": 11,
+      "AST": 6,
+      "HS": 6,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "17.01.2015",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/lugo-IJTeVFYq/summary/stats/?mid=EF4kA16A",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/lugo-IJTeVFYq/?mid=EF4kA16A"
   },
@@ -6706,8 +6806,58 @@
     "home": "Alaves",
     "home_goals": 1,
     "id": "YFB17ajT",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 8,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "17.01.2015",
+    "statistics": [
+      {
+        "away": "58%",
+        "home": "42%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "34",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/las-palmas-IyRQC2vM/summary/stats/?mid=YFB17ajT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/las-palmas-IyRQC2vM/?mid=YFB17ajT"
   },
@@ -7003,8 +7153,58 @@
     "home": "Sabadell",
     "home_goals": 2,
     "id": "YuehtNiU",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 12,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "11.01.2015",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "20",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/sabadell-lnS2YNhJ/summary/stats/?mid=YuehtNiU",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/sabadell-lnS2YNhJ/?mid=YuehtNiU"
   },
@@ -11485,8 +11685,11 @@
     "home": "Mirandes",
     "home_goals": 1,
     "id": "tnIJdrxB",
+    "shots": {},
     "source": "flashscore",
     "source_status": "11.01.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/som-maresme-zgXOPZmr/?mid=tnIJdrxB"
   },
@@ -12296,8 +12499,58 @@
     "home": "Numancia",
     "home_goals": 2,
     "id": "xfL20Qxn",
+    "shots": {
+      "AS": 12,
+      "AST": 5,
+      "HS": 5,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "11.01.2015",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "38",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/numancia-I7HizxOs/summary/stats/?mid=xfL20Qxn",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/numancia-I7HizxOs/?mid=xfL20Qxn"
   },
@@ -12554,8 +12807,58 @@
     "home": "Valladolid",
     "home_goals": 2,
     "id": "z9HNe2iH",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 17,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "11.01.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "17",
+        "home": "38",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/valladolid-zkpajjvm/summary/stats/?mid=z9HNe2iH",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/valladolid-zkpajjvm/?mid=z9HNe2iH"
   },
