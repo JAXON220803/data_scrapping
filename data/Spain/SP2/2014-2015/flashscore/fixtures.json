@@ -54,8 +54,11 @@
     "home": "Mirandes",
     "home_goals": 1,
     "id": "0UgxVMPn",
+    "shots": {},
     "source": "flashscore",
     "source_status": "23.11.2014",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/mirandes-48Z7G1Sf/?mid=0UgxVMPn"
   },
@@ -2365,8 +2368,58 @@
     "home": "Numancia",
     "home_goals": 2,
     "id": "EwLJCuAI",
+    "shots": {
+      "AS": 3,
+      "AST": 2,
+      "HS": 5,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "22.11.2014",
+    "statistics": [
+      {
+        "away": "46%",
+        "home": "54%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "22",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "31",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/zaragoza-za7D2lO5/summary/stats/?mid=EwLJCuAI",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/zaragoza-za7D2lO5/?mid=EwLJCuAI"
   },
@@ -2708,8 +2761,58 @@
     "home": "Betis",
     "home_goals": 1,
     "id": "KGLFDLfC",
+    "shots": {
+      "AS": 10,
+      "AST": 4,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "23.11.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/betis-vJbTeCGP/summary/stats/?mid=KGLFDLfC",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/betis-vJbTeCGP/?mid=KGLFDLfC"
   },
@@ -4233,8 +4336,58 @@
     "home": "Ponferradina",
     "home_goals": 4,
     "id": "StPNBaPO",
+    "shots": {
+      "AS": 8,
+      "AST": 5,
+      "HS": 12,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "22.11.2014",
+    "statistics": [
+      {
+        "away": "62%",
+        "home": "38%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "6",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "18",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/ponferradina-0UFPgH6a/summary/stats/?mid=StPNBaPO",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/ponferradina-0UFPgH6a/?mid=StPNBaPO"
   },
@@ -4542,8 +4695,58 @@
     "home": "Albacete",
     "home_goals": 2,
     "id": "Uo36zq2P",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 7,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "23.11.2014",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "36",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/osasuna-ETdxjU8a/summary/stats/?mid=Uo36zq2P",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/osasuna-ETdxjU8a/?mid=Uo36zq2P"
   },
@@ -8601,8 +8804,58 @@
     "home": "Gijon",
     "home_goals": 0,
     "id": "tQMBE1u6",
+    "shots": {
+      "AS": 11,
+      "AST": 5,
+      "HS": 14,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "22.11.2014",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "35",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/som-maresme-zgXOPZmr/summary/stats/?mid=tQMBE1u6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/som-maresme-zgXOPZmr/?mid=tQMBE1u6"
   },
@@ -8702,8 +8955,58 @@
     "home": "Racing Santander",
     "home_goals": 3,
     "id": "tjh7H3em",
+    "shots": {
+      "AS": 14,
+      "AST": 8,
+      "HS": 13,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "22.11.2014",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "14",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "14",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/sabadell-lnS2YNhJ/summary/stats/?mid=tjh7H3em",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/sabadell-lnS2YNhJ/?mid=tjh7H3em"
   },
