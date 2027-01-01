@@ -305,8 +305,11 @@
     "home": "Numancia",
     "home_goals": 3,
     "id": "0neUdoXn",
+    "shots": {},
     "source": "flashscore",
     "source_status": "08.02.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/sabadell-lnS2YNhJ/?mid=0neUdoXn"
   },
@@ -587,8 +590,58 @@
     "home": "Lugo",
     "home_goals": 2,
     "id": "2iT3tQn6",
+    "shots": {
+      "AS": 10,
+      "AST": 7,
+      "HS": 5,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "08.02.2015",
+    "statistics": [
+      {
+        "away": "59%",
+        "home": "41%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "27",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/lugo-IJTeVFYq/summary/stats/?mid=2iT3tQn6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/lugo-IJTeVFYq/?mid=2iT3tQn6"
   },
@@ -10142,8 +10195,58 @@
     "home": "Betis",
     "home_goals": 1,
     "id": "hMeQcRHt",
+    "shots": {
+      "AS": 5,
+      "AST": 4,
+      "HS": 14,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "08.02.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/ponferradina-0UFPgH6a/summary/stats/?mid=hMeQcRHt",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/ponferradina-0UFPgH6a/?mid=hMeQcRHt"
   },
@@ -10488,8 +10591,58 @@
     "home": "Gijon",
     "home_goals": 2,
     "id": "jD9b279P",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 15,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "08.02.2015",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "8",
+        "name": "Free kicks"
+      },
+      {
+        "away": "21",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/gijon-69w4Rb2d/summary/stats/?mid=jD9b279P",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/gijon-69w4Rb2d/?mid=jD9b279P"
   },
@@ -11083,8 +11236,58 @@
     "home": "Tenerife",
     "home_goals": 0,
     "id": "l8VFwOWO",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 6,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "08.02.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "10",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/tenerife-IHv6nz80/summary/stats/?mid=l8VFwOWO",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/tenerife-IHv6nz80/?mid=l8VFwOWO"
   },
@@ -13143,8 +13346,58 @@
     "home": "Racing Santander",
     "home_goals": 1,
     "id": "trS7up2C",
+    "shots": {
+      "AS": 11,
+      "AST": 9,
+      "HS": 11,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "07.02.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "12",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "20",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/valladolid-zkpajjvm/summary/stats/?mid=trS7up2C",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/valladolid-zkpajjvm/?mid=trS7up2C"
   },
@@ -14226,8 +14479,58 @@
     "home": "Alcorcon",
     "home_goals": 2,
     "id": "z5RBv4HI",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 14,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "07.02.2015",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "22",
+        "name": "Free kicks"
+      },
+      {
+        "away": "32",
+        "home": "38",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/mirandes-48Z7G1Sf/summary/stats/?mid=z5RBv4HI",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/mirandes-48Z7G1Sf/?mid=z5RBv4HI"
   },
