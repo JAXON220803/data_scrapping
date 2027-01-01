@@ -7093,8 +7093,58 @@
     "home": "Gijon",
     "home_goals": 2,
     "id": "dItQpQL1",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 7,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "21.12.2014",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "0",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/gijon-69w4Rb2d/summary/stats/?mid=dItQpQL1",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/gijon-69w4Rb2d/?mid=dItQpQL1"
   },
@@ -8606,8 +8656,58 @@
     "home": "Leganes",
     "home_goals": 2,
     "id": "juh1rhH0",
+    "shots": {
+      "AS": 12,
+      "AST": 1,
+      "HS": 10,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "21.12.2014",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "11",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/recreativo-huelva-WKZPjAgg/summary/stats/?mid=juh1rhH0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/recreativo-huelva-WKZPjAgg/?mid=juh1rhH0"
   },
@@ -9865,8 +9965,58 @@
     "home": "Albacete",
     "home_goals": 0,
     "id": "pv9IjG9K",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 15,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "21.12.2014",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "12",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "13",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "32",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/som-maresme-zgXOPZmr/summary/stats/?mid=pv9IjG9K",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/som-maresme-zgXOPZmr/?mid=pv9IjG9K"
   },
@@ -10049,8 +10199,58 @@
     "home": "Valladolid",
     "home_goals": 7,
     "id": "rFlgpEnl",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 21,
+      "HST": 14
+    },
     "source": "flashscore",
     "source_status": "21.12.2014",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "14",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "13",
+        "home": "20",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/valladolid-zkpajjvm/summary/stats/?mid=rFlgpEnl",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/valladolid-zkpajjvm/?mid=rFlgpEnl"
   },
@@ -10763,8 +10963,58 @@
     "home": "Numancia",
     "home_goals": 6,
     "id": "vs6Ahxu8",
+    "shots": {
+      "AS": 12,
+      "AST": 10,
+      "HS": 21,
+      "HST": 13
+    },
     "source": "flashscore",
     "source_status": "20.12.2014",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "21",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "13",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "21",
+        "home": "36",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/numancia-I7HizxOs/summary/stats/?mid=vs6Ahxu8",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/numancia-I7HizxOs/?mid=vs6Ahxu8"
   },
@@ -11341,8 +11591,58 @@
     "home": "Las Palmas",
     "home_goals": 1,
     "id": "xxlcqY1f",
+    "shots": {
+      "AS": 9,
+      "AST": 7,
+      "HS": 11,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "21.12.2014",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "24",
+        "name": "Free kicks"
+      },
+      {
+        "away": "13",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/osasuna-ETdxjU8a/summary/stats/?mid=xxlcqY1f",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/osasuna-ETdxjU8a/?mid=xxlcqY1f"
   },
