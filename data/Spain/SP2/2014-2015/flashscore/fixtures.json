@@ -613,8 +613,53 @@
     "home": "Lugo",
     "home_goals": 2,
     "id": "2XrdlEpp",
+    "shots": {
+      "AS": 5,
+      "AST": 4,
+      "HS": 6,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "22.02.2015",
+    "statistics": [
+      {
+        "away": "26%",
+        "home": "74%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "27",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/recreativo-huelva-WKZPjAgg/summary/stats/?mid=2XrdlEpp",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/recreativo-huelva-WKZPjAgg/?mid=2XrdlEpp"
   },
@@ -1780,8 +1825,43 @@
     "home": "Ponferradina",
     "home_goals": 3,
     "id": "6oRgi2IL",
+    "shots": {
+      "AS": 3,
+      "AST": 1,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "22.02.2015",
+    "statistics": [
+      {
+        "away": "3",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ponferradina-0UFPgH6a/sabadell-lnS2YNhJ/summary/stats/?mid=6oRgi2IL",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ponferradina-0UFPgH6a/sabadell-lnS2YNhJ/?mid=6oRgi2IL"
   },
@@ -2123,8 +2203,58 @@
     "home": "Som Maresme",
     "home_goals": 1,
     "id": "8WQN6M0B",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 7,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "22.02.2015",
+    "statistics": [
+      {
+        "away": "56%",
+        "home": "44%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "8",
+        "name": "Free kicks"
+      },
+      {
+        "away": "21",
+        "home": "44",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/som-maresme-zgXOPZmr/summary/stats/?mid=8WQN6M0B",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/som-maresme-zgXOPZmr/?mid=8WQN6M0B"
   },
@@ -3886,8 +4016,58 @@
     "home": "Gijon",
     "home_goals": 4,
     "id": "GdYtf4Y2",
+    "shots": {
+      "AS": 16,
+      "AST": 9,
+      "HS": 10,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "22.02.2015",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/mirandes-48Z7G1Sf/summary/stats/?mid=GdYtf4Y2",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/mirandes-48Z7G1Sf/?mid=GdYtf4Y2"
   },
@@ -5460,8 +5640,58 @@
     "home": "Numancia",
     "home_goals": 1,
     "id": "OMykhr3F",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 17,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "22.02.2015",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "11",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "18",
+        "home": "29",
+        "name": "Free kicks"
+      },
+      {
+        "away": "19",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/numancia-I7HizxOs/summary/stats/?mid=OMykhr3F",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/numancia-I7HizxOs/?mid=OMykhr3F"
   },
@@ -7406,8 +7636,58 @@
     "home": "Alaves",
     "home_goals": 4,
     "id": "UuSJ72o5",
+    "shots": {
+      "AS": 7,
+      "AST": 1,
+      "HS": 8,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "22.02.2015",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "0",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/zaragoza-za7D2lO5/summary/stats/?mid=UuSJ72o5",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/zaragoza-za7D2lO5/?mid=UuSJ72o5"
   },
