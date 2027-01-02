@@ -2970,8 +2970,58 @@
     "home": "Betis",
     "home_goals": 4,
     "id": "CQODHbWQ",
+    "shots": {
+      "AS": 6,
+      "AST": 2,
+      "HS": 20,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "08.03.2015",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "20",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "20",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "14",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "10",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/valladolid-zkpajjvm/summary/stats/?mid=CQODHbWQ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/valladolid-zkpajjvm/?mid=CQODHbWQ"
   },
@@ -3266,8 +3316,11 @@
     "home": "Som Maresme",
     "home_goals": 3,
     "id": "CnW7bJPl",
+    "shots": {},
     "source": "flashscore",
     "source_status": "08.03.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/som-maresme-zgXOPZmr/?mid=CnW7bJPl"
   },
@@ -5650,8 +5703,58 @@
     "home": "Racing Santander",
     "home_goals": 2,
     "id": "O4rJeH97",
+    "shots": {
+      "AS": 2,
+      "AST": 1,
+      "HS": 10,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "07.03.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "2",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "39",
+        "home": "30",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/racing-santander-nVpEwOrl/summary/stats/?mid=O4rJeH97",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/racing-santander-nVpEwOrl/?mid=O4rJeH97"
   },
@@ -6331,8 +6434,58 @@
     "home": "Albacete",
     "home_goals": 0,
     "id": "QX4lBd9f",
+    "shots": {
+      "AS": 4,
+      "AST": 1,
+      "HS": 11,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "07.03.2015",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "23",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/sabadell-lnS2YNhJ/summary/stats/?mid=QX4lBd9f",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/sabadell-lnS2YNhJ/?mid=QX4lBd9f"
   },
@@ -11236,8 +11389,43 @@
     "home": "Numancia",
     "home_goals": 1,
     "id": "hK6tDIvr",
+    "shots": {
+      "AS": 12,
+      "AST": 5,
+      "HS": 14,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "07.03.2015",
+    "statistics": [
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/numancia-I7HizxOs/summary/stats/?mid=hK6tDIvr",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/numancia-I7HizxOs/?mid=hK6tDIvr"
   },
@@ -13370,8 +13558,58 @@
     "home": "Lugo",
     "home_goals": 3,
     "id": "pEqFdcf1",
+    "shots": {
+      "AS": 10,
+      "AST": 6,
+      "HS": 8,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "07.03.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "20",
+        "home": "20",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/lugo-IJTeVFYq/summary/stats/?mid=pEqFdcf1",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/lugo-IJTeVFYq/?mid=pEqFdcf1"
   },
@@ -14875,8 +15113,58 @@
     "home": "Tenerife",
     "home_goals": 1,
     "id": "vDQ5JK1E",
+    "shots": {
+      "AS": 5,
+      "AST": 4,
+      "HS": 5,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "07.03.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "10",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/tenerife-IHv6nz80/summary/stats/?mid=vDQ5JK1E",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/tenerife-IHv6nz80/?mid=vDQ5JK1E"
   },
