@@ -65,8 +65,43 @@
     "home": "Mallorca",
     "home_goals": 2,
     "id": "0Iyj32C9",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "11.04.2015",
+    "statistics": [
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/racing-santander-nVpEwOrl/summary/stats/?mid=0Iyj32C9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/racing-santander-nVpEwOrl/?mid=0Iyj32C9"
   },
@@ -10016,8 +10051,43 @@
     "home": "Alaves",
     "home_goals": 1,
     "id": "YVZc1tsM",
+    "shots": {
+      "AS": 4,
+      "AST": 2,
+      "HS": 11,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "11.04.2015",
+    "statistics": [
+      {
+        "away": "4",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "10",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/tenerife-IHv6nz80/summary/stats/?mid=YVZc1tsM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/tenerife-IHv6nz80/?mid=YVZc1tsM"
   },
@@ -15950,8 +16020,48 @@
     "home": "Ponferradina",
     "home_goals": 1,
     "id": "pzPbr1zp",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 9,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "05.04.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/ponferradina-0UFPgH6a/summary/stats/?mid=pzPbr1zp",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/ponferradina-0UFPgH6a/?mid=pzPbr1zp"
   },
@@ -16296,8 +16406,58 @@
     "home": "Numancia",
     "home_goals": 1,
     "id": "rRxXnsSS",
+    "shots": {
+      "AS": 10,
+      "AST": 2,
+      "HS": 10,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "05.04.2015",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/recreativo-huelva-WKZPjAgg/summary/stats/?mid=rRxXnsSS",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/recreativo-huelva-WKZPjAgg/?mid=rRxXnsSS"
   },
@@ -16372,8 +16532,58 @@
     "home": "Alcorcon",
     "home_goals": 0,
     "id": "t2tGjPS3",
+    "shots": {
+      "AS": 5,
+      "AST": 1,
+      "HS": 9,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "05.04.2015",
+    "statistics": [
+      {
+        "away": "39%",
+        "home": "61%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "16",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "20",
+        "home": "39",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/alcorcon-0ranWp9D/summary/stats/?mid=t2tGjPS3",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/alcorcon-0ranWp9D/?mid=t2tGjPS3"
   },
@@ -18297,8 +18507,58 @@
     "home": "Gijon",
     "home_goals": 0,
     "id": "z1ZOl3cG",
+    "shots": {
+      "AS": 11,
+      "AST": 6,
+      "HS": 23,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "05.04.2015",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "23",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "23",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "15",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "12",
+        "name": "Free kicks"
+      },
+      {
+        "away": "19",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/gijon-69w4Rb2d/summary/stats/?mid=z1ZOl3cG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/gijon-69w4Rb2d/?mid=z1ZOl3cG"
   },
