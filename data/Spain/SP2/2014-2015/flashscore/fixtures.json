@@ -4838,8 +4838,58 @@
     "home": "Som Maresme",
     "home_goals": 3,
     "id": "IaTPu8Eo",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 10,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "28.03.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "23",
+        "home": "18",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/som-maresme-zgXOPZmr/summary/stats/?mid=IaTPu8Eo",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/som-maresme-zgXOPZmr/?mid=IaTPu8Eo"
   },
@@ -5890,8 +5940,11 @@
     "home": "Leganes",
     "home_goals": 0,
     "id": "Mc9kz4rN",
+    "shots": {},
     "source": "flashscore",
     "source_status": "28.03.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/leganes-Mi0rXQg7/numancia-I7HizxOs/?mid=Mc9kz4rN"
   },
@@ -8733,8 +8786,58 @@
     "home": "Alaves",
     "home_goals": 2,
     "id": "W2XTvSTi",
+    "shots": {
+      "AS": 4,
+      "AST": 1,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "28.03.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "7",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/racing-santander-nVpEwOrl/summary/stats/?mid=W2XTvSTi",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/racing-santander-nVpEwOrl/?mid=W2XTvSTi"
   },
@@ -12622,8 +12725,48 @@
     "home": "Valladolid",
     "home_goals": 0,
     "id": "ht0LUs6p",
+    "shots": {
+      "AS": 17,
+      "AST": 5,
+      "HS": 16,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "28.03.2015",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "17",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "17",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/valladolid-zkpajjvm/summary/stats/?mid=ht0LUs6p",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/valladolid-zkpajjvm/?mid=ht0LUs6p"
   },
@@ -14943,8 +15086,53 @@
     "home": "Lugo",
     "home_goals": 3,
     "id": "pfmyLXxJ",
+    "shots": {
+      "AS": 8,
+      "AST": 4,
+      "HS": 6,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "22.03.2015",
+    "statistics": [
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "1",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "8",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "20",
+        "home": "16",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/lugo-IJTeVFYq/summary/stats/?mid=pfmyLXxJ",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/lugo-IJTeVFYq/?mid=pfmyLXxJ"
   },
@@ -16383,8 +16571,58 @@
     "home": "Recreativo Huelva",
     "home_goals": 0,
     "id": "vZJpypTG",
+    "shots": {
+      "AS": 12,
+      "AST": 5,
+      "HS": 9,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "28.03.2015",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "31",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/recreativo-huelva-WKZPjAgg/summary/stats/?mid=vZJpypTG",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/recreativo-huelva-WKZPjAgg/?mid=vZJpypTG"
   },
@@ -17452,8 +17690,43 @@
     "home": "Las Palmas",
     "home_goals": 4,
     "id": "z1DgZNcT",
+    "shots": {
+      "AS": 12,
+      "AST": 5,
+      "HS": 14,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "28.03.2015",
+    "statistics": [
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "3",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/ponferradina-0UFPgH6a/summary/stats/?mid=z1DgZNcT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/ponferradina-0UFPgH6a/?mid=z1DgZNcT"
   },
