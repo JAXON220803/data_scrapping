@@ -6,17 +6,16 @@
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
-      "reason": "Daily request budget reached (400/400); resumes next UTC day",
-      "requests": 0,
+      "reason": "Run request budget reached (20/20)",
+      "requests": 20,
       "status": "paused_by_budget",
-      "target": "France/F2/2013-2014"
+      "target": "Italy/I2/2013-2014"
     },
     "sofascore": {
-      "previous_status": "Blocked",
       "reason": "HTTP 403: source denied access",
-      "requests": 0,
-      "retry_at": 1798849755.628067,
-      "status": "waiting_after_error",
+      "requests": 1,
+      "retry_at": 1798946802.0040617,
+      "status": "Blocked",
       "target": "Netherlands/N1/2016-2017"
     }
   },
@@ -3828,5 +3827,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2027-01-01T22:44:22.394456+00:00"
+  "updated_utc": "2027-01-02T03:32:22.743721+00:00"
 }
