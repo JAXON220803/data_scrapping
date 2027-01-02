@@ -454,8 +454,43 @@
     "home": "Recreativo Huelva",
     "home_goals": 0,
     "id": "0tKxfbZe",
+    "shots": {
+      "AS": 11,
+      "AST": 3,
+      "HS": 5,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "12.04.2015",
+    "statistics": [
+      {
+        "away": "11",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ponferradina-0UFPgH6a/recreativo-huelva-WKZPjAgg/summary/stats/?mid=0tKxfbZe",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ponferradina-0UFPgH6a/recreativo-huelva-WKZPjAgg/?mid=0tKxfbZe"
   },
@@ -9173,8 +9208,58 @@
     "home": "Osasuna",
     "home_goals": 1,
     "id": "W6FYfvKk",
+    "shots": {
+      "AS": 9,
+      "AST": 3,
+      "HS": 12,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "12.04.2015",
+    "statistics": [
+      {
+        "away": "57%",
+        "home": "43%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "12",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/osasuna-ETdxjU8a/summary/stats/?mid=W6FYfvKk",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/numancia-I7HizxOs/osasuna-ETdxjU8a/?mid=W6FYfvKk"
   },
@@ -10160,8 +10245,58 @@
     "home": "Sabadell",
     "home_goals": 2,
     "id": "Ye5g4rc3",
+    "shots": {
+      "AS": 13,
+      "AST": 6,
+      "HS": 8,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "11.04.2015",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "10",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/sabadell-lnS2YNhJ/summary/stats/?mid=Ye5g4rc3",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/sabadell-lnS2YNhJ/?mid=Ye5g4rc3"
   },
@@ -12632,8 +12767,58 @@
     "home": "Valladolid",
     "home_goals": 2,
     "id": "hC0TGLt9",
+    "shots": {
+      "AS": 13,
+      "AST": 7,
+      "HS": 11,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "11.04.2015",
+    "statistics": [
+      {
+        "away": "44%",
+        "home": "56%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "32",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/valladolid-zkpajjvm/summary/stats/?mid=hC0TGLt9",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/valladolid-zkpajjvm/?mid=hC0TGLt9"
   },
@@ -14791,8 +14976,58 @@
     "home": "Zaragoza",
     "home_goals": 1,
     "id": "nZw200dS",
+    "shots": {
+      "AS": 4,
+      "AST": 1,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "11.04.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "32",
+        "home": "25",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/zaragoza-za7D2lO5/summary/stats/?mid=nZw200dS",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/zaragoza-za7D2lO5/?mid=nZw200dS"
   },
@@ -17142,8 +17377,58 @@
     "home": "Som Maresme",
     "home_goals": 0,
     "id": "v9zf2MRF",
+    "shots": {
+      "AS": 10,
+      "AST": 5,
+      "HS": 4,
+      "HST": 0
+    },
     "source": "flashscore",
     "source_status": "11.04.2015",
+    "statistics": [
+      {
+        "away": "55%",
+        "home": "45%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "4",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "0",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "23",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/som-maresme-zgXOPZmr/summary/stats/?mid=v9zf2MRF",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/som-maresme-zgXOPZmr/?mid=v9zf2MRF"
   },
