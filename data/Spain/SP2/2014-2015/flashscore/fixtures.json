@@ -367,8 +367,48 @@
     "home": "Osasuna",
     "home_goals": 0,
     "id": "0rLtxQDA",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 20,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "29.03.2015",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "20",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "20",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "13",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/osasuna-ETdxjU8a/summary/stats/?mid=0rLtxQDA",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/osasuna-ETdxjU8a/?mid=0rLtxQDA"
   },
@@ -1240,8 +1280,58 @@
     "home": "Sabadell",
     "home_goals": 1,
     "id": "4durHOyo",
+    "shots": {
+      "AS": 11,
+      "AST": 3,
+      "HS": 7,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "29.03.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "24",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/sabadell-lnS2YNhJ/summary/stats/?mid=4durHOyo",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mallorca-4jDQxrbf/sabadell-lnS2YNhJ/?mid=4durHOyo"
   },
@@ -2539,8 +2629,58 @@
     "home": "Lugo",
     "home_goals": 4,
     "id": "8lr8hobi",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 8,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "04.04.2015",
+    "statistics": [
+      {
+        "away": "45%",
+        "home": "55%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "16",
+        "home": "19",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/mallorca-4jDQxrbf/summary/stats/?mid=8lr8hobi",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/mallorca-4jDQxrbf/?mid=8lr8hobi"
   },
@@ -3977,8 +4117,58 @@
     "home": "Zaragoza",
     "home_goals": 1,
     "id": "ERMYwnqb",
+    "shots": {
+      "AS": 12,
+      "AST": 6,
+      "HS": 5,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "29.03.2015",
+    "statistics": [
+      {
+        "away": "59%",
+        "home": "41%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "39",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/zaragoza-za7D2lO5/summary/stats/?mid=ERMYwnqb",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/zaragoza-za7D2lO5/?mid=ERMYwnqb"
   },
@@ -9070,8 +9260,58 @@
     "home": "Mirandes",
     "home_goals": 0,
     "id": "WWbPT1Lj",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 6,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "29.03.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "6",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "36",
+        "home": "46",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/mirandes-48Z7G1Sf/summary/stats/?mid=WWbPT1Lj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/mirandes-48Z7G1Sf/?mid=WWbPT1Lj"
   },
@@ -12268,8 +12508,58 @@
     "home": "Barcelona B",
     "home_goals": 2,
     "id": "hILxw6b4",
+    "shots": {
+      "AS": 21,
+      "AST": 12,
+      "HS": 5,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "29.03.2015",
+    "statistics": [
+      {
+        "away": "54%",
+        "home": "46%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "21",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "21",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "9",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "10",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Free kicks"
+      },
+      {
+        "away": "23",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/tenerife-IHv6nz80/summary/stats/?mid=hILxw6b4",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/tenerife-IHv6nz80/?mid=hILxw6b4"
   },
