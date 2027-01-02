@@ -4241,8 +4241,58 @@
     "home": "Betis",
     "home_goals": 3,
     "id": "EiYSmNCM",
+    "shots": {
+      "AS": 12,
+      "AST": 6,
+      "HS": 13,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "05.04.2015",
+    "statistics": [
+      {
+        "away": "51%",
+        "home": "49%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "19",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/osasuna-ETdxjU8a/summary/stats/?mid=EiYSmNCM",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/osasuna-ETdxjU8a/?mid=EiYSmNCM"
   },
@@ -7611,8 +7661,58 @@
     "home": "Albacete",
     "home_goals": 1,
     "id": "SbE3sLkj",
+    "shots": {
+      "AS": 9,
+      "AST": 2,
+      "HS": 3,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "04.04.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "3",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "3",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "9",
+        "name": "Free kicks"
+      },
+      {
+        "away": "32",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/las-palmas-IyRQC2vM/summary/stats/?mid=SbE3sLkj",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/las-palmas-IyRQC2vM/?mid=SbE3sLkj"
   },
@@ -11739,8 +11839,48 @@
     "home": "Mirandes",
     "home_goals": 0,
     "id": "f56k5Osc",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 16,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "04.04.2015",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "16",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "10",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/sabadell-lnS2YNhJ/summary/stats/?mid=f56k5Osc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/sabadell-lnS2YNhJ/?mid=f56k5Osc"
   },
@@ -13067,8 +13207,48 @@
     "home": "Tenerife",
     "home_goals": 1,
     "id": "hxpKkqrA",
+    "shots": {
+      "AS": 16,
+      "AST": 4,
+      "HS": 14,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "05.04.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "16",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "16",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "12",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/tenerife-IHv6nz80/zaragoza-za7D2lO5/summary/stats/?mid=hxpKkqrA",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/tenerife-IHv6nz80/zaragoza-za7D2lO5/?mid=hxpKkqrA"
   },
@@ -14627,8 +14807,58 @@
     "home": "Racing Santander",
     "home_goals": 0,
     "id": "nusCi5Dc",
+    "shots": {
+      "AS": 8,
+      "AST": 3,
+      "HS": 8,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "05.04.2015",
+    "statistics": [
+      {
+        "away": "53%",
+        "home": "47%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "15",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "26",
+        "home": "32",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/som-maresme-zgXOPZmr/summary/stats/?mid=nusCi5Dc",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/som-maresme-zgXOPZmr/?mid=nusCi5Dc"
   },
@@ -16090,8 +16320,48 @@
     "home": "Girona",
     "home_goals": 2,
     "id": "t2I7tu5d",
+    "shots": {
+      "AS": 13,
+      "AST": 6,
+      "HS": 18,
+      "HST": 9
+    },
     "source": "flashscore",
     "source_status": "04.04.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "13",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "13",
+        "home": "18",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "9",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "9",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/valladolid-zkpajjvm/summary/stats/?mid=t2I7tu5d",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/valladolid-zkpajjvm/?mid=t2I7tu5d"
   },
