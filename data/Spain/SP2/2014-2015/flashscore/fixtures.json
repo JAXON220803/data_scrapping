@@ -794,8 +794,58 @@
     "home": "Girona",
     "home_goals": 0,
     "id": "2mgGL4TT",
+    "shots": {
+      "AS": 5,
+      "AST": 1,
+      "HS": 9,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "22.03.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "22",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/sabadell-lnS2YNhJ/summary/stats/?mid=2mgGL4TT",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/sabadell-lnS2YNhJ/?mid=2mgGL4TT"
   },
@@ -1538,8 +1588,58 @@
     "home": "Ponferradina",
     "home_goals": 2,
     "id": "6La7NQbH",
+    "shots": {
+      "AS": 11,
+      "AST": 3,
+      "HS": 10,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "22.03.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "17",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/ponferradina-0UFPgH6a/valladolid-zkpajjvm/summary/stats/?mid=6La7NQbH",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/ponferradina-0UFPgH6a/valladolid-zkpajjvm/?mid=6La7NQbH"
   },
@@ -8988,8 +9088,58 @@
     "home": "Gijon",
     "home_goals": 1,
     "id": "WlheQSEb",
+    "shots": {
+      "AS": 8,
+      "AST": 5,
+      "HS": 15,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "22.03.2015",
+    "statistics": [
+      {
+        "away": "42%",
+        "home": "58%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "8",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "8",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "33",
+        "home": "36",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/recreativo-huelva-WKZPjAgg/summary/stats/?mid=WlheQSEb",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/recreativo-huelva-WKZPjAgg/?mid=WlheQSEb"
   },
@@ -12346,8 +12496,58 @@
     "home": "Tenerife",
     "home_goals": 2,
     "id": "hbgiR8ah",
+    "shots": {
+      "AS": 7,
+      "AST": 3,
+      "HS": 8,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "22.03.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "34",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/tenerife-IHv6nz80/summary/stats/?mid=hbgiR8ah",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/osasuna-ETdxjU8a/tenerife-IHv6nz80/?mid=hbgiR8ah"
   },
@@ -14282,8 +14482,58 @@
     "home": "Albacete",
     "home_goals": 0,
     "id": "pCbBMpEN",
+    "shots": {
+      "AS": 7,
+      "AST": 2,
+      "HS": 11,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "21.03.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "8",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "19",
+        "home": "16",
+        "name": "Free kicks"
+      },
+      {
+        "away": "30",
+        "home": "29",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/mirandes-48Z7G1Sf/summary/stats/?mid=pCbBMpEN",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/mirandes-48Z7G1Sf/?mid=pCbBMpEN"
   },
@@ -14631,8 +14881,58 @@
     "home": "Racing Santander",
     "home_goals": 0,
     "id": "pYkqTUUu",
+    "shots": {
+      "AS": 9,
+      "AST": 4,
+      "HS": 7,
+      "HST": 5
+    },
     "source": "flashscore",
     "source_status": "22.03.2015",
+    "statistics": [
+      {
+        "away": "52%",
+        "home": "48%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Shots on target"
+      },
+      {
+        "away": "5",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "26",
+        "home": "21",
+        "name": "Free kicks"
+      },
+      {
+        "away": "28",
+        "home": "39",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/zaragoza-za7D2lO5/summary/stats/?mid=pYkqTUUu",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/zaragoza-za7D2lO5/?mid=pYkqTUUu"
   },

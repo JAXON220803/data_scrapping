@@ -138560,6 +138560,46 @@
     "value": 3
   },
   {
+    "away": "Mirandes",
+    "date": "21/03/15",
+    "field": "AS",
+    "fixture_id": "pCbBMpEN",
+    "home": "Albacete",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 7
+  },
+  {
+    "away": "Mirandes",
+    "date": "21/03/15",
+    "field": "AST",
+    "fixture_id": "pCbBMpEN",
+    "home": "Albacete",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 2
+  },
+  {
+    "away": "Mirandes",
+    "date": "21/03/15",
+    "field": "HS",
+    "fixture_id": "pCbBMpEN",
+    "home": "Albacete",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 11
+  },
+  {
+    "away": "Mirandes",
+    "date": "21/03/15",
+    "field": "HST",
+    "fixture_id": "pCbBMpEN",
+    "home": "Albacete",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 4
+  },
+  {
     "away": "Barcelona B",
     "date": "21/03/15",
     "field": "AS",
@@ -138675,6 +138715,126 @@
     "field": "HST",
     "fixture_id": "Cb03O6qB",
     "home": "Numancia",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 5
+  },
+  {
+    "away": "Sabadell",
+    "date": "22/03/15",
+    "field": "AS",
+    "fixture_id": "2mgGL4TT",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 5
+  },
+  {
+    "away": "Sabadell",
+    "date": "22/03/15",
+    "field": "AST",
+    "fixture_id": "2mgGL4TT",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 1
+  },
+  {
+    "away": "Sabadell",
+    "date": "22/03/15",
+    "field": "HS",
+    "fixture_id": "2mgGL4TT",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 9
+  },
+  {
+    "away": "Sabadell",
+    "date": "22/03/15",
+    "field": "HST",
+    "fixture_id": "2mgGL4TT",
+    "home": "Girona",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 1
+  },
+  {
+    "away": "Valladolid",
+    "date": "22/03/15",
+    "field": "AS",
+    "fixture_id": "6La7NQbH",
+    "home": "Ponferradina",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 11
+  },
+  {
+    "away": "Valladolid",
+    "date": "22/03/15",
+    "field": "AST",
+    "fixture_id": "6La7NQbH",
+    "home": "Ponferradina",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 3
+  },
+  {
+    "away": "Valladolid",
+    "date": "22/03/15",
+    "field": "HS",
+    "fixture_id": "6La7NQbH",
+    "home": "Ponferradina",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 10
+  },
+  {
+    "away": "Valladolid",
+    "date": "22/03/15",
+    "field": "HST",
+    "fixture_id": "6La7NQbH",
+    "home": "Ponferradina",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 7
+  },
+  {
+    "away": "Osasuna",
+    "date": "22/03/15",
+    "field": "AS",
+    "fixture_id": "hbgiR8ah",
+    "home": "Tenerife",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 7
+  },
+  {
+    "away": "Osasuna",
+    "date": "22/03/15",
+    "field": "AST",
+    "fixture_id": "hbgiR8ah",
+    "home": "Tenerife",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 3
+  },
+  {
+    "away": "Osasuna",
+    "date": "22/03/15",
+    "field": "HS",
+    "fixture_id": "hbgiR8ah",
+    "home": "Tenerife",
+    "source": "flashscore",
+    "target": "Spain/SP2/2014-2015",
+    "value": 8
+  },
+  {
+    "away": "Osasuna",
+    "date": "22/03/15",
+    "field": "HST",
+    "fixture_id": "hbgiR8ah",
+    "home": "Tenerife",
     "source": "flashscore",
     "target": "Spain/SP2/2014-2015",
     "value": 5
