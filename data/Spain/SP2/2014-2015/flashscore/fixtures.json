@@ -4092,8 +4092,43 @@
     "home": "Albacete",
     "home_goals": 2,
     "id": "GKGTp0ek",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 9,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "01.03.2015",
+    "statistics": [
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "9",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "5",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/albacete-UirAofN6/ponferradina-0UFPgH6a/summary/stats/?mid=GKGTp0ek",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/albacete-UirAofN6/ponferradina-0UFPgH6a/?mid=GKGTp0ek"
   },
@@ -4835,8 +4870,43 @@
     "home": "Recreativo Huelva",
     "home_goals": 1,
     "id": "KliT51XE",
+    "shots": {
+      "AS": 6,
+      "AST": 3,
+      "HS": 14,
+      "HST": 6
+    },
     "source": "flashscore",
     "source_status": "01.03.2015",
+    "statistics": [
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "14",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "6",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/recreativo-huelva-WKZPjAgg/summary/stats/?mid=KliT51XE",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/racing-santander-nVpEwOrl/recreativo-huelva-WKZPjAgg/?mid=KliT51XE"
   },
@@ -9641,8 +9711,58 @@
     "home": "Leganes",
     "home_goals": 1,
     "id": "bujX4LnL",
+    "shots": {
+      "AS": 6,
+      "AST": 4,
+      "HS": 5,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "01.03.2015",
+    "statistics": [
+      {
+        "away": "49%",
+        "home": "51%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "2",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "16",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "36",
+        "home": "33",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/leganes-Mi0rXQg7/summary/stats/?mid=bujX4LnL",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/leganes-Mi0rXQg7/?mid=bujX4LnL"
   },
@@ -10879,8 +10999,58 @@
     "home": "Las Palmas",
     "home_goals": 1,
     "id": "h2ky4u2R",
+    "shots": {
+      "AS": 5,
+      "AST": 2,
+      "HS": 15,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "01.03.2015",
+    "statistics": [
+      {
+        "away": "43%",
+        "home": "57%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "15",
+        "name": "Total shots"
+      },
+      {
+        "away": "2",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "1",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "21",
+        "home": "23",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "28",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/tenerife-IHv6nz80/summary/stats/?mid=h2ky4u2R",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/las-palmas-IyRQC2vM/tenerife-IHv6nz80/?mid=h2ky4u2R"
   },
@@ -13674,8 +13844,58 @@
     "home": "Mirandes",
     "home_goals": 0,
     "id": "pxQcjMXR",
+    "shots": {
+      "AS": 4,
+      "AST": 3,
+      "HS": 7,
+      "HST": 0
+    },
     "source": "flashscore",
     "source_status": "01.03.2015",
+    "statistics": [
+      {
+        "away": "48%",
+        "home": "52%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "7",
+        "name": "Total shots"
+      },
+      {
+        "away": "3",
+        "home": "0",
+        "name": "Shots on target"
+      },
+      {
+        "away": "1",
+        "home": "7",
+        "name": "Shots off target"
+      },
+      {
+        "away": "0",
+        "home": "7",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "19",
+        "name": "Free kicks"
+      },
+      {
+        "away": "36",
+        "home": "34",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/mirandes-48Z7G1Sf/summary/stats/?mid=pxQcjMXR",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/betis-vJbTeCGP/mirandes-48Z7G1Sf/?mid=pxQcjMXR"
   },
@@ -15347,8 +15567,58 @@
     "home": "Girona",
     "home_goals": 2,
     "id": "xUHPottq",
+    "shots": {
+      "AS": 11,
+      "AST": 4,
+      "HS": 5,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "01.03.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "11",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "11",
+        "home": "5",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "7",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "10",
+        "home": "6",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "28",
+        "home": "14",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "23",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/numancia-I7HizxOs/summary/stats/?mid=xUHPottq",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/girona-nNNpcUSL/numancia-I7HizxOs/?mid=xUHPottq"
   },
