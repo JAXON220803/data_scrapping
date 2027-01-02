@@ -1,9 +1,9 @@
 {
   "flashscore": {
-    "reason": "TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Show more matches\", exact=True)\n    - locator resolved to <button data-testid=\"wcl-bu",
-    "retry_at": 1798719080.5010607,
+    "reason": "Error: Page.goto: net::ERR_FAILED at https://www.flashscore.com/match/football/padova-2gUwEtrE/reggina-p0CtcHL7/summary/stats/?mid=C4RBjRTO\nCall log:\n  - navigating to \"https://www.flashs",
+    "retry_at": 1798864577.853694,
     "status": "adapter_error",
-    "target": "Spain/SP2/2014-2015"
+    "target": "Italy/I2/2013-2014"
   },
   "sofascore": {
     "reason": "HTTP 403: source denied access",
