@@ -5011,8 +5011,58 @@
     "home": "Alaves",
     "home_goals": 2,
     "id": "KWcc9zv7",
+    "shots": {
+      "AS": 4,
+      "AST": 1,
+      "HS": 13,
+      "HST": 10
+    },
     "source": "flashscore",
     "source_status": "14.03.2015",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "13",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "10",
+        "name": "Shots on target"
+      },
+      {
+        "away": "3",
+        "home": "3",
+        "name": "Shots off target"
+      },
+      {
+        "away": "1",
+        "home": "2",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "8",
+        "home": "18",
+        "name": "Free kicks"
+      },
+      {
+        "away": "22",
+        "home": "21",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/mallorca-4jDQxrbf/summary/stats/?mid=KWcc9zv7",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alaves-hxt57t2q/mallorca-4jDQxrbf/?mid=KWcc9zv7"
   },
@@ -6582,8 +6632,48 @@
     "home": "Osasuna",
     "home_goals": 1,
     "id": "QTlmWcoK",
+    "shots": {
+      "AS": 7,
+      "AST": 1,
+      "HS": 8,
+      "HST": 4
+    },
     "source": "flashscore",
     "source_status": "14.03.2015",
+    "statistics": [
+      {
+        "away": "60%",
+        "home": "40%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "8",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "4",
+        "name": "Shots on target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "2",
+        "name": "Corner kicks"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/osasuna-ETdxjU8a/summary/stats/?mid=QTlmWcoK",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/alcorcon-0ranWp9D/osasuna-ETdxjU8a/?mid=QTlmWcoK"
   },
@@ -9852,8 +9942,58 @@
     "home": "Zaragoza",
     "home_goals": 0,
     "id": "bNd18fgD",
+    "shots": {
+      "AS": 7,
+      "AST": 5,
+      "HS": 3,
+      "HST": 1
+    },
     "source": "flashscore",
     "source_status": "14.03.2015",
+    "statistics": [
+      {
+        "away": "60%",
+        "home": "40%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Total shots"
+      },
+      {
+        "away": "7",
+        "home": "3",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "1",
+        "name": "Shots on target"
+      },
+      {
+        "away": "2",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "4",
+        "home": "5",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "8",
+        "home": "17",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "17",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/zaragoza-za7D2lO5/summary/stats/?mid=bNd18fgD",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/lugo-IJTeVFYq/zaragoza-za7D2lO5/?mid=bNd18fgD"
   },
@@ -10248,8 +10388,11 @@
     "home": "Mirandes",
     "home_goals": 2,
     "id": "bwoPNZh0",
+    "shots": {},
     "source": "flashscore",
     "source_status": "15.03.2015",
+    "statistics": [],
+    "statistics_status": "unavailable",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/mirandes-48Z7G1Sf/ponferradina-0UFPgH6a/?mid=bwoPNZh0"
   },
@@ -13628,8 +13771,58 @@
     "home": "Barcelona B",
     "home_goals": 1,
     "id": "nwjqXwWD",
+    "shots": {
+      "AS": 10,
+      "AST": 6,
+      "HS": 17,
+      "HST": 7
+    },
     "source": "flashscore",
     "source_status": "15.03.2015",
+    "statistics": [
+      {
+        "away": "37%",
+        "home": "63%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "10",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "10",
+        "home": "17",
+        "name": "Total shots"
+      },
+      {
+        "away": "6",
+        "home": "7",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "10",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "11",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "24",
+        "home": "27",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/racing-santander-nVpEwOrl/summary/stats/?mid=nwjqXwWD",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/barcelona-K4P35GyD/racing-santander-nVpEwOrl/?mid=nwjqXwWD"
   },
@@ -13866,8 +14059,58 @@
     "home": "Leganes",
     "home_goals": 0,
     "id": "pEVJQy9s",
+    "shots": {
+      "AS": 5,
+      "AST": 1,
+      "HS": 10,
+      "HST": 8
+    },
     "source": "flashscore",
     "source_status": "14.03.2015",
+    "statistics": [
+      {
+        "away": "47%",
+        "home": "53%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "1",
+        "home": "8",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots off target"
+      },
+      {
+        "away": "3",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "13",
+        "home": "20",
+        "name": "Free kicks"
+      },
+      {
+        "away": "29",
+        "home": "35",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/leganes-Mi0rXQg7/summary/stats/?mid=pEVJQy9s",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/leganes-Mi0rXQg7/?mid=pEVJQy9s"
   },
@@ -15953,8 +16196,58 @@
     "home": "Sabadell",
     "home_goals": 1,
     "id": "x88hAGO0",
+    "shots": {
+      "AS": 9,
+      "AST": 5,
+      "HS": 11,
+      "HST": 3
+    },
     "source": "flashscore",
     "source_status": "14.03.2015",
+    "statistics": [
+      {
+        "away": "41%",
+        "home": "59%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "9",
+        "home": "11",
+        "name": "Total shots"
+      },
+      {
+        "away": "5",
+        "home": "3",
+        "name": "Shots on target"
+      },
+      {
+        "away": "4",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "5",
+        "home": "8",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "12",
+        "home": "15",
+        "name": "Free kicks"
+      },
+      {
+        "away": "25",
+        "home": "39",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/sabadell-lnS2YNhJ/som-maresme-zgXOPZmr/summary/stats/?mid=x88hAGO0",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/sabadell-lnS2YNhJ/som-maresme-zgXOPZmr/?mid=x88hAGO0"
   },
