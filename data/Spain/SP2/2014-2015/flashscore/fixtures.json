@@ -1576,8 +1576,58 @@
     "home": "Som Maresme",
     "home_goals": 0,
     "id": "4xVe8lf6",
+    "shots": {
+      "AS": 12,
+      "AST": 4,
+      "HS": 10,
+      "HST": 2
+    },
     "source": "flashscore",
     "source_status": "26.04.2015",
+    "statistics": [
+      {
+        "away": "50%",
+        "home": "50%",
+        "name": "Ball possession"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "12",
+        "home": "10",
+        "name": "Total shots"
+      },
+      {
+        "away": "4",
+        "home": "2",
+        "name": "Shots on target"
+      },
+      {
+        "away": "8",
+        "home": "8",
+        "name": "Shots off target"
+      },
+      {
+        "away": "6",
+        "home": "4",
+        "name": "Corner kicks"
+      },
+      {
+        "away": "14",
+        "home": "13",
+        "name": "Free kicks"
+      },
+      {
+        "away": "27",
+        "home": "38",
+        "name": "Throw-ins"
+      }
+    ],
+    "statistics_status": "available",
+    "statistics_url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/som-maresme-zgXOPZmr/summary/stats/?mid=4xVe8lf6",
     "status": "finished",
     "url": "https://www.flashscore.com/match/football/gijon-69w4Rb2d/som-maresme-zgXOPZmr/?mid=4xVe8lf6"
   },

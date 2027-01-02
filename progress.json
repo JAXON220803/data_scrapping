@@ -6,16 +6,16 @@
   "initial_missing_matches": 30073,
   "last_run": {
     "flashscore": {
-      "reason": "Run request budget reached (20/20)",
-      "requests": 20,
+      "reason": "Daily request budget reached (400/400); resumes next UTC day",
+      "requests": 6,
       "status": "paused_by_budget",
       "target": "Spain/SP2/2014-2015"
     }
   },
   "manifest_signature": "ac1db0160362904e8dc45aba09f96ce7707a36995ea890ffc1a791042e441a3d",
   "provider_fixture_records": 10038,
-  "provider_records_with_all_shots": 5308,
-  "provider_records_with_statistics": 5312,
+  "provider_records_with_all_shots": 5309,
+  "provider_records_with_statistics": 5313,
   "recovered_cells": 16904,
   "reference_matches": 36942,
   "reference_matches_still_missing_shots": 25848,
@@ -3363,15 +3363,15 @@
       "remaining_missing_shots": 252,
       "sources": {
         "flashscore": {
-          "all_shot_values": 312,
+          "all_shot_values": 313,
           "fixtures": 424,
           "inventory_complete": true,
           "inventory_shortfall": 38,
           "last_error": null,
           "phase": "statistics",
           "reason": null,
-          "statistics_available": 312,
-          "statistics_checked": 335
+          "statistics_available": 313,
+          "statistics_checked": 336
         },
         "sofascore": {
           "all_shot_values": 0,
@@ -3820,5 +3820,5 @@
   "source_tasks_total": 230,
   "status": "in_progress",
   "target_seasons": 115,
-  "updated_utc": "2027-01-02T13:17:10.175634+00:00"
+  "updated_utc": "2027-01-02T13:20:14.892300+00:00"
 }
